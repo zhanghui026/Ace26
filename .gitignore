@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+Skills/scripts/venv/
+Skills/scripts/tts/venv/
+
+# Generated data (not source files)
+Skills/scripts/ai_feed_data/
+Skills/scripts/manus-auth-state.json
+
+# Obsidian local config
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Temporary / scratch files
+*.tmp
+*.bak
+
+# ML models and large external projects
+Skills/scripts/tts/fish-speech-src/
+Skills/scripts/tts/checkpoints/
+Skills/scripts/tts/output_test_clone.wav
+
+# Generated audio output
+Daily/TTS-Output/
+
+# AI session temporary task files
+findings.md
+progress.md
+task_plan.md
+Skills/scripts/tts/findings.md
+Skills/scripts/tts/progress.md
+Skills/scripts/tts/task_plan.md
+
+# Secrets / credentials
+.env
+**/.env
+*.key

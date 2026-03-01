@@ -1,0 +1,193 @@
+<mxfile host="app.diagrams.net" modified="2026-01-15T00:00:00.000Z" agent="Claude Code" version="24.0.0">
+  <diagram name="Microservice Auth Flow" id="microservice-auth-flow">
+    <mxGraphModel dx="1800" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Title -->
+        <mxCell id="title" value="微服务认证流程图" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="800" y="20" width="200" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- 用户请求 -->
+        <mxCell id="user-request" value="用户请求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="380" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 箭头：用户请求 -> 微服务 -->
+        <mxCell id="arrow-to-ms" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#6c8ebf;endArrow=classic;endFill=1;" edge="1" parent="1" source="user-request">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="410" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 微服务容器 -->
+        <mxCell id="microservice" value="微服务 (如 pf-workflow)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;fontStyle=1;dashed=1;dashPattern=8 8;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="1560" height="700" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== 上方流程线：主权限认证 ==================== -->
+
+        <!-- Provider 1 -->
+        <mxCell id="provider1" value="1. 主权限认证&#xa;(PlatformAuthorityProvider)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;fontStyle=1" vertex="1" parent="microservice">
+          <mxGeometry x="50" y="80" width="180" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- 箭头: Provider1 -> HTTP1 -->
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#9673a6;endArrow=classic;endFill=1;" edge="1" parent="microservice" source="provider1" target="http1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- HTTP Call 1 -->
+        <mxCell id="http1" value="HTTP:&#xa;pf-iam/_self/info" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13" vertex="1" parent="microservice">
+          <mxGeometry x="270" y="85" width="130" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 箭头: HTTP1 -> OpCheck1 -->
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d6b656;endArrow=classic;endFill=1;" edge="1" parent="microservice" source="http1" target="opcheck1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- OperationWindow Check 1 -->
+        <mxCell id="opcheck1" value="⚠️ operationWindow&#xa;校验" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1" vertex="1" parent="microservice">
+          <mxGeometry x="440" y="85" width="140" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== 下方流程线：委托用户信息 ==================== -->
+
+        <!-- Provider 2 -->
+        <mxCell id="provider2" value="2. 委托用户信息&#xa;(DelegatedUserInfoProvider)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;fontStyle=1" vertex="1" parent="microservice">
+          <mxGeometry x="50" y="400" width="180" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- 箭头: Provider2 -> 分支点 -->
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;endArrow=classic;endFill=1;" edge="1" parent="microservice" source="provider2" target="split-point">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- 分支点 -->
+        <mxCell id="split-point" value="检查&#xa;idp类型" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="290" y="405" width="80" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- 分支1: ISSUER_REPRESENTATIVE -->
+        <mxCell id="edge4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;endArrow=classic;endFill=1;" edge="1" parent="microservice" source="split-point" target="branch-idp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Branch: ISSUER_REPRESENTATIVE -->
+        <mxCell id="branch-idp" value="idp: ISSUER_REPRESENTATIVE&#xa;(从 Token 解析, 无 HTTP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="410" y="320" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 分支2: ADVISOR_USER -->
+        <mxCell id="edge5" value="ADVISOR_USER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;endArrow=classic;endFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="microservice" source="split-point" target="branch-iam">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Branch: ADVISOR_USER -->
+        <mxCell id="branch-iam" value="idp: ADVISOR_USER" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1" vertex="1" parent="microservice">
+          <mxGeometry x="410" y="420" width="160" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- 箭头: ADVISOR_USER -> HTTP2 -->
+        <mxCell id="edge6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;endArrow=classic;endFill=1;" edge="1" parent="microservice" source="branch-iam" target="http2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- HTTP Call 2 -->
+        <mxCell id="http2" value="HTTP:&#xa;pf-iam/principals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13" vertex="1" parent="microservice">
+          <mxGeometry x="610" y="425" width="130" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- 箭头: HTTP2 -> OpCheck2 -->
+        <mxCell id="edge7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d6b656;endArrow=classic;endFill=1;" edge="1" parent="microservice" source="http2" target="opcheck2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- OperationWindow Check 2 -->
+        <mxCell id="opcheck2" value="⚠️ operationWindow&#xa;校验 (再次)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1" vertex="1" parent="microservice">
+          <mxGeometry x="780" y="420" width="150" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== 虚线连接：所有用户都会经过 ==================== -->
+        <mxCell id="edge-all-users" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#b85450;dashed=1;dashPattern=8 8;endArrow=classic;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="microservice" source="opcheck1" target="opcheck2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="180"/>
+              <mxPoint x="330" y="180"/>
+              <mxPoint x="330" y="580"/>
+              <mxPoint x="855" y="580"/>
+              <mxPoint x="855" y="490"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 虚线上的标签 -->
+        <mxCell id="label-all-users" value="所有用户都会经过这里" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontStyle=2" vertex="1" connectable="0" parent="edge-all-users">
+          <mxGeometry x="-0.1" y="2" relative="1" as="geometry">
+            <mxPoint x="50" y="-10" as="offset"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== 图例 ==================== -->
+        <mxCell id="legend-box" value="图例说明" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=13;fontStyle=1" vertex="1" parent="microservice">
+          <mxGeometry x="1100" y="80" width="400" height="350" as="geometry"/>
+        </mxCell>
+
+        <!-- 图例项 -->
+        <mxCell id="legend-item1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="microservice">
+          <mxGeometry x="1140" y="120" width="50" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend-text1" value="主权限认证 Provider" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="1200" y="120" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend-item2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="microservice">
+          <mxGeometry x="1140" y="165" width="50" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend-text2" value="委托用户信息 Provider" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="1200" y="165" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend-item3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="microservice">
+          <mxGeometry x="1140" y="210" width="50" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend-text3" value="HTTP 调用" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="1200" y="210" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend-item4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="microservice">
+          <mxGeometry x="1140" y="255" width="50" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend-text4" value="⚠️ operationWindow 校验 (关键点)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="1200" y="255" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend-item5" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="microservice">
+          <mxGeometry x="1150" y="300" width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend-text5" value="条件判断 / 分支点" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="1200" y="300" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend-item6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#b85450;dashed=1;dashPattern=8 8;" edge="1" parent="microservice">
+          <mxGeometry width="50" height="40" relative="1" as="geometry">
+            <mxPoint x="1140" y="360" as="sourcePoint"/>
+            <mxPoint x="1190" y="360" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-text6" value="所有用户都会经过" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12" vertex="1" parent="microservice">
+          <mxGeometry x="1200" y="345" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- ==================== 注意事项 ==================== -->
+        <mxCell id="note-box" value="⚠️ 重要说明&#xa;&#xa;operationWindow 校验会影响所有用户请求，&#xa;无论 idp 类型如何都会经过此校验。&#xa;&#xa;• ISSUER_REPRESENTATIVE: 从 Token 直接解析，&#xa;  无 HTTP 调用，但仍会经过第一次校验&#xa;&#xa;• ADVISOR_USER: 需要调用 pf-iam/principals，&#xa;  会经过两次 operationWindow 校验" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;" vertex="1" parent="microservice">
+          <mxGeometry x="1100" y="460" width="400" height="200" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

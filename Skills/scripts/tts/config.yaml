@@ -1,0 +1,66 @@
+# TTS Pipeline 配置文件
+# Fish Speech + 长文本旁白生成
+
+fish_speech:
+  # API 端点（本地服务，需先启动 api_server）
+  endpoint: "http://127.0.0.1:8080/v1/tts"
+
+  # 参考音频 ID（对应 fish-speech-src/references/ 目录下的文件夹名）
+  reference_id: "narrator-male"
+
+  # 生成参数（S1-mini 优化）
+  chunk_length: 300      # 每段最大 token 数
+  max_new_tokens: 1024   # 最大生成 token
+
+  # 采样参数（S1-mini 推荐值）
+  top_p: 0.8
+  temperature: 0.8
+  repetition_penalty: 1.1
+
+  # 缓存参考音频编码（提速）
+  use_memory_cache: "on"
+
+  # 请求超时（秒，MPS 推理较慢，需要更长时间）
+  timeout: 180
+
+segmentation:
+  # 每段字数范围（极短段落=极多停顿=更慢的语速）
+  min_chars: 50
+  max_chars: 100
+
+  # 强停顿标点（优先在这些位置切分）
+  strong_breaks: "。！？"
+  # 弱停顿标点（其次选择）
+  weak_breaks: "；"
+  # 最后选择（仅当段落超长时）
+  soft_breaks: "，、"
+
+audio:
+  # 段间静音时长（毫秒）
+  silence_between_ms: 500
+
+  # 段间 crossfade 时长（毫秒，0=禁用）
+  crossfade_ms: 0
+
+  # 输出格式
+  output_format: "m4a"
+
+  # 音频比特率
+  bitrate: "128k"
+
+  # 采样率（与 Fish Speech 输出一致）
+  sample_rate: 44100
+
+output:
+  # 输出目录（相对于 Obsidian vault 根目录）
+  dir: "Daily/TTS-Output"
+
+  # 临时文件目录
+  temp_dir: "/tmp/tts-segments"
+
+retry:
+  # 单段失败重试次数
+  max_retries: 1
+
+  # 重试间隔（秒）
+  retry_delay: 2

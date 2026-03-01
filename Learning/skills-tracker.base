@@ -1,0 +1,89 @@
+summaries:
+  total_skills: values.length
+filters:
+  and:
+    - file.hasTag("skill")
+    - file.ext == "md"
+formulas:
+  status_icon: if(status == "mastered", "✅", if(status == "created", "🛠️", if(status == "practiced", "🔧", if(status == "learning", "📖", "🔍"))))
+  source_icon: if(source == "official", "🏛️", if(source == "community", "👥", "🏠"))
+  category_icon: if(category == "claude-code", "🤖", if(category == "development", "💻", if(category == "productivity", "⚡", "🔧")))
+  days_since: if(learned, ((now() - date(learned)) / 86400000).round(0), "")
+  last_updated: file.mtime.relative()
+properties:
+  skill:
+    displayName: Skill
+  category:
+    displayName: Category
+  status:
+    displayName: Status
+  source:
+    displayName: Source
+  learned:
+    displayName: Learned
+  formula.source_icon:
+    displayName: Src
+  formula.category_icon:
+    displayName: Cat
+  formula.days_since:
+    displayName: Days
+  formula.last_updated:
+    displayName: Updated
+views:
+  - type: table
+    name: All Skills
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - formula.status_icon
+      - skill
+      - formula.category_icon
+      - formula.source_icon
+      - learned
+      - formula.days_since
+    sort:
+      - property: formula.days_since
+        direction: ASC
+    columnSize:
+      note.skill: 180
+      formula.category_icon: 160
+      note.learned: 204
+  - type: table
+    name: By Category
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - formula.category_icon
+      - skill
+      - formula.status_icon
+      - learned
+  - type: table
+    name: Recent
+    filters:
+      and:
+        - learned != ""
+    order:
+      - learned
+      - skill
+      - formula.status_icon
+      - formula.category_icon
+    limit: 10
+  - type: cards
+    name: Cards
+    order:
+      - skill
+      - formula.status_icon
+      - formula.category_icon
+      - formula.source_icon
+  - type: list
+    name: Need Review
+    filters:
+      and:
+        - status != "mastered"
+        - status != "created"
+        - formula.days_since > 7
+    order:
+      - skill
+      - formula.days_since

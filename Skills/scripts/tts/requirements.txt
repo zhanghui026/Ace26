@@ -1,0 +1,4 @@
+# TTS Pipeline 依赖
+ormsgpack>=1.0.0
+httpx>=0.25.0
+pyyaml>=6.0

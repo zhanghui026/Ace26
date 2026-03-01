@@ -1,0 +1,76 @@
+summaries:
+  avg_days: values.filter(value.isType("number")).mean().round(1)
+filters:
+  and:
+    - file.hasTag("task")
+    - file.ext == "md"
+formulas:
+  days_until_due: if(due, ((date(due) - today()) / 86400000).round(0), "")
+  is_overdue: if(due, date(due) < today() && status != "done", false)
+  priority_icon: if(priority == 1, "🔴", if(priority == 2, "🟡", "🟢"))
+  status_icon: if(status == "done", "✅", if(status == "doing", "🔄", "📋"))
+  last_updated: file.mtime.relative()
+properties:
+  status:
+    displayName: 状态
+  priority:
+    displayName: 优先级
+  due:
+    displayName: 截止日
+  formula.days_until_due:
+    displayName: 剩余天数
+  formula.priority_icon:
+    displayName: P
+  formula.last_updated:
+    displayName: 更新于
+views:
+  - type: table
+    name: Active Tasks
+    filters:
+      and:
+        - status != "done"
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - formula.status_icon
+      - file.name
+      - formula.priority_icon
+      - due
+      - formula.days_until_due
+      - formula.last_updated
+    summaries:
+      formula.days_until_due: avg_days
+    columnSize:
+      formula.status_icon: 157
+  - type: table
+    name: Completed
+    filters:
+      and:
+        - status == "done"
+    order:
+      - formula.status_icon
+      - file.name
+      - completed_date
+    limit: 20
+  - type: cards
+    name: Cards
+    filters:
+      not:
+        - status == "done"
+    order:
+      - file.name
+      - formula.priority_icon
+      - formula.status_icon
+      - due
+  - type: list
+    name: Today
+    filters:
+      and:
+        - status != "done"
+        - or:
+            - due == today().format("YYYY-MM-DD")
+            - formula.is_overdue == true
+    order:
+      - file.name
+      - formula.priority_icon

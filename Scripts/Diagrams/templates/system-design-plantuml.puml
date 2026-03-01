@@ -1,0 +1,221 @@
+# PlantUML Templates
+
+## AWS Architecture
+
+```plantuml
+@startuml AWS Architecture
+!include <aws/common>
+!include <aws/Database/AmazonRDS/amazonrds>
+!include <aws/Compute/AmazonEC2/amazonec2>
+!include <aws/NetworkingContentDelivery/AmazonVPC/amazonvpc>
+!include <aws/Storage/AmazonS3/amazons3>
+
+agent "User" as User
+cloudfront "CloudFront" as CF
+amazonvpc "VPC\n10.0.0.0/16" as VPC
+
+package "Public Subnet" {
+  amazonec2 "EC2 Instance" as EC2
+}
+
+package "Private Subnet" {
+  amazonrds "RDS MySQL" as RDS
+}
+
+amazons3 "S3 Bucket" as S3
+
+User --> CF : HTTPS
+CF --> EC2 : Origin
+EC2 --> RDS : Query
+EC2 --> S3 : Store
+
+@enduml
+```
+
+## Use Case Diagram
+
+```plantuml
+@startuml Use Case
+left to right direction
+actor User
+actor Admin
+
+rectangle "System" {
+  usecase "Login" as UC1
+  usecase "Dashboard" as UC2
+  usecase "Admin Panel" as UC3
+  usecase "Reports" as UC4
+
+  User --> UC1
+  User --> UC2
+  User --> UC4
+  Admin --> UC3
+  UC3 ..> UC1 : <<extends>>
+}
+
+@enduml
+```
+
+## Component Diagram
+
+```plantuml
+@startuml Component
+[Web App] as Web
+[API Gateway] as API
+[Auth Service] as Auth
+[User Service] as User
+[Database] as DB
+
+Web --> API : HTTP/REST
+API --> Auth : gRPC
+API --> User : gRPC
+User --> DB : SQL
+
+cloud "AWS" {
+  [Lambda] as Lambda
+  [DynamoDB] as DDB
+}
+
+@enduml
+```
+
+## Deployment Diagram
+
+```plantuml
+@startuml Deployment
+node "Web Server" {
+  component "Nginx" as WEB
+  component "React App" as APP
+}
+
+node "App Server" {
+  component "Node.js" as API
+  component "Express" as EXPRESS
+}
+
+database "PostgreSQL" as DB
+
+WEB --> APP
+APP --> API
+API --> DB
+
+@enduml
+```
+
+## State Diagram
+
+```plantuml
+@startuml State Diagram
+[*] --> Pending
+Pending --> Running : start()
+Running --> Paused : pause()
+Paused --> Running : resume()
+Running --> Completed : finish()
+Running --> Failed : error()
+Completed --> [*]
+Failed --> [*]
+
+@enduml
+```
+
+## Timing Diagram
+
+```plantuml
+@startuml Timing Diagram
+robust "Web" as Web
+robust "API" as API
+robust "DB" as DB
+
+Web is Idle
+API is Idle
+DB is Idle
+
+@0
+Web is Processing
+@+100
+Web -> API : Request
+@+150
+API is Processing
+@+100
+API -> DB : Query
+@+150
+DB is Processing
+@+200
+DB --> API : Result
+@+150
+API --> Web : Response
+@+100
+Web is Idle
+
+@enduml
+```
+
+## Activity Diagram
+
+```plantuml
+@startuml Activity
+start
+:Receive Request;
+if (Valid?) then (Yes)
+  :Process Data;
+  :Save to DB;
+  :Send Response;
+else (No)
+  :Return Error;
+endif
+stop
+
+@enduml
+```
+
+## Wireframe
+
+```plantuml
+@startuml Wireframe
+salt
+{+
+  Login
+  | Username
+  | [________________]
+  | Password
+  | [________________]
+  | [ Login ]  [ Cancel ]
+}
+@enduml
+```
+
+## Gantt Chart
+
+```plantuml
+@startuml Project Gantt
+Project starts 2026-01-01
+[Design] as [DESIGN] lasts 15 days
+[Development] as [DEV] lasts 30 days
+[Testing] as [TEST] lasts 10 days
+[Design] -> [Development]
+[Development] -> [Testing]
+@enduml
+```
+
+---
+
+## Usage in Obsidian
+
+Install the PlantUML plugin, then use:
+
+```plantuml
+@startuml
+your diagram code here
+@enduml
+```
+
+## Online Editor
+
+https://www.plantuml.com/plantuml/uml/
+
+## AWS Icons Library
+
+PlantUML includes AWS icons:
+```plantuml
+!include <awslib>
+```

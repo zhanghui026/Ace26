@@ -1,0 +1,149 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Ralph Loop Workflow" id="ralph-loop-workflow">
+    <mxGraphModel dx="1454" dy="980" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;fontStyle=1;fontColor=#1A1A1A;" value="Ralph Loop - Self-Referential Development Workflow" vertex="1">
+          <mxGeometry height="50" width="1200" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#666666;" value="Iterative improvement through self-referential prompt injection" vertex="1">
+          <mxGeometry height="30" width="1200" x="300" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="col-user" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#333333;" value="用户" vertex="1">
+          <mxGeometry height="30" width="200" x="100" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="col-claude" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#333333;" value="Claude" vertex="1">
+          <mxGeometry height="30" width="200" x="500" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="col-hook" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#333333;" value="Stop Hook" vertex="1">
+          <mxGeometry height="30" width="200" x="1000" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="sep1" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#CCCCCC;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="180" as="sourcePoint" />
+            <mxPoint x="350" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sep2" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1;strokeColor=#CCCCCC;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="180" as="sourcePoint" />
+            <mxPoint x="800" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="step1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#4CAF50;strokeWidth=2;fontSize=14;fontStyle=1;" value="启动循环" vertex="1">
+          <mxGeometry height="60" width="160" x="120" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="step1-detail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4CAF50;strokeWidth=1;fontSize=11;" value="&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;&lt;b&gt;命令:&lt;/b&gt;&lt;br&gt;/ralph-loop &amp;quot;Build API&amp;quot;&lt;br&gt;--max-iterations 10&lt;br&gt;--completion-promise &amp;quot;DONE&amp;quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="120" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow1" edge="1" parent="1" source="step1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#4CAF50;endArrow=classic;endFill=1;" target="step2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="step2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#2196F3;strokeWidth=2;fontSize=14;fontStyle=1;" value="创建状态文件" vertex="1">
+          <mxGeometry height="60" width="160" x="520" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="step2-detail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2196F3;strokeWidth=1;fontSize=11;" value="&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;&lt;b&gt;.claude/ralph-loop.local.md&lt;/b&gt;&lt;br&gt;iteration: 1&lt;br&gt;max_iterations: 10&lt;br&gt;completion_promise: &amp;quot;DONE&amp;quot;&lt;br&gt;prompt: &amp;quot;Build API&amp;quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="630" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="step3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#FF9800;strokeWidth=2;fontSize=14;fontStyle=1;" value="开始工作" vertex="1">
+          <mxGeometry height="60" width="160" x="520" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="step3-detail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FF9800;strokeWidth=1;fontSize=11;" value="&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;• 创建文件&lt;br&gt;• 编写代码&lt;br&gt;• 运行测试&lt;br&gt;• 修复问题&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="520" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow2" edge="1" parent="1" source="step2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#FF9800;endArrow=classic;endFill=1;" target="step3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow3" edge="1" parent="1" source="step3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#FF9800;endArrow=classic;endFill=1;dashed=1;dashPattern=5 5;" target="step4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="580" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow3-label" connectable="0" parent="arrow3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#FF9800;" value="尝试退出" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="step4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#E91E63;strokeWidth=2;fontSize=14;fontStyle=1;" value="拦截退出" vertex="1">
+          <mxGeometry height="60" width="160" x="1020" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="step5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#9C27B0;strokeWidth=2;fontSize=14;fontStyle=1;" value="检查完成条件" vertex="1">
+          <mxGeometry height="60" width="160" x="1020" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow4" edge="1" parent="1" source="step4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#E91E63;endArrow=classic;endFill=1;" target="step5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="condition" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;strokeWidth=2;fontSize=13;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;b&gt;是否完成?&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="1040" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow5" edge="1" parent="1" source="step5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#9C27B0;endArrow=classic;endFill=1;" target="condition" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="not-complete" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#D32F2F;" value="未完成" vertex="1">
+          <mxGeometry height="20" width="80" x="890" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow6" edge="1" parent="1" source="condition" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#D32F2F;endArrow=classic;endFill=1;dashed=1;dashPattern=8 8;" target="step3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="660" />
+              <mxPoint x="860" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow6-label" connectable="0" parent="arrow6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11;fontColor=#D32F2F;fontStyle=1" value="迭代计数 +1&lt;br&gt;重新注入 prompt" vertex="1">
+          <mxGeometry relative="1" x="-0.3" y="2" as="geometry">
+            <mxPoint x="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="complete" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#388E3C;" value="已完成" vertex="1">
+          <mxGeometry height="20" width="80" x="1190" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8FAEC;strokeColor=#00C853;strokeWidth=2;fontSize=14;fontStyle=1;" value="循环结束" vertex="1">
+          <mxGeometry height="60" width="160" x="1020" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="end-detail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#00C853;strokeWidth=1;fontSize=11;" value="&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;• 删除状态文件&lt;br&gt;• 显示迭代次数&lt;br&gt;• 返回最终结果&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="1020" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow7" edge="1" parent="1" source="condition" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#388E3C;endArrow=classic;endFill=1;" target="end" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="660" />
+              <mxPoint x="1260" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conditions-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;strokeWidth=2;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="130" width="380" x="100" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="conditions-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#F57C00;" value="🎯 完成条件" vertex="1">
+          <mxGeometry height="25" width="340" x="120" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="conditions-content" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;" value="&lt;div style=&quot;text-align: left; font-size: 12px; color: #555;&quot;&gt;&lt;span style=&quot;color: #1976D2;&quot;&gt;&lt;b&gt;1. 达到最大迭代次数&lt;/b&gt;&lt;/span&gt;&lt;br&gt;iteration ≥ max_iterations&lt;br&gt;&lt;br&gt;&lt;span style=&quot;color: #D32F2F;&quot;&gt;&lt;b&gt;2. 输出完成承诺&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&amp;lt;promise&amp;gt;DONE&amp;lt;/promise&amp;gt;&lt;br&gt;&lt;span style=&quot;color: #D32F2F; font-size: 10px;&quot;&gt;⚠️ 必须完全真实！不能虚假输出&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="340" x="120" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="selfref-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;strokeWidth=2;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="150" width="380" x="100" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="selfref-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#0277BD;" value="🔄 自我指涉特性" vertex="1">
+          <mxGeometry height="25" width="340" x="120" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="selfref-content" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;" value="&lt;div style=&quot;text-align: left; font-size: 12px; color: #555;&quot;&gt;每次迭代都能看到:&lt;br&gt;&lt;br&gt;• &lt;b&gt;之前创建的文件&lt;/b&gt; - 持续存在&lt;br&gt;• &lt;b&gt;Git 提交历史&lt;/b&gt; - 可见的改进轨迹&lt;br&gt;• &lt;b&gt;测试失败记录&lt;/b&gt; - 需要修复的问题&lt;br&gt;• &lt;b&gt;自己的错误&lt;/b&gt; - 从中学习&lt;br&gt;&lt;br&gt;这创造了 &lt;span style=&quot;color: #0277BD;&quot;&gt;&lt;b&gt;自我认知&lt;/b&gt;&lt;/span&gt; - Claude 能看到&lt;br&gt;自己的过去工作并持续改进&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="340" x="120" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="features-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="150" width="460" x="520" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="features-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#7B1FA2;" value="⚡ 核心特性" vertex="1">
+          <mxGeometry height="25" width="420" x="540" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="features-content" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;" value="&lt;div style=&quot;text-align: left; font-size: 12px; color: #555;&quot;&gt;&lt;span style=&quot;color: #1976D2;&quot;&gt;&lt;b&gt;• 无法手动停止&lt;/b&gt;&lt;/span&gt; - 必须达到完成条件&lt;br&gt;&lt;span style=&quot;color: #388E3C;&quot;&gt;&lt;b&gt;• 相同 Prompt&lt;/b&gt;&lt;/span&gt; - 每次都是同一任务&lt;br&gt;&lt;span style=&quot;color: #F57C00;&quot;&gt;&lt;b&gt;• 迭代可见性&lt;/b&gt;&lt;/span&gt; - 能看到之前的工作&lt;br&gt;&lt;span style=&quot;color: #C2185B;&quot;&gt;&lt;b&gt;• 持续改进&lt;/b&gt;&lt;/span&gt; - 每次都在优化&lt;br&gt;&lt;span style=&quot;color: #7B1FA2;&quot;&gt;&lt;b&gt;• 诚实原则&lt;/b&gt;&lt;/span&gt; - 不能虚假输出完成信号&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="420" x="540" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#999999;" value="Source: ~/.claude/plugins/marketplaces/claude-code-plugins/plugins/ralph-wiggum/ | Created: 2026-01-13" vertex="1">
+          <mxGeometry height="20" width="880" x="100" y="1080" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
