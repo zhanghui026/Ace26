@@ -612,17 +612,7 @@ npx clawhub install <skill-name>
 #### 一次性配置步骤（已完成，仅供参考）
 
 ```bash
-# 1. 在 Google Cloud Console 创建 OAuth Desktop App 凭据，下载 JSON
-# 2. 注册凭据
-gog auth credentials set /path/to/client_secret_xxx.json
-
-# 3. 授权账号（会打开浏览器）
-gog auth add zhanghui026@gmail.com \
-  --services gmail,calendar,drive,contacts,docs,sheets,tasks
-
-# 4. 验证
-gog auth list
-```
+![[MyAgentSwarm_v2]]```
 
 > [!warning] OAuth 测试用户限制
 > OAuth App 在测试模式下（未通过 Google 审核），必须在 Cloud Console → OAuth consent screen → Test users 中手动添加账号，否则报 `Error 403: access_denied`。个人使用无需申请审核，加进白名单即可。
