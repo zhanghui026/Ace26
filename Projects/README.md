@@ -2,12 +2,12 @@
 aliases: [Projects, Project Index]
 tags: [moc, projects, 2026]
 created: 2026-01-11
-updated: 2026-01-11
+updated: 2026-03-26
 ---
 
 # Projects
 
-> 2026 年工程项目管理中心
+> ~/workspace 项目摘要中心
 
 ---
 
@@ -15,69 +15,91 @@ updated: 2026-01-11
 
 | Action | Description |
 |--------|-------------|
-| [[Templates/Project-Template\|+ New Project]] | 创建新项目 |
+| [[Templates/Project-Card\|+ New Project Card]] | 创建项目卡片 |
+| [[Catalog/README\|GitHub Trending Catalog]] | Trending 分类目录 |
 | [[Home\|Dashboard]] | 返回主页 |
 
 ---
 
-## Active Projects
+## All Project Cards
 
 ```dataview
-TABLE status, priority, file.mtime as "Updated"
+TABLE category, status, language, last_commit as "Last Commit"
 FROM "Projects"
-WHERE file.name != "README"
-SORT priority ASC
+WHERE type = "project-card"
+SORT category ASC, status ASC
 ```
 
 ---
 
-## Project Status Overview
+## By Category
 
-| Status | Icon | Description |
-|--------|------|-------------|
-| Planning | `Planning` | 规划中 |
-| In Progress | `Active` | 进行中 |
-| On Hold | `Paused` | 暂停 |
-| Completed | `Done` | 已完成 |
+### AI Agents
+> AI 智能体平台与框架
+
+```dataview
+TABLE status, language, stack
+FROM "Projects/AI-Agents"
+WHERE type = "project-card"
+SORT status ASC
+```
+
+### AI Skills
+> AI 能力模块
+
+```dataview
+TABLE status, language
+FROM "Projects/AI-Skills"
+WHERE type = "project-card"
+SORT status ASC
+```
+
+### Apps
+> 应用程序
+
+```dataview
+TABLE status, language
+FROM "Projects/Apps"
+WHERE type = "project-card"
+SORT status ASC
+```
+
+### Enterprise
+> 企业/业务系统
+
+```dataview
+TABLE status, language
+FROM "Projects/Enterprise"
+WHERE type = "project-card"
+SORT status ASC
+```
+
+### Experiments
+> 实验与学习项目
+
+```dataview
+TABLE status, language
+FROM "Projects/Experiments"
+WHERE type = "project-card"
+SORT status ASC
+```
+
+### External
+> Cloned 外部项目 (~/workspace/github/)
+
+```dataview
+TABLE status, language, github_url as "GitHub"
+FROM "Projects/External"
+WHERE type = "project-card"
+SORT title ASC
+```
 
 ---
 
-## Project Categories
+## Plans
 
-### Engineering
-> 技术工程项目
-
-- *No projects yet*
-
-### Personal
-> 个人项目
-
-- *No projects yet*
-
-### Learning
-> 学习相关项目
-
-- [[Learning/Makepad Learning Roadmap\|Makepad Learning]]
-
----
-
-## Create New Project
-
-1. Copy [[Templates/Project-Template\|Project Template]]
-2. Rename to `Projects/[Project-Name].md`
-3. Fill in project details
-4. Add to relevant category above
-
----
-
-## Archive
-
-Completed projects move to [[Archives/]]
-
----
-
-> [!tip] Pro Tip
-> Use tags like `#project/engineering` or `#project/personal` for filtering
+- [[Projects/Plans/fish-speech-local|Fish Speech Local]]
+- [[Projects/Plans/MAGIC_LINKS_IMPLEMENTATION_PLAN|Magic Links Plan]]
 
 ---
 

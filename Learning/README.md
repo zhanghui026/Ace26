@@ -43,6 +43,8 @@ Learning/
 > Claude Code、Ampcode、Openclaw、AI Agent 工作流相关
 
 **Claude Code**
+- [[claude-code-keybindings|Claude Code Keybindings]] - 快捷键参考 ⌨️
+- [[claude-code-claude-md-guide|CLAUDE.md Best Practices]] - 最佳实践指南
 - [[ai-tools/claude-code-opus-guide|Claude Code Opus Guide]] - Opus 使用指南
 - [[ai-tools/claude-code-vs-ampcode|Claude Code vs Ampcode]] - 工具对比分析
 - [[ai-tools/claude-opus-design-prompts|Claude Opus Design Prompts]] - 设计提示词

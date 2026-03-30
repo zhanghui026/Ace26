@@ -24,14 +24,22 @@ updated: 2026-01-11
 ## Areas
 
 ### Projects
-> 2026 年工程项目管理
+> ~/workspace 项目摘要中心
 
 - [[Projects/README\|Projects Overview]]
-- Status: `Planning`
+- [[Projects/AI-Agents/openclaw\|OpenClaw]] · [[Projects/AI-Agents/pi-mono\|Pi-Mono]] · [[Projects/AI-Agents/pi-mono-swarm\|Swarm]]
+- [[Projects/Apps/airead\|AiRead]] · [[Projects/Enterprise/ip\|IP System]]
+
+### Catalog
+> GitHub Trending 分类目录
+
+- [[Catalog/README\|Trending Catalog (1194 repos, 42 subcategories)]]
+- [[Daily/GitHub-Trending/GitHub-Trending-Category-Index\|Category Index (raw)]]
 
 ### Learning
 > 学习笔记与进度
 
+- [[Learning/claude-code-keybindings\|Claude Code Keybindings 快捷键参考]]
 - [[Learning/claude-code-opus-guide\|Claude Code + Opus 使用指南]]
 - [[Learning/openclaw-agent-swarm-elvis\|Agent Swarm 原文翻译 (Elvis/OpenClaw)]]
 - [[Learning/agent-swarm-setup-guide\|Agent Swarm 实战指南 (六工具版)]]
@@ -52,7 +60,7 @@ updated: 2026-01-11
 ### Daily
 > 每日 Worksheet 与记录
 
-- [[Daily/GitHub-Trending/README\|GitHub Trending]]
+- [[Daily/GitHub-Trending/README\|GitHub Trending 日报]]
 
 ---
 
@@ -124,4 +132,4 @@ LIMIT 10
 
 ---
 
-*Last updated: 2026-01-11*
+*Last updated: 2026-03-26*

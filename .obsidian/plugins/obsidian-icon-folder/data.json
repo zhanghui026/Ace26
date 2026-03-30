@@ -1,0 +1,83 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": "#445b88",
+    "recentlyUsedIcons": [
+      "LiBookKey",
+      "LiFileQuestion",
+      "LiBook",
+      "LiNotebookText",
+      "LiBookOpenText"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Daily": "LiCalendar",
+  "Projects": "LiRocket",
+  "Learning": "LiBookOpen",
+  "Skills": "LiCpu",
+  "Investments": "LiTrendingUp",
+  "Inbox": "LiInbox",
+  "Templates": "LiLayoutTemplate",
+  "Clippings": "LiScissors",
+  "AceLogs": "LiBookA",
+  "Archives": "LiArchive",
+  "Trash": "LiTrash",
+  "Catalog": "LiKanban",
+  "Catalog/GitHub-Trending": {
+    "iconName": "LiGithub",
+    "iconColor": "#985d93"
+  },
+  "Catalog/README.md": "LiFile",
+  "Projects/Pi": "LiPi",
+  "Learning/pm-skills": "LiStars",
+  "Notes": {
+    "iconName": "LiNotebook",
+    "iconColor": "#10da28"
+  },
+  "Notes/pm-lifecycle-skills-guide": "LiBookOpenText",
+  "Notes/pm-lifecycle-skills-guide/01-Day-1-2-JTBD-Value-Proposition.md": "LiNotebookText",
+  "Notes/pm-lifecycle-skills-guide/00-30Day-Learning-Guide.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/00-PM-Skills-Overview.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/02-Day-1-2-Interactive-Session.md": {
+    "iconName": "LiFileQuestion",
+    "iconColor": "#d7da0b"
+  },
+  "Notes/pm-lifecycle-skills-guide/03-Day-3-4-Mom-Test-Interview.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/04-Day-3-4-Interactive-Session.md": {
+    "iconName": "LiFileQuestion",
+    "iconColor": "#c4ac12"
+  },
+  "Notes/pm-lifecycle-skills-guide/05-Day-5-6-User-Personas.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/06-Day-5-6-Interactive-Session.md": "LiFileQuestion",
+  "Notes/pm-lifecycle-skills-guide/07-Day-7-Customer-Journey-Map.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/08-Day-7-Interactive-Session.md": {
+    "iconName": "LiFileQuestion",
+    "iconColor": "#ebe314"
+  },
+  "Notes/pm-lifecycle-skills-guide/09-Day-8-9-Lean-Canvas.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/09a-Day-8-9-Lean-Canvas-Deep-Dive.md": "LiBookKey",
+  "Notes/pm-lifecycle-skills-guide/10-Day-8-9-Interactive-Session.md": "LiFileQuestion"
+}

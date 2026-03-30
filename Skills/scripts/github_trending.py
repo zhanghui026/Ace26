@@ -5,6 +5,7 @@ GitHub Trending Top 10 Tracker
 增强版: 包含分类分析、关注度评级、总结简报
 """
 
+import os
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime
@@ -389,5 +390,85 @@ def main():
     except Exception as e:
         print(f"Error generating/saving markdown: {e}")
 
+# 本地仓库同步配置
+LOCAL_REPO_BASE = Path.home() / "workspace" / "github"
+
+
+def sync_local_repo(owner: str, repo: str) -> Path:
+    """
+    同步本地仓库: 存在则 pull，不存在则 shallow clone
+    """
+    repo_path = LOCAL_REPO_BASE / owner / repo
+    
+    if repo_path.exists():
+        print(f"  📦 已存在: {owner}/{repo} → 拉取最新...")
+        result = os.system(f"cd {repo_path} && git pull --ff-only")
+        if result != 0:
+            print(f"  ⚠️ pull 失败，尝试 rebase...")
+            os.system(f"cd {repo_path} && git fetch origin && git rebase")
+    else:
+        print(f"  ⬇️ 克隆: {owner}/{repo}...")
+        os.makedirs(repo_path.parent, exist_ok=True)
+        result = os.system(f"git clone --depth 1 https://github.com/{owner}/{repo}.git {repo_path}")
+        if result != 0:
+            print(f"  ❌ 克隆失败")
+            return None
+    
+    return repo_path if repo_path.exists() else None
+
+
+def sync_repos_from_trending(trending_file: Path, limit: int = 3) -> list:
+    """
+    从 Trending 文件中提取热门项目并同步到本地
+    """
+    import yaml
+    
+    content = trending_file.read_text()
+    # 提取 repo 链接
+    repos = []
+    for match in re.findall(r'\[([^\]]+)\]\(https://github\.com/([^)]+)\)', content):
+        repo_name = match[1]  # owner/repo
+        owner = repo_name.split('/')[0]
+        repo = repo_name.split('/')[1]
+        repos.append((owner, repo))
+        if len(repos) >= limit:
+            break
+    
+    synced = []
+    for owner, repo in repos:
+        path = sync_local_repo(owner, repo)
+        if path:
+            synced.append((owner, repo, path))
+    
+    return synced
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--sync":
+        # 同步模式: --sync owner/repo [owner/repo ...]
+        if len(sys.argv) < 2:
+            print("Usage: python github_trending.py --sync owner/repo [owner/repo ...]")
+            sys.exit(1)
+        
+        for arg in sys.argv[2:]:
+            if '/' in arg:
+                owner, repo = arg.split('/', 1)
+                sync_local_repo(owner, repo)
+            else:
+                print(f"  ⚠️ 跳过无效格式: {arg}")
+    
+    elif len(sys.argv) > 1 and sys.argv[1] == "--sync-today":
+        # 同步今日 Trending Top 3
+        today = datetime.now().strftime("%Y-%m-%d")
+        trending_file = OBSIDIAN_PATH / f"{today}.md"
+        
+        if trending_file.exists():
+            print(f"从 {trending_file} 同步 Top 3 项目...")
+            synced = sync_repos_from_trending(trending_file, limit=3)
+            print(f"\n✅ 已同步 {len(synced)} 个项目到 ~/workspace/github/")
+        else:
+            print(f"❌ 今日 Trending 文件不存在: {trending_file}")
+            print("请先运行 python github_trending.py 获取数据")
+    
+    else:
+        main()

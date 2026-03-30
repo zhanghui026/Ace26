@@ -4,7 +4,7 @@
 
 ## CLIProxyAPI 图片生成
 
-### 📚 [完整使用指南](./CLIProxyAPI图片生成使用指南.md)
+### 📚 [完整使用指南](CLIProxyAPI图片生成使用指南.md)
 **适合人类深度学习**
 - 详细的 API 说明和使用方法
 - 完整的 curl 命令示例
@@ -13,13 +13,13 @@
 - 23 KB | 1000+ 行
 
 **关键章节：**
-- [快速开始](./CLIProxyAPI图片生成使用指南.md#快速开始)
-- [获取可用模型列表](./CLIProxyAPI图片生成使用指南.md#获取可用模型列表)
-- [使用 curl 生成图片](./CLIProxyAPI图片生成使用指南.md#使用-curl-生成图片)
-- [完整工作流程](./CLIProxyAPI图片生成使用指南.md#完整工作流程)
-- [API 参考](./CLIProxyAPI图片生成使用指南.md#api-参考)
+- [快速开始](CLIProxyAPI图片生成使用指南.md#快速开始)
+- [获取可用模型列表](CLIProxyAPI图片生成使用指南.md#获取可用模型列表)
+- [使用 curl 生成图片](CLIProxyAPI图片生成使用指南.md#使用-curl-生成图片)
+- [完整工作流程](CLIProxyAPI图片生成使用指南.md#完整工作流程)
+- [API 参考](CLIProxyAPI图片生成使用指南.md#api-参考)
 
-### 🤖 [AI 快速学习版](./CLIProxyAPI图片生成-AI快速学习版.md)
+### 🤖 [AI 快速学习版](CLIProxyAPI图片生成-AI快速学习版.md)
 **专为 AI 助手优化**
 - 精简核心概念
 - 关键命令集合
@@ -28,10 +28,10 @@
 - 16 KB | 600+ 行
 
 **关键章节：**
-- [核心架构](./CLIProxyAPI图片生成-AI快速学习版.md#核心架构)
-- [最小可用命令集](./CLIProxyAPI图片生成-AI快速学习版.md#最小可用命令集)
-- [Python 通用解析代码](./CLIProxyAPI图片生成-AI快速学习版.md#python-通用解析代码)
-- [关键要点总结](./CLIProxyAPI图片生成-AI快速学习版.md#关键要点总结)
+- [核心架构](CLIProxyAPI图片生成-AI快速学习版.md#核心架构)
+- [最小可用命令集](CLIProxyAPI图片生成-AI快速学习版.md#最小可用命令集)
+- [Python 通用解析代码](CLIProxyAPI图片生成-AI快速学习版.md#python-通用解析代码)
+- [关键要点总结](CLIProxyAPI图片生成-AI快速学习版.md#关键要点总结)
 
 ---
 
@@ -113,12 +113,12 @@ cproxy
 ## 使用建议
 
 ### 对于人类用户
-1. 首次学习：阅读[完整使用指南](./CLIProxyAPI图片生成使用指南.md)
+1. 首次学习：阅读[完整使用指南](CLIProxyAPI图片生成使用指南.md)
 2. 快速查找：使用本 README 的快速命令参考
 3. 深入了解：查看完整指南的相关章节
 
 ### 对于 AI 助手
-1. 快速掌握：优先阅读 [AI 快速学习版](./CLIProxyAPI图片生成-AI快速学习版.md)
+1. 快速掌握：优先阅读 [AI 快速学习版](CLIProxyAPI图片生成-AI快速学习版.md)
 2. 关键信息：记住"关键要点总结"章节
 3. 实际应用：使用"最小可用命令集"和"Python 通用解析代码"
 

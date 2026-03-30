@@ -1,0 +1,20 @@
+/* === Custom Callout Types === */
+/* 保持克制：仅定义几个常用的自定义 callout */
+
+/* north-star: 每日目标/北极星 */
+.callout[data-callout="north-star"] {
+  --callout-color: 158, 158, 158;
+  --callout-icon: sparkle;
+}
+
+/* area: 领域/区域卡片 */
+.callout[data-callout="area"] {
+  --callout-color: 130, 130, 170;
+  --callout-icon: layout-grid;
+}
+
+/* quick: 快捷入口/动作 */
+.callout[data-callout="quick"] {
+  --callout-color: 140, 160, 140;
+  --callout-icon: zap;
+}

@@ -6,12 +6,12 @@ category: productivity
 status: practiced
 source: community
 learned: 2026-02-23
-updated: 2026-02-23
+updated: 2026-03-10
 ---
 
 # Ghostty 终端配置
 
-> Ghostty 1.2.3 | macOS | GPU-accelerated terminal emulator written in Zig
+> Ghostty 1.3.0 | macOS | GPU-accelerated terminal emulator written in Zig
 
 ## 文件结构
 
@@ -35,7 +35,9 @@ alias gtheme="~/.config/ghostty/switch-theme.sh"
 |------|------|------|
 | **字体** | JetBrainsMono Nerd Font 14pt | 加粗渲染 + 编程连字 (calt/liga) |
 | **窗口** | 0.9 透明度 + blur 20 | 毛玻璃效果，透明标题栏 |
-| **分屏区分** | unfocused-split-opacity = 0.55 | 非焦点分屏明显变暗，fill 跟随主题色 |
+| **分屏** | unfocused-split-opacity = 0.55 | 非焦点分屏变暗，zoom 时可导航 |
+| **目录继承** | 标签/分屏继承，新窗口不继承 | 1.3 新增细粒度控制 |
+| **通知** | 长命令完成桌面通知 | 切后台 30s 后完成的命令触发通知 |
 | **光标** | bar 样式 + 闪烁 | 0.8 透明度 |
 | **Quick Terminal** | Ctrl+\` 全局唤出 | 顶部下拉，自动隐藏，0.15s 动画 |
 | **macOS** | Option 当 Alt 键 | 支持 Option+B/F 按词跳转 |
@@ -59,14 +61,24 @@ alias gtheme="~/.config/ghostty/switch-theme.sh"
 | `Cmd+Alt+方向键` | 在分屏间移动焦点 |
 | `Cmd+Shift+E` | 均分所有分屏 |
 | `Cmd+Shift+F` | 当前分屏全屏/还原 |
+| `Ctrl+Shift+R` | 进入分屏 resize 模式（方向键调整，Esc 退出） |
+
+### 搜索 (1.3 新增)
+| 快捷键 | 功能 |
+|--------|------|
+| `Cmd+F` | Scrollback 搜索 |
+| `Cmd+G` | 跳转到下一个匹配 |
+| `Shift+Cmd+G` | 跳转到上一个匹配 |
 
 ### 其他
-| 快捷键              | 功能            |
-| ---------------- | ------------- |
-| `Ctrl+\``        | 全局 Quake 下拉终端 |
-| `Cmd+Shift+,`    | 重载配置          |
-| `Cmd+Plus/Minus` | 放大/缩小字体       |
-| `Cmd+0`          | 重置字体大小        |
+| 快捷键 | 功能 |
+|--------|------|
+| `Ctrl+\`` | 全局 Quake 下拉终端 |
+| `Cmd+Shift+,` | 重载配置 |
+| `Cmd+Plus/Minus` | 放大/缩小字体 |
+| `Cmd+0` | 重置字体大小 |
+| `Cmd+Shift+O` | 切换背景透明度 |
+| `Cmd+Shift+\`` | 下一个 Ghostty 窗口 |
 
 ## Quick Terminal（Quake 下拉终端）
 
@@ -113,7 +125,63 @@ quick-terminal-animation-duration = 0.15  # 150ms 滑出/收回动画
 keybind = global:ctrl+grave_accent=toggle_quick_terminal  # Ctrl+` 全局热键
 ```
 
+### Quick Terminal 环境变量 (1.3 新增)
+
+1.3 自动设置 `GHOSTTY_QUICK_TERMINAL` 环境变量。在 `~/.zshrc` 中据此使用简短 prompt：
+
+```bash
+elif [[ -n "$GHOSTTY_QUICK_TERMINAL" ]]; then
+  PROMPT='⚡ %1~ %# '
+  RPROMPT=''
+```
+
 > **与 iTerm2 热键窗口的区别**: iTerm2 的 Hotkey Window 功能类似但需要额外配置 Profile。Ghostty 的 Quick Terminal 是内置原生功能，配置更简单，动画更流畅，内存占用更低。
+
+---
+
+## 命令完成通知 (1.3 新增)
+
+在切到其他窗口后，长时间运行的命令（>30s）完成时会收到 macOS 桌面通知。跑测试、编译、AI 长任务时非常有用。
+
+```ini
+notify-on-command-finish = unfocused
+notify-on-command-finish-action = no-bell,notify
+notify-on-command-finish-after = 30s
+```
+
+| 值 | 说明 |
+|------|------|
+| `unfocused` | 仅终端窗口不在前台时通知 |
+| `always` | 任何情况都通知 |
+| `no-bell,notify` | 不响铃，只弹桌面通知 |
+
+---
+
+## Key Tables — 分屏 Resize 模式 (1.3 新增)
+
+Key Tables 是模态快捷键（类似 vim 模式）。进入 resize 模式后，方向键调整分屏大小，Esc 退出。
+
+```ini
+keybind = ctrl+shift+r=activate_key_table:resize
+keybind = resize/arrow_up=resize_split:up,10
+keybind = resize/arrow_down=resize_split:down,10
+keybind = resize/arrow_left=resize_split:left,10
+keybind = resize/arrow_right=resize_split:right,10
+keybind = resize/escape=deactivate_key_table
+keybind = resize/catch_all=ignore
+```
+
+操作流程：`Ctrl+Shift+R` → 方向键反复调整 → `Esc` 退出。`catch_all=ignore` 防止调整时误输入。
+
+---
+
+## Scrollback 搜索 (1.3 新增)
+
+开箱即用，无需配置。搜索在独立线程运行，不影响终端 I/O。
+
+- `Cmd+F` 打开搜索框
+- `Cmd+G` 下一个匹配
+- `Shift+Cmd+G` 上一个匹配
 
 ---
 
@@ -181,100 +249,31 @@ ghostty +list-themes
 
 ## 完整配置文件
 
-```ini
-# ============================================
-# Ghostty Terminal - Complete Configuration
-# ============================================
-# File: ~/.config/ghostty/config
-# Reload: Cmd+Shift+, (macOS)
-# View options: ghostty +show-config --default --docs
+> 完整配置见 `~/.config/ghostty/config`，此处省略以避免重复维护。使用 `ghostty +show-config` 查看当前生效配置。
 
-# --- Typography ---
-font-family = JetBrainsMono Nerd Font
-font-size = 14
-font-thicken = true
-font-thicken-strength = 200
-adjust-cell-height = 2
-font-feature = calt
-font-feature = liga
+## 1.3.0 升级受益的 Bug Fix
 
-# --- Theme and Colors ---
-config-file = /Users/zhanghui/.config/ghostty/theme-current
+| Issue | 修复内容 |
+|-------|---------|
+| #10251 | Claude Code emoji/hyperlink 密集输出导致内存泄漏 |
+| #9905 | Fish Ctrl+L 历史丢失（CSI Scroll Up 保留 scrollback） |
+| #9588 | Quick Terminal 重启后状态恢复 |
+| #10341 | zsh 窗口标题 `\n` 问题 |
+| #10863 | Cmd+点击 `~` 路径正确展开 home 目录 |
 
-# --- Window and Appearance ---
-background-opacity = 0.9
-background-blur-radius = 20
-macos-titlebar-style = transparent
-window-padding-x = 10
-window-padding-y = 8
-window-save-state = always
-window-theme = auto
-window-inherit-working-directory = true
-window-inherit-font-size = true
-resize-overlay = after-first
+## 其他 1.3 值得了解的功能
 
-# --- Unfocused Split Dimming ---
-unfocused-split-opacity = 0.55
-
-# --- Cursor ---
-cursor-style = bar
-cursor-style-blink = true
-cursor-opacity = 0.8
-
-# --- Mouse ---
-mouse-hide-while-typing = true
-copy-on-select = clipboard
-link-url = true
-
-# --- macOS Specific ---
-macos-option-as-alt = true
-confirm-close-surface = true
-auto-update = check
-
-# --- Quick Terminal (Quake-style dropdown) ---
-quick-terminal-position = top
-quick-terminal-screen = mouse
-quick-terminal-autohide = true
-quick-terminal-animation-duration = 0.15
-
-# --- Security ---
-clipboard-paste-protection = true
-clipboard-paste-bracketed-safe = true
-
-# --- Shell Integration ---
-shell-integration = detect
-
-# --- Keybindings ---
-keybind = cmd+t=new_tab
-keybind = cmd+shift+left=previous_tab
-keybind = cmd+shift+right=next_tab
-keybind = cmd+w=close_surface
-keybind = cmd+d=new_split:right
-keybind = cmd+shift+d=new_split:down
-keybind = cmd+alt+left=goto_split:left
-keybind = cmd+alt+right=goto_split:right
-keybind = cmd+alt+up=goto_split:top
-keybind = cmd+alt+down=goto_split:bottom
-keybind = cmd+plus=increase_font_size:1
-keybind = cmd+minus=decrease_font_size:1
-keybind = cmd+zero=reset_font_size
-keybind = global:ctrl+grave_accent=toggle_quick_terminal
-keybind = cmd+shift+e=equalize_splits
-keybind = cmd+shift+f=toggle_split_zoom
-keybind = cmd+shift+comma=reload_config
-
-# --- Clipboard ---
-clipboard-read = ask
-clipboard-write = allow
-
-# --- Performance ---
-scrollback-limit = 25000000
-bold-is-bright = true
-```
+- **只读终端**: Command Palette 或绑定 `toggle_readonly`，监控面板防误输入
+- **双击标签页重命名**: macOS 原生支持，无需配置
+- **右键标签页设置颜色**: 视觉区分不同项目/环境
+- **Session 搜索**: Command Palette 中按标题或工作目录搜索所有终端
+- **AppleScript 自动化**: 预览功能，可脚本化控制窗口/标签/分屏
+- **原生滚动条**: 默认跟随系统设置（`scrollbar = system`）
 
 ## 参考来源
 
 - 初始配置: [davila7/ghostty_config](https://gist.github.com/davila7/5b07f55a6e65a06c121da9702d10c2e2)
 - [Ghostty 官方文档](https://ghostty.org/docs)
+- [Ghostty 1.3.0 Release Notes](https://ghostty.org/docs/help/release-notes#1.3.0)
 - [Ghostty 配置在线工具](https://ghostty.zerebos.com)
 - [A Minimal Ghostty Config](https://samuellawrentz.com/blog/minimal-ghostty-config/)

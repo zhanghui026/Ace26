@@ -6,17 +6,17 @@ category: automation
 status: practiced
 source: self
 learned: 2026-03-01
-updated: 2026-03-01
+updated: 2026-03-25
 ---
 
 # OpenClaw 双 Bot 配置：Ace (MacBook) + Alita (Mac Mini)
 
 ## 架构
 
-| Bot | 机器 | 渠道 | 角色 |
-| --- | --- | --- | --- |
-| Ace 🂡 | MacBook | Discord + (other) | 私人/高权限任务 |
-| Alita ⚔️ | Mac Mini | Discord + Telegram | Guild 日常对话 |
+| Bot | 机器 | 渠道 | 角色 | 版本 |
+| --- | --- | --- | --- | --- |
+| Ace 🂡 | MacBook | Discord + (other) | 私人/高权限任务 | OpenClaw 2026.3.23-2 |
+| Alita ⚔️ | Mac Mini | Discord + Telegram | Guild 日常对话 | OpenClaw 2026.3.23-2 |
 
 两个 Bot 同一个 Guild (`1476234151685259304`)，`requireMention: true` 确保各自只响应 `@自己` 的消息。
 
@@ -111,13 +111,13 @@ Discord 中 `@Alita 你好` → 响应 + ⚡ reaction = 成功。
 
 | 优先级 | Ace 🂡 (MacBook) | Alita ⚔️ (Mac Mini) |
 | --- | --- | --- |
-| **Primary** | `zhipu/glm-5` | `openai-codex/gpt-5.3-codex` |
-| Fallback #1 | `zhipu/glm-4.7` | `zhipu/glm-5` |
-| Fallback #2 | `openai-codex/gpt-5.3-codex` | `zhipu/glm-4.7` |
-| Fallback #3 | `zhipu/glm-4.5-airx` | `zhipu/glm-4.5-airx` |
-| Fallback #4 | `openai/gpt-5.2-codex` | `openai-codex/gpt-5.2-codex` |
+| **Primary** | `openai-codex/gpt-5.4` | `openai-codex/gpt-5.4` |
+| Fallback #1 | `openai-codex/gpt-5.3-codex` | `openai-codex/gpt-5.3-codex` |
+| Fallback #2 | `zhipu/glm-5` | `openai-codex/gpt-5.2-codex` |
+| Fallback #3 | `zhipu/glm-4.7` | `openai-codex/gpt-5.2` |
+| Fallback #4+ | zhipu 系列 | openai-codex + zhipu 系列 |
 
-> **设计意图**：Ace 偏"管家型"（GLM 推理优先，中文能力强），Alita 偏"战斗型"（Codex 编码优先，代码能力强）。两者 fallback 链互补，确保至少有一条路径可用。
+> **2026-03-25 更新**：两台 primary 均已切换到 `gpt-5.4`。Ace 偏"管家型"（GLM fallback 靠前），Alita 偏"战斗型"（Codex fallback 靠前）。
 
 ### 模型池对比
 
@@ -163,9 +163,18 @@ Discord 中 `@Alita 你好` → 响应 + ⚡ reaction = 成功。
 | 快速辅助 / 轻量任务 | `openai-codex/gpt-5.3-codex-spark` | 轻量高速 |
 | 超长文档 | `zhipu/glm-4-long` | 1M context |
 
+## 版本历史
+
+| 日期 | 版本 | 备注 |
+| --- | --- | --- |
+| 2026-03-25 | 2026.3.23-2 | Node 升级后重装。Ace 需移除 openrouter provider（缺 API Key 导致启动失败）；Alita 需重新 load launchd 服务 |
+| 2026-03-09 | 2026.3.8 | Alita 首次配置此版本 |
+
 ## 注意事项
 
 - 两台机器的 `openclaw.json` **完全独立**，互不影响
 - Mac Mini 用 `macmini-lan`（LAN）连接，Tailscale 地址偶尔超时
 - SSH user 是 `huibot`（非 `zhanghui`）
 - Telegram 渠道在 Mac Mini 保留，Alita 同时服务两个渠道
+- **升级注意**：新版对 `${ENV_VAR}` 校验更严格，配置中引用但未设置的环境变量会阻止启动
+- **Ace 已移除 openrouter provider**（2026-03-25），后续如需恢复需同时在 plist 和 openclaw.json 中配置 `OPENROUTER_API_KEY`

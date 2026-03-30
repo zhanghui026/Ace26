@@ -228,7 +228,7 @@ def detect_your_signal(date: datetime) -> List[Dict]:
 
 - [[Skills/Skills Mastery]] - 技能总览
 - [[Superpowers]] - 工作流方法论
-- [[CLAUDE.md]] - 项目指南
+- [[CLAUDE]] - 项目指南
 
 ---
 
