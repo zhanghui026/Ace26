@@ -44,14 +44,12 @@
   "Clippings": "LiScissors",
   "AceLogs": "LiBookA",
   "Archives": "LiArchive",
-  "Trash": "LiTrash",
   "Catalog": "LiKanban",
   "Catalog/GitHub-Trending": {
     "iconName": "LiGithub",
     "iconColor": "#985d93"
   },
   "Catalog/README.md": "LiFile",
-  "Projects/Pi": "LiPi",
   "Learning/pm-skills": "LiStars",
   "Notes": {
     "iconName": "LiNotebook",
@@ -79,5 +77,7 @@
   },
   "Notes/pm-lifecycle-skills-guide/09-Day-8-9-Lean-Canvas.md": "LiBook",
   "Notes/pm-lifecycle-skills-guide/09a-Day-8-9-Lean-Canvas-Deep-Dive.md": "LiBookKey",
-  "Notes/pm-lifecycle-skills-guide/10-Day-8-9-Interactive-Session.md": "LiFileQuestion"
+  "Notes/pm-lifecycle-skills-guide/10-Day-8-9-Interactive-Session.md": "LiFileQuestion",
+  "Notes/pm-lifecycle-skills-guide/11-Day-10-SWOT-Analysis.md": "LiBook",
+  "Notes/pm-lifecycle-skills-guide/11a-Day-10-SWOT-Deep-Dive.md": "LiBookKey"
 }

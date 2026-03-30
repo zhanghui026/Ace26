@@ -13,19 +13,29 @@ fi
 
 WORD_COUNT=$(wc -w < "$REPORT" | tr -d ' ')
 
-# Count required sections
-SECTIONS=("Philosophical Foundations" "Aesthetic Theory" "Cognitive Science" "AI and Automation" "Interdisciplinary Perspectives" "Contemporary Debates")
+# Count required sections (using flexible matching)
 SECTION_COUNT=0
-for section in "${SECTIONS[@]}"; do
-    if grep -qi "$section" "$REPORT"; then
-        ((SECTION_COUNT++))
-    fi
-done
-COMPLETENESS=$((SECTION_COUNT * 100 / ${#SECTIONS[@]}))
+
+# Check for Philosophical Foundations
+if grep -qi "Philosophical Foundations" "$REPORT"; then SECTION_COUNT=$((SECTION_COUNT + 1)); fi
+# Check for Aesthetic Theory  
+if grep -qi "Aesthetic Theory" "$REPORT"; then SECTION_COUNT=$((SECTION_COUNT + 1)); fi
+# Check for Cognitive Science
+if grep -qi "Cognitive Science" "$REPORT"; then SECTION_COUNT=$((SECTION_COUNT + 1)); fi
+# Check for AI and Automation (with variations)
+if grep -qiE "AI [&a]nd? Automation|AI & Automation" "$REPORT"; then SECTION_COUNT=$((SECTION_COUNT + 1)); fi
+# Check for Interdisciplinary Perspectives
+if grep -qi "Interdisciplinary Perspectives" "$REPORT"; then SECTION_COUNT=$((SECTION_COUNT + 1)); fi
+# Check for Contemporary Debates
+if grep -qi "Contemporary Debates" "$REPORT"; then SECTION_COUNT=$((SECTION_COUNT + 1)); fi
+
+# Total sections to check
+TOTAL_SECTIONS=6
+COMPLETENESS=$((SECTION_COUNT * 100 / TOTAL_SECTIONS))
 
 # Estimate depth based on word count distribution
 # More words per section = deeper coverage
-WORDS_PER_SECTION=$((WORD_COUNT / ${#SECTIONS[@]}))
+WORDS_PER_SECTION=$((WORD_COUNT / TOTAL_SECTIONS))
 if [[ $WORDS_PER_SECTION -ge 500 ]]; then
     DEPTH_SCORE=100
 elif [[ $WORDS_PER_SECTION -ge 300 ]]; then
@@ -39,9 +49,9 @@ else
 fi
 
 # Count citations (looking for parenthetical citations and reference patterns)
-CITATION_COUNT=$(grep -oE '\([A-Z][a-z]+,?[[:space:]]*[0-9]{4}\)' "$REPORT" | wc -l | tr -d ' ')
+CITATION_COUNT=$(grep -oE '\([A-Z][a-z]+,?[[:space:]]*[0-9]{4}\)' "$REPORT" 2>/dev/null | wc -l | tr -d ' ') || CITATION_COUNT=0
 # Also count bracketed citations
-CITATION_COUNT2=$(grep -oE '\[[0-9]+\]' "$REPORT" | wc -l | tr -d ' ')
+CITATION_COUNT2=$(grep -oE '\[[0-9]+\]' "$REPORT" 2>/dev/null | wc -l | tr -d ' ') || CITATION_COUNT2=0
 TOTAL_CITATIONS=$((CITATION_COUNT + CITATION_COUNT2))
 
 echo "METRIC completeness_score=$COMPLETENESS"
