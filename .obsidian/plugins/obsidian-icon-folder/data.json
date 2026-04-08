@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": "#445b88",
     "recentlyUsedIcons": [
+      "LiFileCode",
+      "LiRouter",
       "LiBookKey",
       "LiFileQuestion",
-      "LiBook",
-      "LiNotebookText",
-      "LiBookOpenText"
+      "LiBook"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -79,5 +79,14 @@
   "Notes/pm-lifecycle-skills-guide/09a-Day-8-9-Lean-Canvas-Deep-Dive.md": "LiBookKey",
   "Notes/pm-lifecycle-skills-guide/10-Day-8-9-Interactive-Session.md": "LiFileQuestion",
   "Notes/pm-lifecycle-skills-guide/11-Day-10-SWOT-Analysis.md": "LiBook",
-  "Notes/pm-lifecycle-skills-guide/11a-Day-10-SWOT-Deep-Dive.md": "LiBookKey"
+  "Notes/pm-lifecycle-skills-guide/11a-Day-10-SWOT-Deep-Dive.md": "LiBookKey",
+  "Notes/Core Human Judgment in the Age of AI.md": {
+    "iconName": "LiBookKey",
+    "iconColor": "#ec3413"
+  },
+  "Notes/AI时代的人类核心判断力.md": "LiBookKey",
+  "Notes/培养品味的资源清单.md": "LiBookOpenText",
+  "Notes/NanoPi-R2S-旁路由完整搭建指南.md": "LiRouter",
+  "Notes/Claude-Code-更新日志翻译与点评.md": "LiFileCode",
+  "Notes/Claude-Code-实战技巧大全.md": "LiFileCode"
 }
