@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Helper Agent - Tech Diagrams</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --card: #1a1d28;
+    --border: #2a2d3a;
+    --accent: #6c8cff;
+    --accent2: #a78bfa;
+    --accent3: #34d399;
+    --accent4: #f59e0b;
+    --accent5: #f472b6;
+    --text: #e2e8f0;
+    --text-dim: #94a3b8;
+    --text-bright: #f8fafc;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  .header {
+    text-align: center;
+    padding: 48px 24px 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-bright);
+    margin-bottom: 8px;
+  }
+
+  .header p {
+    color: var(--text-dim);
+    font-size: 15px;
+  }
+
+  .nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 24px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 100;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav button {
+    padding: 8px 18px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--text-dim);
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+
+  .nav button:hover { border-color: var(--accent); color: var(--text); }
+  .nav button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  .diagram-section {
+    display: none;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px;
+  }
+
+  .diagram-section.active { display: block; }
+
+  .diagram-section h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-bright);
+    margin-bottom: 6px;
+  }
+
+  .diagram-section .subtitle {
+    color: var(--text-dim);
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+
+  .diagram-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 28px;
+    overflow-x: auto;
+  }
+
+  .diagram-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+
+  /* Architecture diagram styles */
+  .arch-diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .arch-layer {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+  }
+
+  .arch-layer .layer-label {
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+    color: var(--text-dim);
+  }
+
+  .layer-content {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 16px;
+  }
+
+  .arch-box {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    min-width: 120px;
+    border: 1px solid;
+  }
+
+  .layer-user { background: rgba(108,140,255,0.08); border-color: rgba(108,140,255,0.2); }
+  .layer-user .arch-box { background: rgba(108,140,255,0.15); border-color: rgba(108,140,255,0.4); color: var(--accent); }
+
+  .layer-core { background: rgba(167,139,250,0.08); border-color: rgba(167,139,250,0.2); }
+  .layer-core .arch-box { background: rgba(167,139,250,0.15); border-color: rgba(167,139,250,0.4); color: var(--accent2); }
+
+  .layer-tools { background: rgba(52,211,153,0.08); border-color: rgba(52,211,153,0.2); }
+  .layer-tools .arch-box { background: rgba(52,211,153,0.15); border-color: rgba(52,211,153,0.4); color: var(--accent3); }
+
+  .layer-support { background: rgba(245,158,11,0.08); border-color: rgba(245,158,11,0.2); }
+  .layer-support .arch-box { background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.4); color: var(--accent4); }
+
+  .layer-data { background: rgba(244,114,182,0.08); border-color: rgba(244,114,182,0.2); }
+  .layer-data .arch-box { background: rgba(244,114,182,0.15); border-color: rgba(244,114,182,0.4); color: var(--accent5); }
+
+  .arrow-down {
+    width: 2px;
+    height: 24px;
+    background: var(--border);
+    position: relative;
+    margin: 0 auto;
+  }
+
+  .arrow-down::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 8px solid var(--border);
+  }
+
+  /* Flow diagram */
+  .flow-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .flow-node {
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    max-width: 340px;
+    width: 100%;
+  }
+
+  .flow-node.start { background: rgba(108,140,255,0.2); border: 2px solid var(--accent); color: var(--accent); border-radius: 24px; }
+  .flow-node.process { background: rgba(167,139,250,0.15); border: 1px solid rgba(167,139,250,0.4); color: var(--accent2); }
+  .flow-node.decision { background: rgba(245,158,11,0.15); border: 1px solid rgba(245,158,11,0.4); color: var(--accent4); transform: rotate(0deg); clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); padding: 28px 14px; font-size: 12px; }
+  .flow-node.action { background: rgba(52,211,153,0.15); border: 1px solid rgba(52,211,153,0.4); color: var(--accent3); }
+  .flow-node.end { background: rgba(244,114,182,0.2); border: 2px solid var(--accent5); color: var(--accent5); border-radius: 24px; }
+
+  .flow-arrow {
+    width: 2px;
+    height: 20px;
+    background: var(--text-dim);
+    position: relative;
+  }
+
+  .flow-arrow::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid var(--text-dim);
+  }
+
+  .flow-branch {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .flow-branch-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .flow-label {
+    font-size: 11px;
+    color: var(--text-dim);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  /* Provider diagram */
+  .provider-diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .provider-row {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .provider-group {
+    flex: 1;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--border);
+  }
+
+  .provider-group h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .provider-items {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .provider-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    font-size: 13px;
+  }
+
+  .provider-item .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .provider-item .name { font-weight: 600; color: var(--text-bright); }
+  .provider-item .desc { color: var(--text-dim); font-size: 12px; margin-left: auto; }
+
+  .interface-box {
+    text-align: center;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    border: 2px dashed;
+  }
+
+  .service-box {
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  /* File tree */
+  .file-tree {
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .file-tree .dir { color: var(--accent); font-weight: 600; }
+  .file-tree .file { color: var(--text); }
+  .file-tree .comment { color: var(--text-dim); font-style: italic; }
+  .file-tree .indent { display: inline-block; }
+
+  /* Data flow */
+  .data-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 20px 0;
+  }
+
+  .data-node {
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    border: 1px solid;
+    min-width: 100px;
+  }
+
+  .data-arrow {
+    font-size: 18px;
+    color: var(--text-dim);
+  }
+
+  /* Phase timeline */
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: relative;
+    padding-left: 40px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--border);
+  }
+
+  .timeline-item {
+    position: relative;
+    padding: 16px 24px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--card);
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -32px;
+    top: 22px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 3px solid;
+  }
+
+  .timeline-item.phase1::before { border-color: var(--accent); background: rgba(108,140,255,0.3); }
+  .timeline-item.phase2::before { border-color: var(--accent3); background: rgba(52,211,153,0.3); }
+  .timeline-item.phase3::before { border-color: var(--accent4); background: rgba(245,158,11,0.3); }
+  .timeline-item.phase4::before { border-color: var(--accent5); background: rgba(244,114,182,0.3); }
+
+  .timeline-item .phase-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .timeline-item.phase1 .phase-label { color: var(--accent); }
+  .timeline-item.phase2 .phase-label { color: var(--accent3); }
+  .timeline-item.phase3 .phase-label { color: var(--accent4); }
+  .timeline-item.phase4 .phase-label { color: var(--accent5); }
+
+  .timeline-item h4 { font-size: 15px; color: var(--text-bright); margin-bottom: 6px; }
+  .timeline-item p { font-size: 13px; color: var(--text-dim); }
+  .timeline-item .week { font-size: 12px; color: var(--text-dim); float: right; }
+
+  .tag-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+
+  .tag {
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  .tag.blue { background: rgba(108,140,255,0.15); color: var(--accent); }
+  .tag.green { background: rgba(52,211,153,0.15); color: var(--accent3); }
+  .tag.yellow { background: rgba(245,158,11,0.15); color: var(--accent4); }
+  .tag.pink { background: rgba(244,114,182,0.15); color: var(--accent5); }
+  .tag.purple { background: rgba(167,139,250,0.15); color: var(--accent2); }
+
+  /* Sequence diagram */
+  .seq-diagram {
+    overflow-x: auto;
+  }
+
+  .seq-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  .seq-table th {
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    border-bottom: 2px solid var(--border);
+  }
+
+  .seq-table td {
+    padding: 8px 4px;
+    text-align: center;
+    vertical-align: middle;
+    position: relative;
+    height: 44px;
+  }
+
+  .seq-lifeline {
+    width: 2px;
+    height: 100%;
+    background: var(--border);
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+  }
+
+  .seq-msg {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+  }
+
+  .seq-msg.req { background: rgba(108,140,255,0.15); color: var(--accent); border: 1px solid rgba(108,140,255,0.3); }
+  .seq-msg.res { background: rgba(52,211,153,0.15); color: var(--accent3); border: 1px solid rgba(52,211,153,0.3); }
+  .seq-msg.tool { background: rgba(245,158,11,0.15); color: var(--accent4); border: 1px solid rgba(245,158,11,0.3); }
+  .seq-msg.data { background: rgba(244,114,182,0.15); color: var(--accent5); border: 1px solid rgba(244,114,182,0.3); }
+
+  .seq-arrow-r, .seq-arrow-l {
+    height: 2px;
+    background: var(--text-dim);
+    flex: 1;
+    min-width: 20px;
+    position: relative;
+  }
+
+  .step-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+
+  .step-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .step-content {
+    flex: 1;
+    font-size: 13px;
+  }
+
+  .step-actor {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 768px) {
+    .provider-row { flex-direction: column; }
+    .flow-branch { flex-direction: column; align-items: center; }
+    .nav { gap: 4px; }
+    .nav button { padding: 6px 12px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>English Helper Agent</h1>
+  <p>Technical Architecture Diagrams &mdash; Based on Claude Code (learn-claude-code) Architecture</p>
+</div>
+
+<div class="nav">
+  <button class="active" onclick="showSection('overview')">System Overview</button>
+  <button onclick="showSection('agentloop')">Agent Loop</button>
+  <button onclick="showSection('providers')">Provider Layer</button>
+  <button onclick="showSection('tools')">Tool System</button>
+  <button onclick="showSection('dataflow')">Data Flow</button>
+  <button onclick="showSection('sequence')">Interaction Sequence</button>
+  <button onclick="showSection('directory')">Directory Structure</button>
+  <button onclick="showSection('timeline')">Roadmap</button>
+</div>
+
+<!-- 1. System Overview -->
+<div id="overview" class="diagram-section active">
+  <h2>System Architecture Overview</h2>
+  <p class="subtitle">Five-layer architecture mapped from Claude Code's 19-section design</p>
+
+  <div class="diagram-card">
+    <div class="arch-diagram">
+
+      <div class="arch-layer layer-user" style="border: 1px solid rgba(108,140,255,0.2);">
+        <div class="layer-content">
+          <div class="arch-box">CLI Entry<br><span style="font-size:11px;font-weight:400;opacity:0.7">cli.ts + Ink</span></div>
+          <div class="arch-box">Slash Commands<br><span style="font-size:11px;font-weight:400;opacity:0.7">/compact /mode /review /stats</span></div>
+          <div class="arch-box">Permission UI<br><span style="font-size:11px;font-weight:400;opacity:0.7">PermissionRequest.tsx</span></div>
+        </div>
+      </div>
+
+      <div class="arrow-down"></div>
+
+      <div class="arch-layer layer-core" style="border: 1px solid rgba(167,139,250,0.2);">
+        <div class="layer-content">
+          <div class="arch-box">Agent Loop<br><span style="font-size:11px;font-weight:400;opacity:0.7">query.ts (async generator)</span></div>
+          <div class="arch-box">System Prompt<br><span style="font-size:11px;font-weight:400;opacity:0.7">prompts.ts + context.ts</span></div>
+          <div class="arch-box">Permissions<br><span style="font-size:11px;font-weight:400;opacity:0.7">3 modes: default/quiet/auto</span></div>
+          <div class="arch-box">Context Compact<br><span style="font-size:11px;font-weight:400;opacity:0.7">compact.ts</span></div>
+        </div>
+      </div>
+
+      <div class="arrow-down"></div>
+
+      <div class="arch-layer layer-tools" style="border: 1px solid rgba(52,211,153,0.2);">
+        <div class="layer-content">
+          <div class="arch-box">SayTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">TTS via Provider</span></div>
+          <div class="arch-box">SaveVocabTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">JSONL write</span></div>
+          <div class="arch-box">ReadVocabTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">JSONL read + filter</span></div>
+          <div class="arch-box">SearchUsageTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">Corpus via LLM</span></div>
+          <div class="arch-box">MemoryTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">Read/Write .memory/</span></div>
+          <div class="arch-box">AgentTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">Subagent (assistant)</span></div>
+          <div class="arch-box">ThinkTool<br><span style="font-size:11px;font-weight:400;opacity:0.7">Planning/Reasoning</span></div>
+        </div>
+      </div>
+
+      <div class="arrow-down"></div>
+
+      <div class="arch-layer layer-support" style="border: 1px solid rgba(245,158,11,0.2);">
+        <div class="layer-content">
+          <div class="arch-box">LLM Provider<br><span style="font-size:11px;font-weight:400;opacity:0.7">Anthropic / OpenAI / OpenRouter / Ollama</span></div>
+          <div class="arch-box">TTS Provider<br><span style="font-size:11px;font-weight:400;opacity:0.7">macOS say / Edge / OpenAI / Fish</span></div>
+          <div class="arch-box">Hooks<br><span style="font-size:11px;font-weight:400;opacity:0.7">SessionStart / PostToolUse</span></div>
+          <div class="arch-box">Skills<br><span style="font-size:11px;font-weight:400;opacity:0.7">grammar / essay / IELTS...</span></div>
+        </div>
+      </div>
+
+      <div class="arrow-down"></div>
+
+      <div class="arch-layer layer-data" style="border: 1px solid rgba(244,114,182,0.2);">
+        <div class="layer-content">
+          <div class="arch-box">.vocab/<br><span style="font-size:11px;font-weight:400;opacity:0.7">vocab.jsonl</span></div>
+          <div class="arch-box">.memory/<br><span style="font-size:11px;font-weight:400;opacity:0.7">user_level / weak_tenses</span></div>
+          <div class="arch-box">.learning-stats/<br><span style="font-size:11px;font-weight:400;opacity:0.7">stats.json</span></div>
+          <div class="arch-box">skills/<br><span style="font-size:11px;font-weight:400;opacity:0.7">SKILL.md files</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:12px;">
+    <span class="tag blue">Presentation Layer</span>
+    <span class="tag purple">Core Engine</span>
+    <span class="tag green">Tool Layer</span>
+    <span class="tag yellow">Service / Provider Layer</span>
+    <span class="tag pink">Data / Storage Layer</span>
+  </div>
+</div>
+
+<!-- 2. Agent Loop -->
+<div id="agentloop" class="diagram-section">
+  <h2>Agent Loop (query.ts)</h2>
+  <p class="subtitle">Core execution cycle: the async generator pattern from Claude Code</p>
+
+  <div class="diagram-card">
+    <h3>Main Loop Flow</h3>
+    <div class="flow-diagram">
+      <div class="flow-node start">User Input</div>
+      <div class="flow-arrow"></div>
+      <div class="flow-node process">Assemble System Prompt<br><span style="font-size:11px;opacity:0.7">core + tools + skills + memory + dynamic context</span></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-node process" style="background:rgba(245,158,11,0.15);border-color:rgba(245,158,11,0.4);color:var(--accent4);">LLM Provider.query()<br><span style="font-size:11px;opacity:0.7">messages + systemPrompt + toolDefs</span></div>
+      <div class="flow-arrow"></div>
+      <div class="flow-node process">yield assistantMessage</div>
+      <div class="flow-arrow"></div>
+
+      <div style="padding:16px 0;text-align:center;">
+        <div style="display:inline-block;padding:16px 32px;border:2px solid var(--accent4);border-radius:10px;color:var(--accent4);font-weight:700;font-size:14px;background:rgba(245,158,11,0.08);">
+          Has tool_use blocks?
+        </div>
+      </div>
+
+      <div class="flow-branch">
+        <div class="flow-branch-item">
+          <div class="flow-label">NO</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-node end">Return (end turn)</div>
+        </div>
+        <div class="flow-branch-item">
+          <div class="flow-label">YES</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-node action">checkPermissions(tool, mode)</div>
+          <div class="flow-arrow"></div>
+
+          <div style="padding:8px 0;text-align:center;">
+            <div style="display:inline-block;padding:12px 24px;border:2px solid var(--accent4);border-radius:10px;color:var(--accent4);font-weight:600;font-size:13px;background:rgba(245,158,11,0.08);">
+              Read-only tools?
+            </div>
+          </div>
+
+          <div class="flow-branch" style="gap:24px;">
+            <div class="flow-branch-item">
+              <div class="flow-label">ALL READ-ONLY</div>
+              <div class="flow-arrow"></div>
+              <div class="flow-node action" style="font-size:12px;">runToolsConcurrently()</div>
+            </div>
+            <div class="flow-branch-item">
+              <div class="flow-label">HAS WRITE</div>
+              <div class="flow-arrow"></div>
+              <div class="flow-node action" style="font-size:12px;">runToolsSerially()</div>
+            </div>
+          </div>
+
+          <div class="flow-arrow"></div>
+          <div class="flow-node process">Append tool_results to messages</div>
+          <div class="flow-arrow"></div>
+          <div class="flow-node" style="background:rgba(108,140,255,0.2);border:2px dashed var(--accent);color:var(--accent);padding:14px 28px;border-radius:10px;font-weight:700;">
+            Recursive: yield* query(messages)
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>Error Recovery Paths</h3>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(244,114,182,0.2);color:var(--accent5);">!</div>
+        <div class="step-content"><strong style="color:var(--text-bright);">max_tokens</strong> &mdash; Output truncated mid-correction</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">Inject continue prompt &rarr; resume</div>
+      </div>
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(244,114,182,0.2);color:var(--accent5);">!</div>
+        <div class="step-content"><strong style="color:var(--text-bright);">prompt too long</strong> &mdash; 1-hour session overflows context</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">/compact &rarr; preserve weak points</div>
+      </div>
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(244,114,182,0.2);color:var(--accent5);">!</div>
+        <div class="step-content"><strong style="color:var(--text-bright);">API timeout</strong> &mdash; Network or service instability</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">Exponential backoff (500ms &rarr; 32s, max 10x)</div>
+      </div>
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(244,114,182,0.2);color:var(--accent5);">!</div>
+        <div class="step-content"><strong style="color:var(--text-bright);">Tool failure</strong> &mdash; TTS unavailable</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">is_error: true &rarr; LLM fallback</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Provider Layer -->
+<div id="providers" class="diagram-section">
+  <h2>Provider Abstraction Layer</h2>
+  <p class="subtitle">Pluggable LLM and TTS backends with unified interfaces</p>
+
+  <div class="diagram-card">
+    <h3>LLM Provider Architecture</h3>
+    <div class="provider-diagram">
+
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <div class="service-box" style="background:rgba(167,139,250,0.15);border:1px solid rgba(167,139,250,0.4);color:var(--accent2);flex:1;min-width:140px;">
+          services/llm.ts<br><span style="font-size:11px;font-weight:400">query() / queryFast()</span>
+        </div>
+      </div>
+
+      <div class="arrow-down" style="margin:8px auto;"></div>
+
+      <div class="interface-box" style="border-color: var(--accent); color: var(--accent); background: rgba(108,140,255,0.05); max-width:600px; margin:0 auto;">
+        LLMProvider Interface<br>
+        <span style="font-size:12px;font-weight:400;color:var(--text-dim);">query() &bull; queryFast() &bull; supportsToolUse() &bull; supportsThinking() &bull; estimateCost()</span>
+      </div>
+
+      <div class="arrow-down" style="margin:8px auto;"></div>
+
+      <div class="provider-row">
+        <div class="provider-group" style="border-color: rgba(108,140,255,0.3);">
+          <h4 style="color: var(--accent);">LLM Providers</h4>
+          <div class="provider-items">
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent);"></div>
+              <span class="name">Anthropic</span>
+              <span class="desc">Claude Sonnet / Haiku &bull; native tool_use</span>
+            </div>
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent3);"></div>
+              <span class="name">OpenAI</span>
+              <span class="desc">GPT-4o / GPT-4o-mini &bull; function calling</span>
+            </div>
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent4);"></div>
+              <span class="name">OpenRouter</span>
+              <span class="desc">Multi-model routing &bull; one API key</span>
+            </div>
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent5);"></div>
+              <span class="name">Ollama</span>
+              <span class="desc">Local LLM &bull; offline mode</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>TTS Provider Architecture</h3>
+    <div class="provider-diagram">
+
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <div class="service-box" style="background:rgba(52,211,153,0.15);border:1px solid rgba(52,211,153,0.4);color:var(--accent3);flex:1;min-width:140px;">
+          services/tts.ts<br><span style="font-size:11px;font-weight:400">speak(text, speed)</span>
+        </div>
+      </div>
+
+      <div class="arrow-down" style="margin:8px auto;"></div>
+
+      <div class="interface-box" style="border-color: var(--accent3); color: var(--accent3); background: rgba(52,211,153,0.05); max-width:600px; margin:0 auto;">
+        TTSProvider Interface<br>
+        <span style="font-size:12px;font-weight:400;color:var(--text-dim);">speak(options) &bull; isAvailable() &bull; listVoices()</span>
+      </div>
+
+      <div class="arrow-down" style="margin:8px auto;"></div>
+
+      <div style="text-align:center;padding:8px;color:var(--text-dim);font-size:12px;font-weight:600;">
+        Auto-fallback: priority order &darr;
+      </div>
+
+      <div class="provider-row">
+        <div class="provider-group" style="border-color: rgba(52,211,153,0.3);">
+          <h4 style="color: var(--accent3);">TTS Providers (Priority Order)</h4>
+          <div class="provider-items">
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent4);"></div>
+              <span class="name">1. OpenAI TTS</span>
+              <span class="desc">AI voice, most natural &bull; requires API key</span>
+            </div>
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent5);"></div>
+              <span class="name">2. Fish Speech</span>
+              <span class="desc">Open-source AI TTS &bull; local deployable</span>
+            </div>
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent);"></div>
+              <span class="name">3. Edge TTS</span>
+              <span class="desc">Cross-platform free &bull; Microsoft voices</span>
+            </div>
+            <div class="provider-item">
+              <div class="dot" style="background: var(--accent2);"></div>
+              <span class="name">4. macOS say</span>
+              <span class="desc">Zero dependency &bull; macOS only</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>Configuration Scenarios</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(108,140,255,0.3);background:rgba(108,140,255,0.05);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent);margin-bottom:8px;">Best Experience</div>
+        <div style="font-size:13px;color:var(--text);">LLM: Anthropic (Sonnet)</div>
+        <div style="font-size:13px;color:var(--text);">TTS: OpenAI TTS (Nova)</div>
+      </div>
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(52,211,153,0.3);background:rgba(52,211,153,0.05);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent3);margin-bottom:8px;">Low Cost</div>
+        <div style="font-size:13px;color:var(--text);">LLM: OpenRouter (free tier)</div>
+        <div style="font-size:13px;color:var(--text);">TTS: Edge TTS (free)</div>
+      </div>
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(245,158,11,0.3);background:rgba(245,158,11,0.05);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent4);margin-bottom:8px;">Offline / Privacy</div>
+        <div style="font-size:13px;color:var(--text);">LLM: Ollama (local)</div>
+        <div style="font-size:13px;color:var(--text);">TTS: macOS say</div>
+      </div>
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(244,114,182,0.3);background:rgba(244,114,182,0.05);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent5);margin-bottom:8px;">China Users</div>
+        <div style="font-size:13px;color:var(--text);">LLM: OpenRouter / custom</div>
+        <div style="font-size:13px;color:var(--text);">TTS: Fish Speech (local)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. Tool System -->
+<div id="tools" class="diagram-section">
+  <h2>Tool System</h2>
+  <p class="subtitle">Dispatch map pattern: add tools without touching the loop</p>
+
+  <div class="diagram-card">
+    <h3>Tool Interface (unified contract)</h3>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div style="padding:16px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);font-family:'SF Mono','Fira Code',monospace;font-size:13px;line-height:1.7;color:var(--text-dim);">
+        <span style="color:var(--accent2);">interface</span> <span style="color:var(--text-bright);">Tool</span> {<br>
+        &nbsp;&nbsp;<span style="color:var(--accent3);">name</span>: string<br>
+        &nbsp;&nbsp;<span style="color:var(--accent3);">inputSchema</span>: ZodSchema<br>
+        &nbsp;&nbsp;<span style="color:var(--accent3);">call</span>(input, context): <span style="color:var(--accent4);">AsyncGenerator</span>&lt;result | progress&gt;<br>
+        &nbsp;&nbsp;<span style="color:var(--accent3);">isReadOnly</span>(): boolean<br>
+        &nbsp;&nbsp;<span style="color:var(--accent3);">needsPermissions</span>(): boolean<br>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>Registered Tools</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;">
+
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(52,211,153,0.3);background:rgba(52,211,153,0.05);">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:rgba(52,211,153,0.2);display:flex;align-items:center;justify-content:center;font-size:16px;">&#x1F50A;</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--accent3);">SayTool</div>
+            <div style="font-size:11px;color:var(--text-dim);">TTS Read Aloud</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.6;">
+          <strong style="color:var(--text);">Input:</strong> text, speed?<br>
+          <strong style="color:var(--text);">ReadOnly:</strong> Yes &bull; <strong style="color:var(--text);">Permissions:</strong> Yes<br>
+          <strong style="color:var(--text);">Calls:</strong> TTSProvider.speak()
+        </div>
+      </div>
+
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(108,140,255,0.3);background:rgba(108,140,255,0.05);">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:rgba(108,140,255,0.2);display:flex;align-items:center;justify-content:center;font-size:16px;">&#x1F4DD;</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--accent);">SaveVocabTool</div>
+            <div style="font-size:11px;color:var(--text-dim);">Save Vocabulary</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.6;">
+          <strong style="color:var(--text);">Input:</strong> word, meaning, example, note?<br>
+          <strong style="color:var(--text);">ReadOnly:</strong> No &bull; <strong style="color:var(--text);">Permissions:</strong> No<br>
+          <strong style="color:var(--text);">Storage:</strong> JSONL append
+        </div>
+      </div>
+
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(167,139,250,0.3);background:rgba(167,139,250,0.05);">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:rgba(167,139,250,0.2);display:flex;align-items:center;justify-content:center;font-size:16px;">&#x1F4D6;</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--accent2);">ReadVocabTool</div>
+            <div style="font-size:11px;color:var(--text-dim);">Read Vocab Book</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.6;">
+          <strong style="color:var(--text);">Input:</strong> filter?, limit?<br>
+          <strong style="color:var(--text);">ReadOnly:</strong> Yes &bull; <strong style="color:var(--text);">Permissions:</strong> No<br>
+          <strong style="color:var(--text);">Storage:</strong> JSONL read + filter
+        </div>
+      </div>
+
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(245,158,11,0.3);background:rgba(245,158,11,0.05);">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:rgba(245,158,11,0.2);display:flex;align-items:center;justify-content:center;font-size:16px;">&#x1F50D;</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--accent4);">SearchUsageTool</div>
+            <div style="font-size:11px;color:var(--text-dim);">Corpus Search</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.6;">
+          <strong style="color:var(--text);">Input:</strong> query, source?<br>
+          <strong style="color:var(--text);">ReadOnly:</strong> Yes &bull; <strong style="color:var(--text);">Permissions:</strong> No<br>
+          <strong style="color:var(--text);">Calls:</strong> LLMProvider.queryFast()
+        </div>
+      </div>
+
+      <div style="padding:16px;border-radius:10px;border:1px solid rgba(244,114,182,0.3);background:rgba(244,114,182,0.05);">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:rgba(244,114,182,0.2);display:flex;align-items:center;justify-content:center;font-size:16px;">&#x1F9E0;</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--accent5);">MemoryTool</div>
+            <div style="font-size:11px;color:var(--text-dim);">Student Profile R/W</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.6;">
+          <strong style="color:var(--text);">Read:</strong> .memory/ directory<br>
+          <strong style="color:var(--text);">Write:</strong> Update weak points, level<br>
+          <strong style="color:var(--text);">Auto:</strong> via PostToolUse Hook
+        </div>
+      </div>
+
+      <div style="padding:16px;border-radius:10px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+          <div style="width:32px;height:32px;border-radius:8px;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;font-size:16px;">&#x1F916;</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--text-bright);">AgentTool + ThinkTool</div>
+            <div style="font-size:11px;color:var(--text-dim);">Subagent & Planning</div>
+          </div>
+        </div>
+        <div style="font-size:12px;color:var(--text-dim);line-height:1.6;">
+          <strong style="color:var(--text);">AgentTool:</strong> Spawns subagent for heavy tasks<br>
+          <strong style="color:var(--text);">ThinkTool:</strong> Scratchpad for reasoning<br>
+          <strong style="color:var(--text);">Pattern:</strong> Claude Code direct reuse
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>Permission Modes</h3>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:13px;">
+        <thead>
+          <tr style="border-bottom:2px solid var(--border);">
+            <th style="padding:12px;text-align:left;color:var(--text-bright);">Tool</th>
+            <th style="padding:12px;text-align:center;color:var(--accent);">default</th>
+            <th style="padding:12px;text-align:center;color:var(--accent4);">quiet</th>
+            <th style="padding:12px;text-align:center;color:var(--accent3);">auto</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+            <td style="padding:10px 12px;font-weight:600;">say</td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag blue">ask</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag pink">deny</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+          </tr>
+          <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+            <td style="padding:10px 12px;font-weight:600;">save_vocab</td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+          </tr>
+          <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+            <td style="padding:10px 12px;font-weight:600;">read_vocab</td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+          </tr>
+          <tr>
+            <td style="padding:10px 12px;font-weight:600;">search_usage</td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+            <td style="padding:10px 12px;text-align:center;"><span class="tag green">allow</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- 5. Data Flow -->
+<div id="dataflow" class="diagram-section">
+  <h2>Data Flow</h2>
+  <p class="subtitle">How data moves through the system during a typical learning session</p>
+
+  <div class="diagram-card">
+    <h3>Teaching Interaction Flow</h3>
+    <div style="display:flex;flex-direction:column;gap:4px;">
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(108,140,255,0.2);color:var(--accent);">1</div>
+        <div class="step-content"><span style="color:var(--text-bright);font-weight:600;">"I goed to school yesterday"</span> &mdash; User submits English text</div>
+        <div class="step-actor" style="background:rgba(108,140,255,0.15);color:var(--accent);">User</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(167,139,250,0.2);color:var(--accent2);">2</div>
+        <div class="step-content">LLM analyzes: past tense error "goed" &rarr; "went". Decides to call multiple tools.</div>
+        <div class="step-actor" style="background:rgba(167,139,250,0.15);color:var(--accent2);">LLM</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(52,211,153,0.2);color:var(--accent3);">3</div>
+        <div class="step-content"><strong>say</strong>("I went to school yesterday") &mdash; Read aloud the correct version</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">SayTool</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(52,211,153,0.2);color:var(--accent3);">4</div>
+        <div class="step-content"><strong>save_vocab</strong>({word: "went", note: "irregular past tense of go"}) &mdash; Record error</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">SaveVocab</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(245,158,11,0.2);color:var(--accent4);">5</div>
+        <div class="step-content"><strong>PostToolUse Hook</strong> fires: updates weak_tenses.md error count (5 &rarr; 6)</div>
+        <div class="step-actor" style="background:rgba(245,158,11,0.15);color:var(--accent4);">Hook</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(52,211,153,0.2);color:var(--accent3);">6</div>
+        <div class="step-content"><strong>read_vocab</strong>({filter: "tense"}) &mdash; Check: "goed/went" appeared 6 times!</div>
+        <div class="step-actor" style="background:rgba(52,211,153,0.15);color:var(--accent3);">ReadVocab</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(167,139,250,0.2);color:var(--accent2);">7</div>
+        <div class="step-content">LLM decides: error threshold reached &rarr; generate targeted exercise for irregular verbs</div>
+        <div class="step-actor" style="background:rgba(167,139,250,0.15);color:var(--accent2);">LLM</div>
+      </div>
+
+      <div class="step-row">
+        <div class="step-num" style="background:rgba(108,140,255,0.2);color:var(--accent);">8</div>
+        <div class="step-content">Output: correction + pronunciation + fill-in-the-blank quiz on irregular past tenses</div>
+        <div class="step-actor" style="background:rgba(108,140,255,0.15);color:var(--accent);">User</div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>Data Storage Mapping</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;">
+
+      <div style="border:1px solid rgba(244,114,182,0.3);border-radius:10px;padding:16px;background:rgba(244,114,182,0.03);">
+        <div style="font-size:14px;font-weight:700;color:var(--accent5);margin-bottom:10px;">.vocab/vocab.jsonl</div>
+        <div style="font-family:monospace;font-size:11px;color:var(--text-dim);line-height:1.8;background:rgba(0,0,0,0.2);padding:12px;border-radius:6px;overflow-x:auto;">
+          {<span style="color:var(--accent);">"word"</span>:<span style="color:var(--accent3);">"went"</span>,<br>
+          &nbsp;<span style="color:var(--accent);">"meaning"</span>:<span style="color:var(--accent3);">"go (past)"</span>,<br>
+          &nbsp;<span style="color:var(--accent);">"error_count"</span>:<span style="color:var(--accent4);">6</span>,<br>
+          &nbsp;<span style="color:var(--accent);">"review_count"</span>:<span style="color:var(--accent4);">1</span>}
+        </div>
+      </div>
+
+      <div style="border:1px solid rgba(167,139,250,0.3);border-radius:10px;padding:16px;background:rgba(167,139,250,0.03);">
+        <div style="font-size:14px;font-weight:700;color:var(--accent2);margin-bottom:10px;">.memory/weak_tenses.md</div>
+        <div style="font-family:monospace;font-size:11px;color:var(--text-dim);line-height:1.8;background:rgba(0,0,0,0.2);padding:12px;border-radius:6px;">
+          <span style="color:var(--accent);">## Past Tense</span><br>
+          - "goed" &rarr; "went" (<span style="color:var(--accent5);">err 6x</span>)<br>
+          - "teached" &rarr; "taught" (<span style="color:var(--accent4);">err 2x</span>)
+        </div>
+      </div>
+
+      <div style="border:1px solid rgba(245,158,11,0.3);border-radius:10px;padding:16px;background:rgba(245,158,11,0.03);">
+        <div style="font-size:14px;font-weight:700;color:var(--accent4);margin-bottom:10px;">.learning-stats/stats.json</div>
+        <div style="font-family:monospace;font-size:11px;color:var(--text-dim);line-height:1.8;background:rgba(0,0,0,0.2);padding:12px;border-radius:6px;">
+          {<span style="color:var(--accent);">"total_sessions"</span>: <span style="color:var(--accent4);">42</span>,<br>
+          &nbsp;<span style="color:var(--accent);">"vocab_total"</span>: <span style="color:var(--accent4);">156</span>,<br>
+          &nbsp;<span style="color:var(--accent);">"daily_streak"</span>: <span style="color:var(--accent4);">7</span>}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- 6. Sequence Diagram -->
+<div id="sequence" class="diagram-section">
+  <h2>Interaction Sequence</h2>
+  <p class="subtitle">Step-by-step message flow between User, Agent Loop, LLM, and Tools</p>
+
+  <div class="diagram-card">
+    <h3>Grammar Correction Session</h3>
+    <div style="display:flex;flex-direction:column;gap:2px;">
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;text-align:center;padding:12px 0;border-bottom:2px solid var(--border);margin-bottom:8px;">
+        <div style="font-weight:700;color:var(--accent);font-size:13px;">User</div>
+        <div style="font-weight:700;color:var(--accent2);font-size:13px;">Agent Loop</div>
+        <div style="font-weight:700;color:var(--accent4);font-size:13px;">LLM Provider</div>
+        <div style="font-weight:700;color:var(--accent3);font-size:13px;">Tools</div>
+      </div>
+
+      <!-- Step 1 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div style="text-align:center;"><span class="seq-msg req" style="font-size:11px;">"I goed to school"</span></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&rarr;</div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <!-- Step 2 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg data" style="font-size:11px;">assemble prompt</span></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&rarr;</div>
+        <div></div>
+      </div>
+
+      <!-- Step 3 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg res" style="font-size:11px;">tool_use: say + save_vocab</span></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&rarr;</div>
+      </div>
+
+      <!-- Step 4 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg tool" style="font-size:11px;">permission check</span></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <!-- Step 5 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg res" style="font-size:11px;">TTS: "I went to school..."</span></div>
+      </div>
+
+      <!-- Step 6 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg data" style="font-size:11px;">vocab.jsonl += "went"</span></div>
+      </div>
+
+      <!-- Step 7 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg tool" style="font-size:11px;">PostToolUse Hook fires</span></div>
+      </div>
+
+      <!-- Step 8 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg data" style="font-size:11px;">tool_results &rarr; messages</span></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&rarr;</div>
+        <div></div>
+      </div>
+
+      <!-- Step 9 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg res" style="font-size:11px;">tool_use: read_vocab</span></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&rarr;</div>
+      </div>
+
+      <!-- Step 10 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div style="text-align:center;"><span class="seq-msg data" style="font-size:11px;">"went" err 6x detected</span></div>
+      </div>
+
+      <!-- Step 11 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&larr;</div>
+        <div style="text-align:center;"><span class="seq-msg res" style="font-size:11px;">text: correction + quiz</span></div>
+        <div></div>
+      </div>
+
+      <!-- Step 12 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:6px 0;">
+        <div style="text-align:center;"><span class="seq-msg req" style="font-size:11px;">Sees correction + quiz</span></div>
+        <div style="text-align:center;color:var(--text-dim);font-size:18px;">&larr;</div>
+        <div></div>
+        <div></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- 7. Directory Structure -->
+<div id="directory" class="diagram-section">
+  <h2>Project Directory Structure</h2>
+  <p class="subtitle">Mapped from Claude Code source (anon-kode) to English Helper context</p>
+
+  <div class="diagram-card">
+    <div class="file-tree">
+      <span class="dir">english-helper/</span><br>
+      <span class="indent">&nbsp;&nbsp;</span><span class="file">cli.ts</span> <span class="comment">&larr; entry point (cf. cli.mjs)</span><br>
+      <span class="indent">&nbsp;&nbsp;</span><span class="dir">src/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">entrypoints/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">cli.tsx</span> <span class="comment">&larr; Ink (React CLI) render root</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">constants/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">product.ts</span> <span class="comment">&larr; PRODUCT_NAME = "English Helper"</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">prompts.ts</span> <span class="comment">&larr; System Prompt assembly</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir" style="color:var(--accent4);">providers/</span> <span class="comment">&larr; pluggable backends</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">llm/</span> <span class="comment">&larr; types.ts, registry.ts, anthropic.ts, openai.ts, openrouter.ts, ollama.ts</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">tts/</span> <span class="comment">&larr; types.ts, registry.ts, macos-say.ts, edge-tts.ts, openai-tts.ts, fish-speech.ts</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">services/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">llm.ts</span> <span class="comment">&larr; query() / queryFast() with retry</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">tts.ts</span> <span class="comment">&larr; speak() unified entry</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">corpus.ts</span> <span class="comment">&larr; corpus search service</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir" style="color:var(--accent3);">tools/</span> <span class="comment">&larr; dispatch map pattern</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">SayTool/</span> <span class="comment">&larr; TTS via TTSProvider</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">SaveVocabTool/</span> <span class="comment">&larr; JSONL append (cf. FileWriteTool)</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">ReadVocabTool/</span> <span class="comment">&larr; JSONL read + filter (cf. MemoryReadTool)</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">SearchUsageTool/</span> <span class="comment">&larr; LLM queryFast()</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">MemoryReadTool/</span> <span class="comment">&larr; student profile read</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">MemoryWriteTool/</span> <span class="comment">&larr; student profile write</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">AgentTool/</span> <span class="comment">&larr; subagent (teaching assistant)</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">ThinkTool/</span> <span class="comment">&larr; planning / reasoning scratchpad</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">hooks/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">useCanUseTool.ts</span> <span class="comment">&larr; permission check hook</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">useSessionLifecycle.ts</span> <span class="comment">&larr; start/end hooks</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">useLearningStats.ts</span> <span class="comment">&larr; auto data collection</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">commands/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">compact.ts, mode.ts, review.ts, stats.ts, help.tsx</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir" style="color:var(--accent5);">skills/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">grammar-correction/SKILL.md</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">essay-writing/SKILL.md</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">pronunciation/SKILL.md, ielts-speaking/SKILL.md, business-email/SKILL.md</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="dir">utils/</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">config.ts, env.ts, messages.tsx, log.ts, vocab.ts, spaced-repetition.ts, state.ts</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">tools.ts</span> <span class="comment">&larr; getAllTools() registry</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file" style="color:var(--accent2);">query.ts</span> <span class="comment">&larr; Agent Loop core (async generator)</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">context.ts</span> <span class="comment">&larr; dynamic context assembly</span><br>
+      <span class="indent">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="file">permissions.ts, messages.ts, cost-tracker.ts, Tool.ts</span><br>
+      <span class="indent">&nbsp;&nbsp;</span><span class="dir" style="color:var(--accent5);">.memory/</span> <span class="comment">&larr; persistent student profile</span><br>
+      <span class="indent">&nbsp;&nbsp;</span><span class="dir" style="color:var(--accent5);">.vocab/</span> <span class="comment">&larr; vocabulary book (JSONL)</span><br>
+      <span class="indent">&nbsp;&nbsp;</span><span class="dir" style="color:var(--accent5);">.learning-stats/</span> <span class="comment">&larr; learning statistics</span><br>
+      <span class="indent">&nbsp;&nbsp;</span><span class="file">package.json</span><br>
+    </div>
+  </div>
+</div>
+
+<!-- 8. Timeline / Roadmap -->
+<div id="timeline" class="diagram-section">
+  <h2>Implementation Roadmap</h2>
+  <p class="subtitle">12-week phased delivery plan</p>
+
+  <div class="diagram-card">
+    <div class="timeline">
+
+      <div class="timeline-item phase1">
+        <span class="week">Week 1-3</span>
+        <div class="phase-label">Phase 1 &mdash; MVP Core</div>
+        <h4>Functional English Coach</h4>
+        <p>Agent Loop + 4 core tools + System Prompt + Skills + Context Compact</p>
+        <div class="tag-row">
+          <span class="tag blue">cli.ts</span>
+          <span class="tag blue">query.ts</span>
+          <span class="tag green">SayTool</span>
+          <span class="tag green">SaveVocab</span>
+          <span class="tag green">ReadVocab</span>
+          <span class="tag green">SearchUsage</span>
+          <span class="tag purple">LLM Provider</span>
+          <span class="tag purple">TTS Provider</span>
+          <span class="tag yellow">prompts.ts</span>
+          <span class="tag yellow">/compact</span>
+        </div>
+      </div>
+
+      <div class="timeline-item phase2">
+        <span class="week">Week 4-5</span>
+        <div class="phase-label">Phase 2 &mdash; Production Hardening</div>
+        <h4>Memory + Permissions + Error Recovery</h4>
+        <p>Cross-session memory, 3 permission modes, hook system, error recovery</p>
+        <div class="tag-row">
+          <span class="tag pink">Memory R/W</span>
+          <span class="tag yellow">Permissions</span>
+          <span class="tag yellow">Hooks</span>
+          <span class="tag yellow">Error Recovery</span>
+          <span class="tag blue">/mode</span>
+          <span class="tag blue">/review</span>
+          <span class="tag blue">/stats</span>
+        </div>
+      </div>
+
+      <div class="timeline-item phase3">
+        <span class="week">Week 6-8</span>
+        <div class="phase-label">Phase 3 &mdash; Learning System</div>
+        <h4>Learning Path + Spaced Repetition</h4>
+        <p>Task DAG, Subagent, Ebbinghaus scheduler, background task generation</p>
+        <div class="tag-row">
+          <span class="tag yellow">Task System</span>
+          <span class="tag green">AgentTool</span>
+          <span class="tag purple">Spaced Repetition</span>
+          <span class="tag purple">Background Tasks</span>
+          <span class="tag purple">Cron Scheduler</span>
+        </div>
+      </div>
+
+      <div class="timeline-item phase4">
+        <span class="week">Week 9-12</span>
+        <div class="phase-label">Phase 4 &mdash; Multi-Agent Platform</div>
+        <h4>Teaching Team + External APIs</h4>
+        <p>grammar_bot / vocab_bot / pronunciation_bot + MCP servers (dictionary, grammar checker)</p>
+        <div class="tag-row">
+          <span class="tag pink">Agent Teams</span>
+          <span class="tag pink">Protocols</span>
+          <span class="tag yellow">MCP Servers</span>
+          <span class="tag yellow">Worktree Isolation</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="diagram-card">
+    <h3>Tech Stack Summary</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;">
+      <div style="padding:14px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent);margin-bottom:6px;">Runtime</div>
+        <div style="font-size:13px;">Node.js 18+ / TypeScript</div>
+      </div>
+      <div style="padding:14px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent2);margin-bottom:6px;">UI</div>
+        <div style="font-size:13px;">Ink (React for CLI)</div>
+      </div>
+      <div style="padding:14px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent3);margin-bottom:6px;">Validation</div>
+        <div style="font-size:13px;">Zod + zod-to-json-schema</div>
+      </div>
+      <div style="padding:14px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent4);margin-bottom:6px;">Storage</div>
+        <div style="font-size:13px;">JSONL + Markdown (filesystem)</div>
+      </div>
+      <div style="padding:14px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="font-size:12px;font-weight:700;color:var(--accent5);margin-bottom:6px;">External</div>
+        <div style="font-size:13px;">MCP Protocol (Phase 4)</div>
+      </div>
+      <div style="padding:14px;border-radius:8px;border:1px solid var(--border);background:rgba(255,255,255,0.02);">
+        <div style="font-size:12px;font-weight:700;color:var(--text-dim);margin-bottom:6px;">Build</div>
+        <div style="font-size:13px;">esbuild / tsup</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function showSection(id) {
+  document.querySelectorAll('.diagram-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>

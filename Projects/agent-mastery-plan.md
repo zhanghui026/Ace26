@@ -37,15 +37,15 @@ status: active
 
 #### Day 1-2: learn-claude-code — 手写 Agent Harness
 
-- [ ] Clone [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
-- [ ] **阅读**: 通读教程，理解 "Bash is all you need" 的核心思想
+- [x] Clone [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
+- [x] **阅读**: 通读教程，理解 "Bash is all you need" 的核心思想
 - [ ] **手写**: 跟着教程从零实现一个 minimal agent
-  - [ ] Step 1: 实现基础 LLM 调用 loop
-  - [ ] Step 2: 添加 system prompt + user input 循环
-  - [ ] Step 3: 实现 tool definition + tool calling 解析
-  - [ ] Step 4: 添加 bash 执行 tool
-  - [ ] Step 5: 实现多轮对话 context 管理
-- [ ] **笔记**: 记录核心抽象 → `~/2026/Learning/agent-fundamentals.md`
+  - [x] Step 1: 实现基础 LLM 调用 loop
+  - [x] Step 2: 添加 system prompt + user input 循环
+  - [x] Step 3: 实现 tool definition + tool calling 解析
+  - [x] Step 4: 添加 bash 执行 tool
+  - [x] Step 5: 实现多轮对话 context 管理
+- [x] **笔记**: 记录核心抽象 → `~/2026/Learning/agent-fundamentals.md`
 
 > [!important] 关键理解点
 > - Agent = while(true) { LLM(context) → parse action → execute tool → append result }

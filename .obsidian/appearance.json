@@ -1,5 +1,5 @@
 {
-  "cssTheme": "Minimal",
+  "cssTheme": "Velocity",
   "theme": "moonstone",
   "accentColor": "#60aebe",
   "textFontFamily": "iA Writer Quattro S,LXGW WenKai",
@@ -8,5 +8,6 @@
     "callouts"
   ],
   "baseFontSize": 18,
-  "interfaceFontFamily": "iA Writer Quattro S"
+  "interfaceFontFamily": "iA Writer Quattro S",
+  "translucency": true
 }
