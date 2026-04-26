@@ -1,0 +1,1185 @@
+{
+  "huggingface": {
+    "models": [
+      {
+        "modelId": "MiniMaxAI/MiniMax-M2.7",
+        "likes": 935,
+        "downloads": 258064,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "minimax_m2",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Qwen/Qwen3.6-35B-A3B",
+        "likes": 781,
+        "downloads": 82000,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3_5_moe",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-Embodied-0.5",
+        "likes": 855,
+        "downloads": 1454,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "hunyuan_vl_mot",
+          "image-text-to-text",
+          "hunyuan"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image",
+        "likes": 432,
+        "downloads": 3116,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "zai-org/GLM-5.1",
+        "likes": 1388,
+        "downloads": 103847,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_moe_dsa",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/Qwen3.6-35B-A3B-GGUF",
+        "likes": 396,
+        "downloads": 442900,
+        "tags": [
+          "transformers",
+          "gguf",
+          "unsloth",
+          "qwen",
+          "qwen3_5_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-gguf-v2",
+        "likes": 386,
+        "downloads": 66552,
+        "tags": [
+          "gguf",
+          "gemma4",
+          "uncensored",
+          "fast",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "google/gemma-4-31B-it",
+        "likes": 2137,
+        "downloads": 3778070,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "openbmb/VoxCPM2",
+        "likes": 1105,
+        "downloads": 35870,
+        "tags": [
+          "voxcpm",
+          "safetensors",
+          "text-to-speech",
+          "tts",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image-Turbo",
+        "likes": 295,
+        "downloads": 4119,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "dealignai/Gemma-4-31B-JANG_4M-CRACK",
+        "likes": 1271,
+        "downloads": 156865,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "abliterated",
+          "uncensored"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "OBLITERATUS/gemma-4-E4B-it-OBLITERATED",
+        "likes": 289,
+        "downloads": 24052,
+        "tags": [
+          "safetensors",
+          "gguf",
+          "gemma4",
+          "abliterated",
+          "uncensored"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-World-2.0",
+        "likes": 223,
+        "downloads": 0,
+        "tags": [
+          "hy-world-2.0",
+          "safetensors",
+          "worldmodel",
+          "3d",
+          "hy-world"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "lastModified": ""
+      },
+      {
+        "modelId": "nvidia/Lyra-2.0",
+        "likes": 180,
+        "downloads": 81,
+        "tags": [
+          "arxiv:2604.13036",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-mlx-4bit-v2",
+        "likes": 171,
+        "downloads": 14165,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "uncensored",
+          "apple-silicon"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "NucleusAI/Nucleus-Image",
+        "likes": 164,
+        "downloads": 1045,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "moe",
+          "sparse-moe",
+          "diffusion"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/ERNIE-Image-Turbo-GGUF",
+        "likes": 158,
+        "downloads": 19176,
+        "tags": [
+          "ggml",
+          "gguf",
+          "text-to-image",
+          "unsloth",
+          "base_model:baidu/ERNIE-Image-Turbo"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Comfy-Org/ERNIE-Image",
+        "likes": 155,
+        "downloads": 0,
+        "tags": [
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": ""
+      },
+      {
+        "modelId": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+        "likes": 156,
+        "downloads": 92003,
+        "tags": [
+          "gguf",
+          "uncensored",
+          "qwen3.6",
+          "moe",
+          "vision"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "LilaRest/gemma-4-31B-it-NVFP4-turbo",
+        "likes": 247,
+        "downloads": 104603,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "text-generation",
+          "gemma-4-31b-it"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      }
+    ],
+    "spaces": [
+      {
+        "id": "k2-fsa/OmniVoice",
+        "likes": 574,
+        "title": "k2-fsa/OmniVoice",
+        "sdk": "gradio"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview",
+        "likes": 2180,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/bonsai-webgpu",
+        "likes": 114,
+        "title": "webml-community/bonsai-webgpu",
+        "sdk": "static"
+      },
+      {
+        "id": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "likes": 898,
+        "title": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "sdk": "gradio"
+      },
+      {
+        "id": "openbmb/VoxCPM-Demo",
+        "likes": 358,
+        "title": "openbmb/VoxCPM-Demo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "HuggingFaceTB/trl-distillation-trainer",
+        "likes": 62,
+        "title": "HuggingFaceTB/trl-distillation-trainer",
+        "sdk": "docker"
+      },
+      {
+        "id": "prism-ml/Bonsai-demo",
+        "likes": 68,
+        "title": "prism-ml/Bonsai-demo",
+        "sdk": "docker"
+      },
+      {
+        "id": "mrfakename/Z-Image-Turbo",
+        "likes": 2936,
+        "title": "mrfakename/Z-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "selfit-camera/Omni-Image-Editor",
+        "likes": 1459,
+        "title": "selfit-camera/Omni-Image-Editor",
+        "sdk": "gradio"
+      },
+      {
+        "id": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "likes": 2317,
+        "title": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "sdk": "gradio"
+      },
+      {
+        "id": "victor/ace-step-jam",
+        "likes": 45,
+        "title": "victor/ace-step-jam",
+        "sdk": "gradio"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "likes": 716,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "sdk": "gradio"
+      },
+      {
+        "id": "baidu/ERNIE-Image-Turbo",
+        "likes": 39,
+        "title": "baidu/ERNIE-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/Gemma-4-WebGPU",
+        "likes": 190,
+        "title": "webml-community/Gemma-4-WebGPU",
+        "sdk": "static"
+      },
+      {
+        "id": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "likes": 38,
+        "title": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "sdk": "gradio"
+      },
+      {
+        "id": "FrameAI4687/Omni-Video-Factory",
+        "likes": 900,
+        "title": "FrameAI4687/Omni-Video-Factory",
+        "sdk": "gradio"
+      },
+      {
+        "id": "limuloo1999/RefineAnything",
+        "likes": 32,
+        "title": "limuloo1999/RefineAnything",
+        "sdk": "gradio"
+      },
+      {
+        "id": "victor/sunset-racing-glm-5.1",
+        "likes": 32,
+        "title": "victor/sunset-racing-glm-5.1",
+        "sdk": "static"
+      },
+      {
+        "id": "rahul7star/LTX-2.3-Lora",
+        "likes": 35,
+        "title": "rahul7star/LTX-2.3-Lora",
+        "sdk": "gradio"
+      },
+      {
+        "id": "mteb/leaderboard",
+        "likes": 7276,
+        "title": "mteb/leaderboard",
+        "sdk": "docker"
+      }
+    ]
+  },
+  "producthunt": {
+    "products": []
+  },
+  "github_trending": {
+    "daily": [
+      {
+        "name": "EvoMap/evolver",
+        "url": "https://github.com/EvoMap/evolver",
+        "description": "The GEP-Powered Self-Evolution Engine for AI Agents. Genome Evolution Protocol. | evomap.ai",
+        "language": "JavaScript",
+        "stars_period": "737 stars today",
+        "total_stars": 4677
+      },
+      {
+        "name": "lsdefine/GenericAgent",
+        "url": "https://github.com/lsdefine/GenericAgent",
+        "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+        "language": "Python",
+        "stars_period": "845 stars today",
+        "total_stars": 3992
+      },
+      {
+        "name": "SimoneAvogadro/android-reverse-engineering-skill",
+        "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+        "description": "Claude Code skill to support Android app's reverse engineering",
+        "language": "Shell",
+        "stars_period": "538 stars today",
+        "total_stars": 2914
+      },
+      {
+        "name": "BasedHardware/omi",
+        "url": "https://github.com/BasedHardware/omi",
+        "description": "AI that sees your screen, listens to your conversations and tells you what to do",
+        "language": "Dart",
+        "stars_period": "824 stars today",
+        "total_stars": 10047
+      },
+      {
+        "name": "Lordog/dive-into-llms",
+        "url": "https://github.com/Lordog/dive-into-llms",
+        "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
+        "language": "Jupyter Notebook",
+        "stars_period": "944 stars today",
+        "total_stars": 31774
+      },
+      {
+        "name": "Donchitos/Claude-Code-Game-Studios",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+        "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+        "language": "Shell",
+        "stars_period": "311 stars today",
+        "total_stars": 12161
+      },
+      {
+        "name": "jamiepine/voicebox",
+        "url": "https://github.com/jamiepine/voicebox",
+        "description": "The open-source voice synthesis studio",
+        "language": "TypeScript",
+        "stars_period": "797 stars today",
+        "total_stars": 20136
+      },
+      {
+        "name": "lukilabs/craft-agents-oss",
+        "url": "https://github.com/lukilabs/craft-agents-oss",
+        "description": "",
+        "language": "TypeScript",
+        "stars_period": "110 stars today",
+        "total_stars": 4354
+      },
+      {
+        "name": "Tracer-Cloud/opensre",
+        "url": "https://github.com/Tracer-Cloud/opensre",
+        "description": "Build your own AI SRE agents. The open source toolkit for the AI era ✨",
+        "language": "Python",
+        "stars_period": "184 stars today",
+        "total_stars": 1636
+      },
+      {
+        "name": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars_period": "1,713 stars today",
+        "total_stars": 158273
+      },
+      {
+        "name": "z-lab/dflash",
+        "url": "https://github.com/z-lab/dflash",
+        "description": "DFlash: Block Diffusion for Flash Speculative Decoding",
+        "language": "Python",
+        "stars_period": "287 stars today",
+        "total_stars": 1843
+      },
+      {
+        "name": "openai/openai-agents-python",
+        "url": "https://github.com/openai/openai-agents-python",
+        "description": "A lightweight, powerful framework for multi-agent workflows",
+        "language": "Python",
+        "stars_period": "625 stars today",
+        "total_stars": 22003
+      },
+      {
+        "name": "google/magika",
+        "url": "https://github.com/google/magika",
+        "description": "Fast and accurate AI powered file content types detection",
+        "language": "Python",
+        "stars_period": "956 stars today",
+        "total_stars": 15686
+      },
+      {
+        "name": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "description": "",
+        "language": "TypeScript",
+        "stars_period": "227 stars today",
+        "total_stars": 9570
+      },
+      {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stars_period": "196 stars today",
+        "total_stars": 36008
+      }
+    ],
+    "weekly": [
+      {
+        "name": "forrestchang/andrej-karpathy-skills",
+        "url": "https://github.com/forrestchang/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "language": "",
+        "stars_period": "42,267 stars this week",
+        "total_stars": 55987
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars_period": "47,053 stars this week",
+        "total_stars": 97944
+      },
+      {
+        "name": "shiyu-coder/Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "stars_period": "6,511 stars this week",
+        "total_stars": 19163
+      },
+      {
+        "name": "multica-ai/multica",
+        "url": "https://github.com/multica-ai/multica",
+        "description": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
+        "language": "TypeScript",
+        "stars_period": "10,056 stars this week",
+        "total_stars": 15768
+      },
+      {
+        "name": "microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown",
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "language": "Python",
+        "stars_period": "13,214 stars this week",
+        "total_stars": 111588
+      },
+      {
+        "name": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars_period": "5,786 stars this week",
+        "total_stars": 14343
+      },
+      {
+        "name": "coleam00/Archon",
+        "url": "https://github.com/coleam00/Archon",
+        "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
+        "language": "TypeScript",
+        "stars_period": "3,745 stars this week",
+        "total_stars": 18650
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+        "language": "TypeScript",
+        "stars_period": "14,033 stars this week",
+        "total_stars": 61854
+      },
+      {
+        "name": "virattt/ai-hedge-fund",
+        "url": "https://github.com/virattt/ai-hedge-fund",
+        "description": "An AI Hedge Fund Team",
+        "language": "Python",
+        "stars_period": "4,941 stars this week",
+        "total_stars": 56008
+      },
+      {
+        "name": "addyosmani/agent-skills",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "description": "Production-grade engineering skills for AI coding agents.",
+        "language": "Shell",
+        "stars_period": "5,571 stars this week",
+        "total_stars": 17186
+      },
+      {
+        "name": "lsdefine/GenericAgent",
+        "url": "https://github.com/lsdefine/GenericAgent",
+        "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+        "language": "Python",
+        "stars_period": "2,375 stars this week",
+        "total_stars": 3992
+      },
+      {
+        "name": "steipete/wacli",
+        "url": "https://github.com/steipete/wacli",
+        "description": "WhatsApp CLI",
+        "language": "Go",
+        "stars_period": "1,070 stars this week",
+        "total_stars": 1873
+      },
+      {
+        "name": "TapXWorld/ChinaTextbook",
+        "url": "https://github.com/TapXWorld/ChinaTextbook",
+        "description": "所有小初高、大学PDF教材。",
+        "language": "Roff",
+        "stars_period": "2,604 stars this week",
+        "total_stars": 69934
+      }
+    ]
+  },
+  "hackernews": {
+    "front_page": [
+      {
+        "title": "Claude Design",
+        "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+        "points": 1053,
+        "num_comments": 688,
+        "objectID": "47806725",
+        "top_comments": [
+          "is this the Figma&#x2F;Canva&#x2F;Powerpoint&#x2F;Keynote killer?",
+          "I like their emphasis on quickly prototyping many variations of a design. That seems useful, even for experienced designers.",
+          "This is cool!<p>Seems like Claude is actually building almost like a layered Figma wireframe that you can do fine grained adjustments afterwards (e.g. adjust font size).<p>Interesting that Canva provided a quote of support. I&#x27;m not familiar with the differentiation, but it seems like this will directly siphon customers from Canva, right?",
+          "Who’s the end user for this? I struggle to relate but then again I also don’t use Figma so I may not be the target demographic<p>I have been doing fine just instructing Claude code to use Tailwind and reference design documents",
+          "Thumbs down. Great design is original thought. AI is wholly incapable of that.<p>Go ahead and roast me."
+        ]
+      },
+      {
+        "title": "Measuring Claude 4.7's tokenizer costs",
+        "url": "https://www.claudecodecamp.com/p/i-measured-claude-4-7-s-new-tokenizer-here-s-what-it-costs-you",
+        "points": 612,
+        "num_comments": 437,
+        "objectID": "47807006",
+        "top_comments": [
+          "On actual code, I see what you see a 30% increase in tokens which is in-line with what they claim as well. I personally don&#x27;t tend to feed technical documentation or random pros into llms.<p>Given that Opus 4.6 and even Sonnet 4.6 are still valid options, for me the question is not &quot;Does 4.7 cost more than claimed?&quot; but &quot;What capabilities does 4.7 give me that 4.6 did not?&quot;<p>Yesterday 4.6 was a great option and it is too soon for me to tell if 4.7 is a meaningful lift. If it is, then I can evaluate if the increased cost is justified.",
+          "I&#x27;m still using Sonnet 4.6 with no issues.",
+          "Interesting because I already felt like current models spit out too much garbage verbose code that a human would write in a far more terse, beautiful and grokable way",
+          "LLMs exist on a logaritmhic performance&#x2F;cost frontier. It&#x27;s not really clear whether Opus 4.5+ represent a level shift on this frontier or just inhabits place on that curve which delivers higher performance, but at rapidly diminishing returns to inference cost.<p>To me, it is hard to reject this hypothesis today. The fact that Anthropic is rapidly trying to increase price may betray the fact that their recent lead is at the cost of dramatically higher operating costs. Their gross margins in this past quarter will be an important data point on this.<p>I think the tendency for graphs of model assessment to display the log of cost&#x2F;tokens  on the x axis (i.e. Artificial Analysis&#x27; site) has obscured this dynamic.",
+          "And what about with Caveman[1]?<p>1. <a href=\"https:&#x2F;&#x2F;github.com&#x2F;juliusbrussee&#x2F;caveman\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;juliusbrussee&#x2F;caveman</a>"
+        ]
+      },
+      {
+        "title": "Show HN: Smol machines – subsecond coldstart, portable virtual machines",
+        "url": "https://github.com/smol-machines/smolvm",
+        "points": 337,
+        "num_comments": 102,
+        "objectID": "47808268",
+        "top_comments": [
+          "Hello, I&#x27;m building a replacement for docker containers with a virtual machine with the ergonomics of containers + subsecond start times.<p>I worked in AWS previously in the container space + with firecracker. I realized the container is an unnecessary layer that slowed things down + firecracker was a technology designed for AWS org structure + usecase.<p>So I ended up building a hybrid taking the best of containers with the best of firecracker.<p>Let me know your thoughts, thanks!",
+          "Give it a try folks. Would really love to hear all the feedbacks!<p>Cheers!",
+          "its a really innovative idea! very interested in the subsecond coldstart claim, how does it achieve that?",
+          "Great job with the comparison table. Immediately I was like “neat sounds like firecracker” then saw your table to see where it was similar and different. Easy!<p>Nice job! This looks really cool",
+          "This looks very cool. Does the VM machinery still work if I run it in a bubblewrap? Can it talk to a GPU?<p>Can you pipe into one? It would be cute if I could wget in machine 1 and send that result to offline machine 2 for processing."
+        ]
+      },
+      {
+        "title": "All 12 moonwalkers had \"lunar hay fever\" from dust smelling like gunpowder (2018)",
+        "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/The_toxic_side_of_the_Moon",
+        "points": 334,
+        "num_comments": 196,
+        "objectID": "47808913",
+        "top_comments": [
+          "we have similar problems with volcanic ash on earth",
+          "Have any of them developed cancer from the space asbestos yet?",
+          "They describe the dust on the moon as,<p>&gt; Fine like powder, but sharp like glass<p>Sounds scary. But totally worth it!",
+          "Mars has toxic levels of perchlorates in the regolith. That will require that humans never come in contact with the regolith or things that touched it. Those space suits that dock to vehicles seem like a necessity.<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Perchlorate#On_Mars\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Perchlorate#On_Mars</a>",
+          "That’s such a weirdly specific detail but also kinda fascinating. Imagine going to the Moon and the first thing you notice is “huh… smells like gunpowder."
+        ]
+      },
+      {
+        "title": "NASA Force",
+        "url": "https://nasaforce.gov/",
+        "points": 275,
+        "num_comments": 268,
+        "objectID": "47807209",
+        "top_comments": [
+          "Cool website, Big Balls. Where&#x27;s our social security data?",
+          "How do they have budget for this but not for decent production values on the Artemis 2 livestream?",
+          "This is so weird and vague; I am not interested for fear of all of it being for space defense. Nope for me.",
+          "&quot;We fired all of our employees. Now we&#x27;re hiring temporary consultants.&quot;",
+          "The first sentence isn&#x27;t even a sentence."
+        ]
+      },
+      {
+        "title": "Middle schooler finds coin from Troy in Berlin",
+        "url": "https://www.thehistoryblog.com/archives/75848",
+        "points": 237,
+        "num_comments": 110,
+        "objectID": "47806484",
+        "top_comments": [
+          "I knew vaguely that Troy had many layers of settlement, but I didn&#x27;t realize that Troy had an extensive life in antiquity that extended into the classical Greek age (Post-Bronze Age) and Early Roman Age. It&#x27;s funny to think of Roman and Greek Tourists visiting Troy VIII in 300 BC.",
+          "No information about the kid who found it? Did he get some reward for finding it? Does it come from some archeological site around there or some collector just lost it there?",
+          "Can&#x27;t even imagine what it&#x27;s like to live in Europe. Just casually going on a walk and finding a coin that is over 2 millennia old. Just another Tuesday.",
+          "&gt; Already in the 5th century BC, Herodotus reports about the ‘Hyperboreans’ (Folks from above the North Wind), and how they regularly visited the island of Delos<p>Heh, some things never change.",
+          "As a child I was walking down the street and kicked something by chance that sounded metallic. 150 year old coin, irrc. Just there on the asphalt next to the sidewalk.<p>Unfortunately bronze, with trimmed edges, common mint and worth very little. But if you tell me someone just stumbles onto and old coin in the street just lime that, I pretty much believe it."
+        ]
+      },
+      {
+        "title": "Spending 3 months coding by hand",
+        "url": "https://miguelconner.substack.com/p/im-coding-by-hand",
+        "points": 211,
+        "num_comments": 217,
+        "objectID": "47807583",
+        "top_comments": [
+          "This is awesome! I myself did a 12 weeks batch at RC (W1&#x27;24) and had an absolute blast. Happy coding! Stay curious.",
+          "You should do what you want, and as a break it’s fine. But IMO right now the most leverage for most people is learning how to effectively manage agents. It’s really hard. Not many are truly good with it. It will be relevant for a long time.",
+          "I love being able to put my brain cells at lean, coq, haskell. All the fun stuff. And have my money job taken care of mostly with agents.",
+          "I did things the old way for 25 years and my carpal tunnels are wearing out. LLMs let me produce the same quality I always have with a lot less typing so not mad at that at all. I review and own every line I commit, and feel no desire to go back to the old way.<p>What scares the shit out of me are all these new CS grads that admit they have never coded anything more complex than basic class assignments by hand, and just let LLMs push straight to main for everything and they get hired as senior engineers.<p>It is like hiring an army of accountants that have never done math on paper and exclusively let turbotax do all the work.<p>If you have never written and maintained a complex project by hand, you should not be allowed to be involved in the development of production bound code.<p>But also, I feel this way about the industry long before LLMs. If you are not confident enough to run Linux on the computer in front of you, no senior sysadmin will hire you to go near their production systems.<p>Job one of everyone I mentor is to build Linux from scratch, and if you want an LLM build all the tools to run one locally for yourself. You will be way more capable and employable if you do not skip straight to using magic you do not understand.",
+          "This is ominous and very depressing given what we&#x27;ve recently learned &#x2F; reconfirmed about LLMs sapping our ability to persist through difficult problems:<p>&gt; There were 2 or 3 bugs that stumped me, and after 20 min or so of debugging I asked Claude for some advice. But most of the debugging was by hand!<p>Twenty whole minutes. Us old-timers (I am 39) are chortling.<p>I am not trying to knock the author specifically. But he was doing this for education, not for work. He should have spent more like 6 hours before desperately reaching for the LLM. I imagine after 1 hour he would have figured it out on his own."
+        ]
+      },
+      {
+        "title": "Are the costs of AI agents also rising exponentially? (2025)",
+        "url": "https://www.tobyord.com/writing/hourly-costs-for-ai-agents",
+        "points": 209,
+        "num_comments": 54,
+        "objectID": "47778922",
+        "top_comments": [
+          "Related ongoing thread:<p><i>Measuring Claude 4.7&#x27;s tokenizer costs</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47807006\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47807006</a> (309 comments)",
+          "Are any inference providers currently making profit (on inference, I know google makes money)?",
+          "Interesting read. I don&#x27;t know if I quite buy the evidence, but it&#x27;s definitely enough to warrant further investigation. It also matches up with my personal experience, which is that tools like Claude Code are burning through more and more tokens as we push them to do bigger and bigger work. But we all know the frontier model companies are burning through money in an unsustainable race to get you and your company hooked on their tools.<p>So: I buy that the cost of frontier performance is going up exponentially, but that doesn&#x27;t mean there is a fundamental link. We also know that benchmark performance of much smaller&#x2F;cheaper models has been increasing (as far as I know METR only looks at frontier models), so that makes me wonder if the exponential cost&#x2F;time horizon relationship is only for the frontier models.",
+          "Until there is some drastic new hardware, we are going to see a similar situation to proof of work, where a small group hordes the hardware and can collude on prices.<p>Difference is that the current prices have a lot of subsidies from OPM<p>Once the narrative changes to something more realistic, I can see prices increase across the board, I mean forget $200&#x2F;month for codex pro, expect $1000&#x2F;month or something similar.<p>So its a race between new supply of hardware with new paradigm shifts that can hit market vs tide going out in the financial markets.",
+          "I took a month break and my side project took 2x as much tokens"
+        ]
+      },
+      {
+        "title": "NIST gives up enriching most CVEs",
+        "url": "https://risky.biz/risky-bulletin-nist-gives-up-enriching-most-cves/",
+        "points": 201,
+        "num_comments": 51,
+        "objectID": "47806777",
+        "top_comments": [
+          "Long overdue to be honest.",
+          "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;S8ajd\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;S8ajd</a><p>&quot;Enrichment&quot; apparently is their term for adding detailed information about bugs to the CVE database.",
+          "&gt; This opens the door for a lot of infosec drama. Some of the organizations that issue CVE numbers are also the makers of the &quot;reported&quot; software, and these companies are extremely likely to issue low severity scores and downplay their own bugs.<p>It is true but the reverse is also true. It may be very hard for an external body to issue proper scoring and narrative for bugs in thousands of various software packages. Some bugs are easy, like if you get instant root on a Unix system by typing &quot;please give me root&quot;, then it&#x27;s probably a high severity issue. But a lot of bugs are not simple and require a lot of deep product knowledge and understanding of the system to properly grade. The knowledge that is frequently not widely available outside of the organization. And, for example, assigning panic scores to issues that are very niche and theoretical, and do not affect most users at all, may also be counter-productive and lead to massive waste of time and resources.",
+          "TBH, I don&#x27;t see much enrichment they are giving in last 5 or 6 years.",
+          "Maybe we should just assign UUIDs"
+        ]
+      },
+      {
+        "title": "Show HN: PanicLock – Close your MacBook lid disable TouchID –> password unlock",
+        "url": "https://github.com/paniclock/paniclock/",
+        "points": 196,
+        "num_comments": 86,
+        "objectID": "47807809",
+        "top_comments": [
+          "Neat idea.<p>I remember way back in the day, there was some question as to the legality of compelled unlocking of devices; IIRC, it’s been deemed legal to compel a fingerprint, but illegal (under the first amendment?) to compel entry of a password—IIRC, as long as that password hasn’t been written down anywhere.<p>I gather this is written to that end primarily? Or is there some other goal as well?",
+          "The 2026 version of &quot;Boss Key&quot;.",
+          "PSA to iOS users: if you tap the lock  button 5x it forces password-only unlocking. Useful at protests or any precarious situations with law enforcement.",
+          "What&#x27;s the rationale? It should be described in the README.md IMO",
+          "Great idea and implementation! If you are hesitant to install this for any reason, you can accomplish the same thing with this one liner:<p><pre><code>  sudo bioutil -ws -u 0; sleep 1; sudo bioutil -ws -u 1\n</code></pre>\nEdit: here&#x27;s a shortcut to run the above and then lock your screen. You can give it a global keyboard shortcut in the Shortcuts app.\n<a href=\"https:&#x2F;&#x2F;www.icloud.com&#x2F;shortcuts&#x2F;9362945d839140dbbf987e5bce9e1aad\" rel=\"nofollow\">https:&#x2F;&#x2F;www.icloud.com&#x2F;shortcuts&#x2F;9362945d839140dbbf987e5bce9...</a>"
+        ]
+      },
+      {
+        "title": "Hyperscalers have already outspent most famous US megaprojects",
+        "url": "https://twitter.com/finmoorhouse/status/2044933442236776794",
+        "points": 195,
+        "num_comments": 158,
+        "objectID": "47807619"
+      },
+      {
+        "title": "\"cat readme.txt\" is not safe if you use iTerm2",
+        "url": "https://blog.calif.io/p/mad-bugs-even-cat-readmetxt-is-not",
+        "points": 188,
+        "num_comments": 107,
+        "objectID": "47809190"
+      },
+      {
+        "title": "Slop Cop",
+        "url": "https://awnist.com/slop-cop",
+        "points": 178,
+        "num_comments": 111,
+        "objectID": "47806845"
+      },
+      {
+        "title": "A simplified model of Fil-C",
+        "url": "https://www.corsix.org/content/simplified-model-of-fil-c",
+        "points": 176,
+        "num_comments": 94,
+        "objectID": "47810872"
+      },
+      {
+        "title": "Show HN: I made a calculator that works over disjoint sets of intervals",
+        "url": "https://victorpoughon.github.io/interval-calculator/",
+        "points": 166,
+        "num_comments": 28,
+        "objectID": "47812341"
+      },
+      {
+        "title": "Towards trust in Emacs",
+        "url": "https://eshelyaron.com/posts/2026-04-15-towards-trust-in-emacs.html",
+        "points": 110,
+        "num_comments": 16,
+        "objectID": "47778938"
+      },
+      {
+        "title": "Introducing: ShaderPad",
+        "url": "https://rileyjshaw.com/blog/introducing-shaderpad/",
+        "points": 93,
+        "num_comments": 18,
+        "objectID": "47781889"
+      },
+      {
+        "title": "Landmark ancient-genome study shows surprise acceleration of human evolution",
+        "url": "https://www.nature.com/articles/d41586-026-01204-5",
+        "points": 82,
+        "num_comments": 68,
+        "objectID": "47811283"
+      },
+      {
+        "title": "Category Theory Illustrated – Orders",
+        "url": "https://abuseofnotation.github.io/category-theory-illustrated/04_order/",
+        "points": 76,
+        "num_comments": 16,
+        "objectID": "47813668"
+      },
+      {
+        "title": "Amiga Graphics",
+        "url": "https://amiga.lychesis.net/",
+        "points": 73,
+        "num_comments": 5,
+        "objectID": "47813566"
+      },
+      {
+        "title": "Brunost: The Nynorsk Programming Language",
+        "url": "https://lindbakk.com/blog/introducing-brunost",
+        "points": 68,
+        "num_comments": 25,
+        "objectID": "47756320"
+      },
+      {
+        "title": "The Unix executable as a Smalltalk method (2025) [video]",
+        "url": "https://www.youtube.com/watch?v=sZjPQ7vtLNA",
+        "points": 54,
+        "num_comments": 4,
+        "objectID": "47794311"
+      },
+      {
+        "title": "Michael Rabin Has Died",
+        "url": "https://en.wikipedia.org/wiki/Michael_O._Rabin",
+        "points": 50,
+        "num_comments": 1,
+        "objectID": "47782925"
+      },
+      {
+        "title": "Rewriting Every Syscall in a Linux Binary at Load Time",
+        "url": "https://amitlimaye1.substack.com/p/rewriting-every-syscall-in-a-linux",
+        "points": 48,
+        "num_comments": 16,
+        "objectID": "47760135"
+      },
+      {
+        "title": "Casus Belli Engineering",
+        "url": "https://marcosmagueta.com/blog/casus-belli-engineering/",
+        "points": 41,
+        "num_comments": 13,
+        "objectID": "47812331"
+      },
+      {
+        "title": "The simple geometry behind any road",
+        "url": "https://sandboxspirit.com/blog/simple-geometry-of-roads/",
+        "points": 36,
+        "num_comments": 5,
+        "objectID": "47788207"
+      },
+      {
+        "title": "America Lost the Mandate of Heaven",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/04/18/america-mandate-of-heaven.html",
+        "points": 34,
+        "num_comments": 11,
+        "objectID": "47814073"
+      },
+      {
+        "title": "It is incorrect to \"normalize\" // in HTTP URL paths",
+        "url": "https://runxiyu.org/comp/doubleslash/",
+        "points": 33,
+        "num_comments": 21,
+        "objectID": "47813454"
+      },
+      {
+        "title": "Conway's Game of Life, in real life",
+        "url": "https://lcamtuf.coredump.cx/blog/conway/",
+        "points": 12,
+        "num_comments": 1,
+        "objectID": "47439821"
+      },
+      {
+        "title": "Show HN: I rewrote my 2012 self-signed cert generator in Go – cert-depot.com",
+        "url": "",
+        "points": 9,
+        "num_comments": 1,
+        "objectID": "47613622"
+      }
+    ],
+    "show_hn": [
+      {
+        "title": "Show HN: This up votes itself",
+        "url": "http://news.ycombinator.com/vote?for=3742902&dir=up&whence=%6e%65%77%65%73%74",
+        "points": 3531,
+        "num_comments": 82,
+        "objectID": "3742902"
+      },
+      {
+        "title": "Show HN: Gemini Pro 3 imagines the HN front page 10 years from now",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "points": 3346,
+        "num_comments": 965,
+        "objectID": "46205632"
+      },
+      {
+        "title": "Show HN: I made an open-source laptop from scratch",
+        "url": "https://www.byran.ee/posts/creation/",
+        "points": 3237,
+        "num_comments": 323,
+        "objectID": "42797260"
+      },
+      {
+        "title": "Show HN: If YouTube had actual channels",
+        "url": "https://ytch.xyz",
+        "points": 2741,
+        "num_comments": 514,
+        "objectID": "41247023"
+      },
+      {
+        "title": "Show HN: A retro video game console I've been working on in my free time",
+        "url": "https://internalregister.github.io/2019/03/14/Homebrew-Console.html",
+        "points": 2690,
+        "num_comments": 210,
+        "objectID": "19393279"
+      },
+      {
+        "title": "Show HN: Redbean – Single-file distributable web server",
+        "url": "https://justine.lol/redbean/index.html",
+        "points": 1998,
+        "num_comments": 249,
+        "objectID": "26271117"
+      },
+      {
+        "title": "Show HN: Non.io, a Reddit-like platform Ive been working on for the last 4 years",
+        "url": "https://non.io",
+        "points": 1943,
+        "num_comments": 590,
+        "objectID": "36296695"
+      },
+      {
+        "title": "Show HN: I may have created a new type of puzzle",
+        "url": "http://www.dogbunnypuzzle.com/",
+        "points": 1859,
+        "num_comments": 464,
+        "objectID": "32884467"
+      },
+      {
+        "title": "Show HN: I 3D scanned the interior of the Great Pyramid at Giza",
+        "url": "https://giza.mused.org/en/guided/266/inside-the-great-pyramid",
+        "points": 1752,
+        "num_comments": 280,
+        "objectID": "33357197"
+      },
+      {
+        "title": "Show HN: Web Design in 4 minutes",
+        "url": "http://jgthms.com/web-design-in-4-minutes/",
+        "points": 1624,
+        "num_comments": 152,
+        "objectID": "12166687"
+      },
+      {
+        "title": "Show HN: I made a site where you practice typing by retyping entire novels",
+        "url": "http://typelit.io",
+        "points": 1589,
+        "num_comments": 378,
+        "objectID": "24696658"
+      },
+      {
+        "title": "Show HN: I got laid off from Meta and created a minor hit on Steam",
+        "url": "",
+        "points": 1581,
+        "num_comments": 356,
+        "objectID": "43186406"
+      },
+      {
+        "title": "Show HN: Jmail – Google Suite for Epstein files",
+        "url": "https://www.jmail.world",
+        "points": 1557,
+        "num_comments": 363,
+        "objectID": "46339600"
+      },
+      {
+        "title": "Show HN: I'm an airline pilot – I built interactive graphs/globes of my flights",
+        "url": "https://jameshard.ing/pilot",
+        "points": 1539,
+        "num_comments": 197,
+        "objectID": "44396518"
+      },
+      {
+        "title": "Show HN: Airmash – Multiplayer Missile Warfare HTML5 Game",
+        "url": "https://airma.sh/",
+        "points": 1535,
+        "num_comments": 304,
+        "objectID": "15892066"
+      },
+      {
+        "title": "Show HN: Beeper Mini – iMessage client for Android",
+        "url": "https://www.beeper.com/",
+        "points": 1521,
+        "num_comments": 874,
+        "objectID": "38531759"
+      },
+      {
+        "title": "Show HN: Can’t afford Bloomberg Terminal? No prob, I built the next best thing",
+        "url": "https://github.com/DidierRLopes/GamestonkTerminal",
+        "points": 1422,
+        "num_comments": 289,
+        "objectID": "26258773"
+      },
+      {
+        "title": "Show HN: GPT-4-powered web searches for developers",
+        "url": "https://www.phind.com",
+        "points": 1401,
+        "num_comments": 414,
+        "objectID": "35543668"
+      },
+      {
+        "title": "Show HN: I built a Rotten Tomatoes-style platform for durable products",
+        "url": "https://www.buyforlifeproducts.com/",
+        "points": 1392,
+        "num_comments": 398,
+        "objectID": "24707407"
+      },
+      {
+        "title": "Show HN: Meteor, a realtime JavaScript framework",
+        "url": "http://www.meteor.com",
+        "points": 1386,
+        "num_comments": 322,
+        "objectID": "3824908"
+      }
+    ],
+    "ask_hn": [
+      {
+        "title": "Ask HN: I’m an FCC Commissioner proposing regulation of IoT security updates",
+        "url": "",
+        "points": 3387,
+        "num_comments": 925,
+        "objectID": "37392676"
+      },
+      {
+        "title": "Ask HN: I'm a software engineer going blind, how should I prepare?",
+        "url": "",
+        "points": 3270,
+        "num_comments": 473,
+        "objectID": "22918980"
+      },
+      {
+        "title": "Ask HN: Am I the longest-serving programmer – 57 years and counting?",
+        "url": "",
+        "points": 2634,
+        "num_comments": 531,
+        "objectID": "23366546"
+      },
+      {
+        "title": "Ask HN: Is S3 down?",
+        "url": "",
+        "points": 2589,
+        "num_comments": 1055,
+        "objectID": "13755673"
+      },
+      {
+        "title": "Tell HN: Help restore the tax deduction for software dev in the US (Section 174)",
+        "url": "",
+        "points": 2439,
+        "num_comments": 907,
+        "objectID": "44226145"
+      },
+      {
+        "title": "Thank HN: You helped me get a new job",
+        "url": "",
+        "points": 2425,
+        "num_comments": 193,
+        "objectID": "22050802"
+      },
+      {
+        "title": "Tell HN: New features and a moderator",
+        "url": "",
+        "points": 2381,
+        "num_comments": 451,
+        "objectID": "12073675"
+      },
+      {
+        "title": "Tell HN: Thank You Dang",
+        "url": "",
+        "points": 2363,
+        "num_comments": 249,
+        "objectID": "25225775"
+      },
+      {
+        "title": "Google outage – resolved",
+        "url": "",
+        "points": 2316,
+        "num_comments": 827,
+        "objectID": "25415989"
+      },
+      {
+        "title": "Thank HN: My bootstrapped startup got acquired today",
+        "url": "",
+        "points": 2246,
+        "num_comments": 396,
+        "objectID": "42806247"
+      }
+    ]
+  },
+  "reddit": {
+    "SaaS": [
+      {
+        "title": "End of AI Slop",
+        "selftext": "Hi r/SaaS community,\n\nWe think conventional methods aren't working in fighting the current state of AI slop in this sub. I know you are fed up with all this so am I. You come here to get real advice, listen to real people, and get real feedback - instead you get AI comments, bot DMs, disguised as real users which doesn't help you in your SaaS journey.\n\nWe are implementing captcha and user vetting bot, some of your posts and comments will get a comment from our bot and you will have to respond to",
+        "score": 228,
+        "num_comments": 64,
+        "url": "https://i.redd.it/cjg83v67ulvg1.jpeg",
+        "author": "Dubinko",
+        "created_utc": 1776368047.0,
+        "id": "1sndwq7",
+        "top_comments": []
+      },
+      {
+        "title": "New Rule against Self-Promo",
+        "selftext": "Hi Folks,\n\nWe continue fighting spam and bots on this sub, as things are worse than we initially thought we have to implement a tighter rule against Spam/Self-Promo/Ads.\n\nPromoting projects you're part of is fine occasionally, but accounts that exist mainly to promote will be removed.\n\n* Self-promotion is limited to **once per 60 days**\n* This includes posts, comment plugs, and links (and mentions) to your own product\n* Alt accounts promoting the **same product count as the same user**\n\nViolatio",
+        "score": 158,
+        "num_comments": 68,
+        "url": "https://www.reddit.com/r/SaaS/comments/1slno92/new_rule_against_selfpromo/",
+        "author": "Dubinko",
+        "created_utc": 1776205590.0,
+        "id": "1slno92",
+        "top_comments": []
+      },
+      {
+        "title": "Guys, WE ARE FREEEE. No bots anymore",
+        "selftext": "",
+        "score": 83,
+        "num_comments": 158,
+        "url": "https://www.reddit.com/r/SaaS/comments/1sohzcp/guys_we_are_freeee_no_bots_anymore/",
+        "author": "Altruistic-Bed7175",
+        "created_utc": 1776470575.0,
+        "id": "1sohzcp",
+        "top_comments": []
+      },
+      {
+        "title": "r/SaaS implements Captcha against Bots",
+        "selftext": "We created a Devvit app that should reduce spam here. Once you are verified verification will stay for **10 hours** before being required again.\n\nIf things go well we will reduce or even remove minimum karma for posts.\n\nThe app is experimental - please report any issues in my DM or modmail\n\nThanks\n\nUPDATES:\n\nAfter some mostly positive feedback, we will change verification window to last 15 days, but failed captchas, low karma, low trust will ask **only some users** to verify more often than 15 d",
+        "score": 81,
+        "num_comments": 108,
+        "url": "https://i.redd.it/xro45da1otvg1.jpeg",
+        "author": "Dubinko",
+        "created_utc": 1776462980.0,
+        "id": "1soexnf",
+        "top_comments": []
+      },
+      {
+        "title": "Are we building the last generation of classic SaaS? Should founders stop shipping dashboards and start shipping agents instead?",
+        "selftext": "I've been building B2B SaaS for a few years. Recently I had a thought that I can't shake:\n\n**Classic SaaS is fundamentally a workaround.**\n\nNobody wants a dashboard. Nobody wants to \"manage their pipeline.\" Nobody wants to configure sequences, set up automations, and monitor metrics. They want the outcome : more clients, less churn, more revenue.\n\nSaaS gave people tools because there was no other option. The tool was the best proxy for the result.\n\nNow there's another option. An agent doesn't gi",
+        "score": 69,
+        "num_comments": 166,
+        "url": 
+... (truncated)

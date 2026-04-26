@@ -1,0 +1,39 @@
+name: Daily BuilderPulse Report
+
+on:
+  schedule:
+    # UTC 02:50 = Shanghai 10:50
+    - cron: '50 2 * * *'
+  workflow_dispatch:  # allow manual trigger
+
+jobs:
+  generate-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily report
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OUTPUT_REPO_PATH: ./output
+        run: python main.py --lang both
+
+      - name: Update README
+        run: python update_readme.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "BuilderPulse Bot"
+          git config user.email "bot@builderpulse.dev"
+          DATE=$(date +%Y-%m-%d)
+          git add output/ README.md
+          git diff --cached --quiet || git commit -m "Daily: ${DATE}"
+          git push

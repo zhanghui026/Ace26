@@ -1,0 +1,23 @@
+- main:
+  - heading "Sign in" [level=1]
+  - text: Use your Google Account
+  - textbox "Email or phone" [e1]
+  - button "Forgot email?" [e2]
+  - text: Not your computer? Use a Private Window to sign in.
+  - link "Learn more about using Guest mode" [e3]:
+    - /url: https://support.google.com/accounts?p=signin_privatebrowsing&hl=en-US
+  - button "Next" [e4]
+  - button "Create account" [e5]
+- contentinfo:
+  - combobox "Change language English (United States)"
+  - list:
+    - listitem:
+      - link "Help" [e6]:
+        - /url: https://support.google.com/accounts?hl=en-US&p=account_iph
+    - listitem:
+      - link "Privacy" [e7]:
+        - /url: https://accounts.google.com/TOS?loc=US&hl=en-US&privacy=true
+    - listitem:
+      - link "Terms" [e8]:
+        - /url: https://accounts.google.com/TOS?loc=US&hl=en-US
+- iframe

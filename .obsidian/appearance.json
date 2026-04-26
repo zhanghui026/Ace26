@@ -1,7 +1,7 @@
 {
-  "cssTheme": "Velocity",
+  "cssTheme": "ITS Theme",
   "theme": "moonstone",
-  "accentColor": "#60aebe",
+  "accentColor": "#60be6b",
   "textFontFamily": "iA Writer Quattro S,LXGW WenKai",
   "monospaceFontFamily": "Geist Mono,JetBrainsMono Nerd Font Mono",
   "enabledCssSnippets": [

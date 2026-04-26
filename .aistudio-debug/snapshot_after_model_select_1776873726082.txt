@@ -1,0 +1,96 @@
+- button "Skip to main content" [e1]
+- paragraph:
+  - text: We have updated our
+  - link "Terms of Service" [e2]:
+    - /url: https://ai.google.dev/gemini-api/terms
+- button "Dismiss" [e3]
+- link "Google AI Studio logo" [e4]:
+  - /url: /prompts/new_chat
+  - img "Google AI Studio logo"
+- navigation:
+  - link "Playground" [e5]:
+    - /url: /prompts/new_chat
+  - link "History" [e6]:
+    - /url: /library
+  - link "Build" [e7]:
+    - /url: /apps
+  - link "Apps" [e8]:
+    - /url: /apps?source=user
+  - link "Gallery" [e9]:
+    - /url: /apps?source=showcase
+  - link "Dashboard" [e10]:
+    - /url: /api-keys
+  - link "Documentation" [e11]:
+    - /url: https://ai.google.dev/gemini-api/docs
+  - text: This model is not stable and may not be suitable for production use.
+  - link "Learn more" [e12]:
+    - /url: https://ai.google.dev/gemini-api/docs/models#model-versions
+  - text: .
+  - button "Search ⌘ /" [e13]
+  - button "What's new" [e14]
+  - button "Get API key" [e15]
+  - button "Settings" [e16]
+  - button "zhanghui026@gmail.com Pro" [e17]
+  - 'button "Google Account: coeus zhang (zhanghui026@gmail.com)"':
+    - img "coeus zhang"
+- main:
+  - button "Toggle navigation menu" [e18]
+  - heading "Playground" [level=1]
+  - paragraph
+  - button "Share prompt" [e19] [disabled]
+  - button [e20]
+  - button "New chat" [e21] [disabled]
+  - button "View more actions" [e22]
+  - heading "Generate images with Nano Banana 2" [level=1]
+  - paragraph: Generate content and develop new design ideas powered by advanced image generation and editing capabilities.
+  - button "“Present a clear, 45° top-down isometric miniature ...”" [e23]:
+    - img "3D cartoon scene output"
+  - button "“An icon representing a cute three-toed sloth...”" [e24]:
+    - img "Cute animal icon output"
+  - button "“Integrate the logo perfectly into the perfume bottle.”" [e25]:
+    - img "Perfume bottle output"
+  - button "Create a fashion product collage on a brown corkboard based on this outfit." [e26]:
+    - img "Fashion product collage output image"
+    - img "Fashion product collage input image"
+  - button "Create an orthographic blueprint that describes this building in plan." [e27]:
+    - img "Blueprint of a castle output image"
+    - img "Blueprint of a castle input image"
+  - textbox "Enter a prompt" [e28]:
+    - /placeholder: Start typing a prompt to see what our models can do
+  - button "No API key selected" [e29]
+  - button "Open tools menu" [e30]: Tools
+  - button "Grounding with Google Search" [e31]
+  - button "Remove Grounding with Google Search" [e32]
+  - button "Speech to text" [e33]
+  - button "Insert images or files" [e34]
+  - button "Run" [e35] [disabled]
+  - heading "Run settings" [level=2]
+  - button "Get code" [e36]
+  - button "Reset default settings" [e37]
+  - button "Close run settings panel" [e38]
+  - button "Nano Banana 2 gemini-3.1-flash-image-preview Pro-level visual intelligence with Flash-speed efficiency and reality-grounded generation capabilities." [e39]
+  - button "System instructions" [e40]: System instructions Optional tone and style instructions for the model
+  - heading "Output format" [level=3]
+  - radiogroup:
+    - radio "Images & text" [e41] [checked]
+    - radio "Images only" [e42]
+  - heading "Temperature" [level=3]
+  - slider [e43]: "1"
+  - spinbutton [e44]: "1"
+  - heading "Aspect ratio" [level=3]
+  - combobox "Aspect ratio": Auto
+  - heading "Resolution" [level=3]
+  - combobox "Resolution": 1K
+  - heading "Thinking level" [level=3]
+  - combobox "Thinking Level": Minimal
+  - button "Expand or collapse tools" [e45]
+  - paragraph: Tools
+  - heading "Grounding with Google Search" [level=3]
+  - text: "Source:"
+  - img "Google logo"
+  - text: Google Search
+  - switch "Grounding with Google Search" [e46] [checked]
+  - heading "Image search" [level=3]
+  - switch [e47]
+  - button "Expand or collapse advanced settings" [e48]
+  - paragraph: Advanced settings

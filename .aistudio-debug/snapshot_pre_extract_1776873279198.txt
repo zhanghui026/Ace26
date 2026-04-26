@@ -1,0 +1,81 @@
+- button "Skip to main content" [e1]
+- paragraph:
+  - text: We have updated our
+  - link "Terms of Service" [e2]:
+    - /url: https://ai.google.dev/gemini-api/terms
+- button "Dismiss" [e3]
+- link "Google AI Studio logo" [e4]:
+  - /url: /prompts/new_chat
+  - img "Google AI Studio logo"
+- navigation:
+  - link "Playground" [e5]:
+    - /url: /prompts/new_chat
+  - link "History" [e6]:
+    - /url: /library
+  - link "Build" [e7]:
+    - /url: /apps
+  - link "Apps" [e8]:
+    - /url: /apps?source=user
+  - link "Gallery" [e9]:
+    - /url: /apps?source=showcase
+  - link "Dashboard" [e10]:
+    - /url: /api-keys
+  - link "Documentation" [e11]:
+    - /url: https://ai.google.dev/gemini-api/docs
+  - button "Search ⌘ /" [e12]
+  - button "What's new" [e13]
+  - button "Get API key" [e14]
+  - button "Settings" [e15]
+  - button "zhanghui026@gmail.com Pro" [e16]
+  - 'button "Google Account: coeus zhang (zhanghui026@gmail.com)"':
+    - img "coeus zhang"
+- main:
+  - button "Toggle navigation menu" [e17]
+  - heading "A Red Circle." [level=1]
+  - button "Edit prompt title and description" [e18]
+  - paragraph: 1,310 tokens
+  - button "Make this an app" [e19]
+  - button "Share prompt" [e20] [disabled]
+  - button [e21]
+  - button "New chat" [e22]
+  - button "View more actions" [e23]
+  - button "Edit" [e24]
+  - button "Rerun this turn" [e25]:
+    - img
+  - button "Open options" [e26]
+  - heading "User •8:54 AM" [level=3]
+  - paragraph: a simple red circle on white background
+  - button "Edit" [e27]
+  - button "Rerun this turn" [e28]:
+    - img
+  - button "Open options" [e29]
+  - heading "Model •8:54 AM" [level=3]
+  - paragraph: "Here is a simple red circle on a white background:"
+  - button "Rerun this turn" [e30]:
+    - img
+  - button "Open options" [e31]
+  - img "Generated Image April 22, 2026 - 8:54AM.png"
+  - button "Good response" [e32]
+  - button "Bad response" [e33]
+  - text: Google AI models may make mistakes, so double-check outputs.
+  - textbox "Enter a prompt" [e34]:
+    - /placeholder: Start typing a prompt to see what our models can do
+  - button "No API key selected" [e35]
+  - button "Open tools menu" [e36] [disabled]: Tools
+  - button "Speech to text" [e37]
+  - button "Insert images or files" [e38]
+  - button "Run" [e39] [disabled]
+  - heading "Run settings" [level=2]
+  - button "Get code" [e40]
+  - button "Reset default settings" [e41]
+  - button "Close run settings panel" [e42]
+  - button "Nano Banana gemini-2.5-flash-image Our state-of-the-art image generation and editing model." [e43]
+  - button "System instructions" [e44]: System instructions Optional tone and style instructions for the model
+  - heading "Temperature" [level=3]
+  - slider [e45]: "1"
+  - spinbutton [e46]: "1"
+  - heading "Aspect ratio" [level=3]
+  - combobox "Aspect ratio": Auto
+  - button "Expand or collapse advanced settings" [e47]
+  - paragraph: Advanced settings
+- text: Response ready.

@@ -1,0 +1,973 @@
+{
+  "huggingface": {
+    "models": [
+      {
+        "modelId": "MiniMaxAI/MiniMax-M2.7",
+        "likes": 884,
+        "downloads": 142955,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "minimax_m2",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-Embodied-0.5",
+        "likes": 771,
+        "downloads": 1060,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "hunyuan_vl_mot",
+          "image-text-to-text",
+          "hunyuan"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Qwen/Qwen3.6-35B-A3B",
+        "likes": 451,
+        "downloads": 0,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3_5_moe",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "zai-org/GLM-5.1",
+        "likes": 1290,
+        "downloads": 94376,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_moe_dsa",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "google/gemma-4-31B-it",
+        "likes": 1984,
+        "downloads": 3195626,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image",
+        "likes": 378,
+        "downloads": 1351,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "openbmb/VoxCPM2",
+        "likes": 941,
+        "downloads": 15249,
+        "tags": [
+          "voxcpm",
+          "safetensors",
+          "text-to-speech",
+          "tts",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-gguf-v2",
+        "likes": 331,
+        "downloads": 42468,
+        "tags": [
+          "gguf",
+          "gemma4",
+          "uncensored",
+          "fast",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "dealignai/Gemma-4-31B-JANG_4M-CRACK",
+        "likes": 1238,
+        "downloads": 143000,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "abliterated",
+          "uncensored"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image-Turbo",
+        "likes": 262,
+        "downloads": 1369,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "LilaRest/gemma-4-31B-it-NVFP4-turbo",
+        "likes": 233,
+        "downloads": 57507,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "text-generation",
+          "gemma-4-31b-it"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "OBLITERATUS/gemma-4-E4B-it-OBLITERATED",
+        "likes": 206,
+        "downloads": 1586,
+        "tags": [
+          "safetensors",
+          "gemma4",
+          "abliterated",
+          "uncensored",
+          "obliteratus"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/Qwen3.6-35B-A3B-GGUF",
+        "likes": 202,
+        "downloads": 0,
+        "tags": [
+          "transformers",
+          "gguf",
+          "unsloth",
+          "qwen",
+          "qwen3_5_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-World-2.0",
+        "likes": 163,
+        "downloads": 0,
+        "tags": [
+          "hy-world-2.0",
+          "safetensors",
+          "worldmodel",
+          "3d",
+          "hy-world"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "lastModified": ""
+      },
+      {
+        "modelId": "k2-fsa/OmniVoice",
+        "likes": 600,
+        "downloads": 701830,
+        "tags": [
+          "omnivoice",
+          "safetensors",
+          "zero-shot",
+          "multilingual",
+          "voice-cloning"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-mlx-4bit-v2",
+        "likes": 157,
+        "downloads": 8908,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "uncensored",
+          "apple-silicon"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "netflix/void-model",
+        "likes": 860,
+        "downloads": 0,
+        "tags": [
+          "video-inpainting",
+          "video-editing",
+          "object-removal",
+          "cogvideox",
+          "diffusion"
+        ],
+        "pipeline_tag": "video-to-video",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Comfy-Org/ERNIE-Image",
+        "likes": 141,
+        "downloads": 0,
+        "tags": [
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled",
+        "likes": 2681,
+        "downloads": 584978,
+        "tags": [
+          "safetensors",
+          "qwen3_5",
+          "unsloth",
+          "qwen",
+          "qwen3.5"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/ERNIE-Image-Turbo-GGUF",
+        "likes": 140,
+        "downloads": 7912,
+        "tags": [
+          "ggml",
+          "gguf",
+          "text-to-image",
+          "unsloth",
+          "base_model:baidu/ERNIE-Image-Turbo"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      }
+    ],
+    "spaces": [
+      {
+        "id": "k2-fsa/OmniVoice",
+        "likes": 492,
+        "title": "k2-fsa/OmniVoice",
+        "sdk": "gradio"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview",
+        "likes": 2067,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/bonsai-webgpu",
+        "likes": 87,
+        "title": "webml-community/bonsai-webgpu",
+        "sdk": "static"
+      },
+      {
+        "id": "openbmb/VoxCPM-Demo",
+        "likes": 337,
+        "title": "openbmb/VoxCPM-Demo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "likes": 833,
+        "title": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "sdk": "gradio"
+      },
+      {
+        "id": "HuggingFaceTB/trl-distillation-trainer",
+        "likes": 61,
+        "title": "HuggingFaceTB/trl-distillation-trainer",
+        "sdk": "docker"
+      },
+      {
+        "id": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "likes": 2307,
+        "title": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "sdk": "gradio"
+      },
+      {
+        "id": "mrfakename/Z-Image-Turbo",
+        "likes": 2925,
+        "title": "mrfakename/Z-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "selfit-camera/Omni-Image-Editor",
+        "likes": 1424,
+        "title": "selfit-camera/Omni-Image-Editor",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/Gemma-4-WebGPU",
+        "likes": 170,
+        "title": "webml-community/Gemma-4-WebGPU",
+        "sdk": "static"
+      },
+      {
+        "id": "prism-ml/Bonsai-demo",
+        "likes": 52,
+        "title": "prism-ml/Bonsai-demo",
+        "sdk": "docker"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "likes": 701,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "sdk": "gradio"
+      },
+      {
+        "id": "victor/ace-step-jam",
+        "likes": 33,
+        "title": "victor/ace-step-jam",
+        "sdk": "gradio"
+      },
+      {
+        "id": "baidu/ERNIE-Image-Turbo",
+        "likes": 32,
+        "title": "baidu/ERNIE-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "microsoft/TRELLIS.2",
+        "likes": 1406,
+        "title": "microsoft/TRELLIS.2",
+        "sdk": "gradio"
+      },
+      {
+        "id": "FrameAI4687/Omni-Video-Factory",
+        "likes": 878,
+        "title": "FrameAI4687/Omni-Video-Factory",
+        "sdk": "gradio"
+      },
+      {
+        "id": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "likes": 31,
+        "title": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "sdk": "gradio"
+      },
+      {
+        "id": "limuloo1999/RefineAnything",
+        "likes": 30,
+        "title": "limuloo1999/RefineAnything",
+        "sdk": "gradio"
+      },
+      {
+        "id": "victor/sunset-racing-glm-5.1",
+        "likes": 28,
+        "title": "victor/sunset-racing-glm-5.1",
+        "sdk": "static"
+      },
+      {
+        "id": "mteb/leaderboard",
+        "likes": 7268,
+        "title": "mteb/leaderboard",
+        "sdk": "docker"
+      }
+    ]
+  },
+  "producthunt": {
+    "products": []
+  },
+  "github_trending": {
+    "daily": [
+      {
+        "name": "forrestchang/andrej-karpathy-skills",
+        "url": "https://github.com/forrestchang/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "language": "",
+        "stars_period": "7,959 stars today",
+        "total_stars": 49983
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+        "language": "TypeScript",
+        "stars_period": "1,897 stars today",
+        "total_stars": 59785
+      },
+      {
+        "name": "lsdefine/GenericAgent",
+        "url": "https://github.com/lsdefine/GenericAgent",
+        "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+        "language": "Python",
+        "stars_period": "872 stars today",
+        "total_stars": 2788
+      },
+      {
+        "name": "jamiepine/voicebox",
+        "url": "https://github.com/jamiepine/voicebox",
+        "description": "The open-source voice synthesis studio",
+        "language": "TypeScript",
+        "stars_period": "880 stars today",
+        "total_stars": 19074
+      },
+      {
+        "name": "vercel-labs/open-agents",
+        "url": "https://github.com/vercel-labs/open-agents",
+        "description": "An open source template for building cloud agents.",
+        "language": "TypeScript",
+        "stars_period": "738 stars today",
+        "total_stars": 3212
+      },
+      {
+        "name": "google/magika",
+        "url": "https://github.com/google/magika",
+        "description": "Fast and accurate AI powered file content types detection",
+        "language": "Python",
+        "stars_period": "854 stars today",
+        "total_stars": 14773
+      },
+      {
+        "name": "steipete/wacli",
+        "url": "https://github.com/steipete/wacli",
+        "description": "WhatsApp CLI",
+        "language": "Go",
+        "stars_period": "321 stars today",
+        "total_stars": 1685
+      },
+      {
+        "name": "topoteretes/cognee",
+        "url": "https://github.com/topoteretes/cognee",
+        "description": "Knowledge Engine for AI Agent Memory in 6 lines of code",
+        "language": "Python",
+        "stars_period": "170 stars today",
+        "total_stars": 15811
+      },
+      {
+        "name": "z-lab/dflash",
+        "url": "https://github.com/z-lab/dflash",
+        "description": "DFlash: Block Diffusion for Flash Speculative Decoding",
+        "language": "Python",
+        "stars_period": "195 stars today",
+        "total_stars": 1611
+      },
+      {
+        "name": "Lordog/dive-into-llms",
+        "url": "https://github.com/Lordog/dive-into-llms",
+        "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
+        "language": "Jupyter Notebook",
+        "stars_period": "1,385 stars today",
+        "total_stars": 30711
+      },
+      {
+        "name": "openai/openai-agents-python",
+        "url": "https://github.com/openai/openai-agents-python",
+        "description": "A lightweight, powerful framework for multi-agent workflows",
+        "language": "Python",
+        "stars_period": "172 stars today",
+        "total_stars": 21248
+      },
+      {
+        "name": "EvoMap/evolver",
+        "url": "https://github.com/EvoMap/evolver",
+        "description": "The GEP-Powered Self-Evolution Engine for AI Agents. Genome Evolution Protocol. | evomap.ai",
+        "language": "JavaScript",
+        "stars_period": "812 stars today",
+        "total_stars": 3171
+      },
+      {
+        "name": "SimoneAvogadro/android-reverse-engineering-skill",
+        "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+        "description": "Claude Code skill to support Android app's reverse engineering",
+        "language": "Shell",
+        "stars_period": "375 stars today",
+        "total_stars": 2242
+      },
+      {
+        "name": "BasedHardware/omi",
+        "url": "https://github.com/BasedHardware/omi",
+        "description": "AI that sees your screen, listens to your conversations and tells you what to do",
+        "language": "Dart",
+        "stars_period": "378 stars today",
+        "total_stars": 9121
+      }
+    ],
+    "weekly": [
+      {
+        "name": "forrestchang/andrej-karpathy-skills",
+        "url": "https://github.com/forrestchang/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "language": "",
+        "stars_period": "37,377 stars this week",
+        "total_stars": 49983
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars_period": "51,025 stars this week",
+        "total_stars": 93724
+      },
+      {
+        "name": "multica-ai/multica",
+        "url": "https://github.com/multica-ai/multica",
+        "description": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
+        "language": "TypeScript",
+        "stars_period": "10,588 stars this week",
+        "total_stars": 14643
+      },
+      {
+        "name": "microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown",
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "language": "Python",
+        "stars_period": "14,539 stars this week",
+        "total_stars": 110429
+      },
+      {
+        "name": "shiyu-coder/Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "stars_period": "6,735 stars this week",
+        "total_stars": 18771
+      },
+      {
+        "name": "coleam00/Archon",
+        "url": "https://github.com/coleam00/Archon",
+        "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
+        "language": "TypeScript",
+        "stars_period": "4,309 stars this week",
+        "total_stars": 18412
+      },
+      {
+        "name": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars_period": "6,344 stars this week",
+        "total_stars": 13814
+      },
+      {
+        "name": "addyosmani/agent-skills",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "description": "Production-grade engineering skills for AI coding agents.",
+        "language": "Shell",
+        "stars_period": "6,410 stars this week",
+        "total_stars": 16525
+      },
+      {
+        "name": "HKUDS/DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor",
+        "description": "\"DeepTutor: Agent-Native Personalized Learning Assistant\"",
+        "language": "Python",
+        "stars_period": "4,525 stars this week",
+        "total_stars": 18756
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+        "language": "TypeScript",
+        "stars_period": "12,366 stars this week",
+        "total_stars": 59786
+      },
+      {
+        "name": "virattt/ai-hedge-fund",
+        "url": "https://github.com/virattt/ai-hedge-fund",
+        "description": "An AI Hedge Fund Team",
+        "language": "Python",
+        "stars_period": "4,672 stars this week",
+        "total_stars": 55663
+      },
+      {
+        "name": "TapXWorld/ChinaTextbook",
+        "url": "https://github.com/TapXWorld/ChinaTextbook",
+        "description": "所有小初高、大学PDF教材。",
+        "language": "Roff",
+        "stars_period": "2,855 stars this week",
+        "total_stars": 69635
+      },
+      {
+        "name": "rowboatlabs/rowboat",
+        "url": "https://github.com/rowboatlabs/rowboat",
+        "description": "Open-source AI coworker, with memory",
+        "language": "TypeScript",
+        "stars_period": "1,603 stars this week",
+        "total_stars": 12547
+      }
+    ]
+  },
+  "hackernews": {
+    "front_page": [
+      {
+        "title": "Claude Opus 4.7",
+        "url": "https://www.anthropic.com/news/claude-opus-4-7",
+        "points": 1442,
+        "num_comments": 1050,
+        "objectID": "47793411",
+        "top_comments": [
+          "&gt; &quot;We are releasing Opus 4.7 with safeguards that automatically detect and block requests that indicate prohibited or high-risk cybersecurity uses. &quot;<p>This decision is potentially fatal. You need symmetric capability to research and prevent attacks in the first place.<p>The opposite approach is &#x27;merely&#x27; fraught.<p>They&#x27;re in a bit of a bind here.",
+          "Excited to use 1 prompt and have my whole 5-hour window at 100%. They can keep releasing new ones but if they don&#x27;t solve their whole token shrinkage and gaslighting it is not gonna be interesting to se.",
+          "For anyone who was wondering about Mythos release plans:<p>&gt; What we learn from the real-world deployment of these safeguards will help us work towards our eventual goal of a broad release of Mythos-class models.",
+          "funny how they use mythos preview in these benchmarks like a carrot on a stick",
+          "someone tell me if i should be happy"
+        ]
+      },
+      {
+        "title": "Qwen3.6-35B-A3B: Agentic coding power, now open to all",
+        "url": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
+        "points": 893,
+        "num_comments": 415,
+        "objectID": "47792764",
+        "top_comments": [
+          "Wowzers, we were worried Qwen was going to suffer having lost several high profile people on the team but that&#x27;s a huge drop.<p>It&#x27;s better than 27b?",
+          "A relief to see the Qwen team still publishing open weights, after the kneecapping [1] and departures of Junyang Lin and others [2]!<p>[1] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47246746\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47246746</a>\n[2] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47249343\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47249343</a>",
+          "How does this compare to the commercial models like Sonnet 4.5 or GPT?  Close enough that the price is right (free)?",
+          "Honestly, this is the AI software I actually look forward to seeing. No hype about it being too dangerous to release. No IPO pumping hype. No subscription fees. I am so pumped to try this!",
+          "Available for download:<p><a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;Qwen&#x2F;Qwen3.6-35B-A3B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;Qwen&#x2F;Qwen3.6-35B-A3B</a>"
+        ]
+      },
+      {
+        "title": "Codex for almost everything",
+        "url": "https://openai.com/index/codex-for-almost-everything/",
+        "points": 656,
+        "num_comments": 356,
+        "objectID": "47796469",
+        "top_comments": [
+          "it it doesn&#x27;t complain about everything being malware maybe i will come back to openai from my adventures with anthropic",
+          "What does &quot;major update to codex&quot; mean? New model? Or just new desktop app? The announcement is vague.",
+          "They felt the pressure of posting something after Claude 4.7",
+          "Tool for everything does nothing really good.",
+          "First use case I&#x27;m putting to work is testing web apps as a user. Although it seems like this could be a token burner. Saving and mostly replaying might be nice to have."
+        ]
+      },
+      {
+        "title": "The future of everything is lies, I guess: Where do we go from here?",
+        "url": "https://aphyr.com/posts/420-the-future-of-everything-is-lies-i-guess-where-do-we-go-from-here",
+        "points": 496,
+        "num_comments": 551,
+        "objectID": "47792718",
+        "top_comments": [
+          "I agree with the general sentiment that the structure of society is going to change, but I don&#x27;t know what the satisfying solution is. It&#x27;s hard to imagine not participating will work, or even be financially viable for me, for long.",
+          "From the article: &quot;I’ve thought about this a lot over the last few years, and I think the best response is to stop. ML assistance reduces our performance and persistence, and denies us both the muscle memory and deep theory-building that comes with working through a task by hand: the cultivation of what James C. Scott would call metis.&quot;<p>&quot;What do such machines really do? They increase the number of things we can do without thinking. Things we do without thinking-there&#x27;s the real danger&quot; - Frank Herbert, God Emperor of Dune",
+          "The idea that Claude might be able to help you change the color of your led lighting as a legitimate counter to things like a less usable world wide web, worse government services, the loss of human ability, etc. is excellent parody.",
+          "If there&#x27;s too many lies, &quot;source or gtfo&quot; becomes more important",
+          "&gt; &quot;Unavailable Due to the UK Online Safety Act. Now might be a good time to call your representatives.&quot;<p>Having the &quot;call your representatives&quot; link be to your website as well isn&#x27;t particularly helpful... I already can&#x27;t get to it"
+        ]
+      },
+      {
+        "title": "Qwen3.6-35B-A3B on my laptop drew me a better pelican than Claude Opus 4.7",
+        "url": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
+        "points": 296,
+        "num_comments": 64,
+        "objectID": "47796830",
+        "top_comments": [
+          "Going to have to disagree on the backup test. Opus flamingo is actually on the pedals and seat with functional spokes and beak. In terms of adherence to physical reality Qwen is completely off. To me it&#x27;s a little puzzling that someone would prefer the Qwen output.<p>I&#x27;d say the example actually does (vaguely) suggest that Qwen might be overfitting to the Pelican.",
+          "I&#x27;ve been using Qwen3.5-35B-A3B for a bit via open code and oMLX on M5 Max with 128Gb of RAM and I have to say it&#x27;s impressively good for a model of that size. I&#x27;ve seen a huge jump in the quality of the tool calls and how well it handles the agentic workflow.",
+          "I understand the &#x27;fun factor&#x27; but at this point I really wonder what this pelican still proofs ? I mean, providers certainly could have adapted for it if they wanted, and if you want to test how well a model adapts to potential out of distribution contexts, it might be more worthwhile to mix different animals with different activity types (a whale on a skateboard) than always the same.",
+          "For coding, qwen 3.6 35b a3b solved 11&#x2F;98 of the Power Ranking tasks (best-of-two), compared to 10&#x2F;98 for the same size qwen 3.5. So it&#x27;s at best very slightly improved and not at all in the class of qwen 3.5 27b dense (26 solved) let alone opus (95&#x2F;98 solved, for 4.6).",
+          "How about switching to MechaStalin on a tricycle? It gets kind of boring."
+        ]
+      },
+      {
+        "title": "Cloudflare's AI Platform: an inference layer designed for agents",
+        "url": "https://blog.cloudflare.com/ai-platform/",
+        "points": 231,
+        "num_comments": 58,
+        "objectID": "47792538",
+        "top_comments": [
+          "Can&#x27;t wait for the free tier!",
+          "Sadly no mention on regions.",
+          "Not seeing any pricing info on the models[1] page. Wonder how much of a lift this is over paying providers directly. Perhaps Cloudflare is doing this at cost? Also interesting that zero data retention is not on by default, and is not supported with all providers[2]. Finally, would be great if this could return OpenAI AND Anthropic style completions.<p>[1] <a href=\"https:&#x2F;&#x2F;developers.cloudflare.com&#x2F;ai&#x2F;models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;developers.cloudflare.com&#x2F;ai&#x2F;models&#x2F;</a><p>[2] <a href=\"https:&#x2F;&#x2F;developers.cloudflare.com&#x2F;ai-gateway&#x2F;features&#x2F;unified-billing&#x2F;#per-request-override-cf-aig-zdr\" rel=\"nofollow\">https:&#x2F;&#x2F;developers.cloudflare.com&#x2F;ai-gateway&#x2F;features&#x2F;unifie...</a>",
+          "don’t attach to a single AI provider when you can attach to cloudflare as your single AI gateway provider!<p>rant aside, they are greatly positioned network wise to offer this service, i wonder about their princing and potential markup on top of token usage?<p>i presume they wont let you “manage all your AI spend in one place” for free.",
+          "Anthropic gonna acquire Cloudflare for stock. Solves their infrastructure problems in one shot."
+        ]
+      },
+      {
+        "title": "Codex Hacked a Samsung TV",
+        "url": "https://blog.calif.io/p/codex-hacked-a-samsung-tv",
+        "points": 205,
+        "num_comments": 118,
+        "objectID": "47791212",
+        "top_comments": [
+          "While cool and slightly scary news - Samsung TV&#x27;s have been incredibly hackable for the past decade, wouldn&#x27;t be surprised if GPT2 with access to a browser could hack a Samsung!",
+          "The trick here was providing the firmware source code so it could see your vulnerabilities.",
+          "Codex exploited or you exploited? It&#x27;s like saying a hammer drove a nail, without acknowledging the hand and the force it exerted and the human brain behind it.",
+          "Even with all the constraints that others criticize here it is pretty amazing.<p>Give an experienced human this tool at hand he can achieve exploitation with only a few steering inputs.<p>Cool stuff",
+          "I had truly good “hacking” session with Codex. It’s not hacking, I wasn’t breaking anything, just jumping over the fences TP-Link put for me, owning the router, inside the network, knowing the admin password. But TP-Link really tried everything so you cannot access the router you own via API. They really tried to be smart with some very very broken and custom auth and encryption scheme. It took some half a day with Codex, but in the end I have a pretty Python API to access <i>my</i> router, tested, reliable, and exporting beautiful Prometheus metrics.<p>I’m sure there is some over eager product manager sitting in such companies, trying to splits markets into customer and enterprise sections, just by making APIs not useable by humans and adding 200% useless “security by obscurity”."
+        ]
+      },
+      {
+        "title": "AI cybersecurity is not proof of work",
+        "url": "https://antirez.com/news/163",
+        "points": 197,
+        "num_comments": 78,
+        "objectID": "47791236",
+        "top_comments": [
+          "&gt; What happens is that weak models hallucinate (sometimes causally hitting a real problem)<p>So the bigger models hallucinate better causally hitting more real problems?",
+          "Seriously. We need a BuSab for IT.<p>This continous rush is not healthy. npm updates, replies to articles that barely made HN 12 hours ago, anything like that. It&#x27;s not healthy.<p>Slow down.",
+          "It is also not proof of work because of asymmetries between attacker and defender. An attacker only needs to find one exploitable issue before the defender finds it and patches it, while the defender eventually needs to find all issues - and even then can&#x27;t really be sure they remediated everything.<p>The defender also not only has to discover issues but get them deployed. Installing patches takes time, and once the patch is available, the attacker can use it to reverse engineer the exploit and use it attack unpatched systems. This is happening in a matter of hours these days, and AI can accelerate this.<p>It is also entirely possible that the defender will never create patches or users will never deploy patches to systems because it is not economically viable. Things like cheap IoT sensors can have vulnerabilities that don&#x27;t get addressed because there is no profit in spending the tokens to find and fix flaws. Even if they were fixed, users might not know about patches or care to take the time to deploy them because they don&#x27;t see it worth their time.<p>Yes, there are many major systems that do have the resources to do reviews and fix problems and deploy patches. But there is an enormous installed base of code that is going to be vulnerable for a long time.",
+          "While I fully agree with the headline I find it surprising that so many people implicitly claim familiarity with the aptly named &quot;Mythos&quot;. Mythos is closed and currently has the status of an overhyped Anduril drone that failed contact with reality in Ukraine.<p>If anyone has access to the mythical Mythos we&#x27;ll see the contact with reality.",
+          "Interestingly enough: earlier today this discussion was trending: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47769089\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47769089</a> (Cybersecurity looks like proof of work now)"
+        ]
+      },
+      {
+        "title": "Artifacts: Versioned storage that speaks Git",
+        "url": "https://blog.cloudflare.com/artifacts-git-for-agents-beta/",
+        "points": 153,
+        "num_comments": 16,
+        "objectID": "47792374",
+        "top_comments": [
+          "As someone who has spent probably a percent or more of my life working on or thinking about state, and how it could or should just be decomposed 9p files when possible, about externalizing state &amp; opening up new frontiers of scripting, and how git can tie that together and let us build new distributed systems, I am cheering. Cheering wildly.<p>The zig wasm sounds so so good. I&#x27;ve enjoyed git on rust via gitoxide ( <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gitoxidelabs&#x2F;gitoxide\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gitoxidelabs&#x2F;gitoxide</a> ) but haven&#x27;t tried wasm yet. I rather expect gitoxide&#x2F;rust would be bigger. The ability to really control memory like they talk of here seems like it could be a huge advantage for wasm inter-op across a SharedArrayBuffer (or like) holding the code too. Rust seems unlikely to be able to offer that.<p>The ArtifactFS fuse driver sounds wonderful. My LLM session to build an csi storage driver is already begun!<p>On another note, this gives me all kinds of feels:<p>&gt; <i>Inside Cloudflare, we’re using Artifacts for our internal agents: automatically persisting the current state of the filesystem and the session history in a per-session Artifacts repo.</i><p>On a personal level I find this amazing &amp; incredible &amp; I love it.<p>But reciprocally this feels like an incredibly difficult social change. To collect all the work, to collectivize the thought processes &#x2F; thought making.<p>I am so enamoured with LLM programming. And I have so wanted engineering to better be able to externalize the tale of what happened, what did we do. But this also feels like there is no privacy, that this raw data is deeply deeply deeply personal.<p>I feel so so so good about this &amp; so scared too. I want very much to work more in public, but I also want some refuse, some space of my own. We lost offices for cubicles, and now we lose the sanctity of our own screens too? I both want to share, so much, to have shared means of thinking, but via more consensual deliberate means, please.",
+          "I really like it. API-first git repos without the limitations of a git service like github that are built primarily for humans. Looks like a competitor to code.storage by pierre.<p>Zig is a great choice. I spent the last three years working on my own git implementation in Zig (see my profile) and it&#x27;s really the perfect language for this. It gives precise low level control and heavily emphasizes eliminating dependencies (like libc) which makes it perfect for web assembly.",
+          "Ooh, this looks great!<p>The usage costs are rather high compared to S3 - 30x higher PUT&#x2F;POST.\nIt looks like batching operations is going to be vital.",
+          "The ArtifactFS thing looks neat. I love this thing: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;cloudflare&#x2F;artifact-fs&#x2F;blob&#x2F;main&#x2F;examples&#x2F;Dockerfile\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;cloudflare&#x2F;artifact-fs&#x2F;blob&#x2F;main&#x2F;examples...</a> - it&#x27;s kind of a generic image that turns into &quot;another image&quot; based on an argument you pass in. I recently built something similar for my own project that does the same thing except for Dockerfiles (needed for my stuff because cloud machines don&#x27;t understand my registry!).<p>I wonder if I can fork&#x2F;extend ArtifactFS for other types of content addressed storage. My registry is very git-like in some ways - it has an index, files are content addressed, etc.",
+          "&gt; Agents have changed how we think about source control, file systems, and persisting state. Developers and agents are generating more code than ever — more code will be written over the next 5 years than in all of programming history — and it’s driven an order-of-magnitude change in the scale of the systems needed to meet this demand. Source control platforms are especially struggling here: they were built to meet the needs of humans, not a 10x change in volume driven by agents who never sleep, can work on several issues at once, and never tire.<p>I keep hearing this argument, but there&#x27;s not even an attempt at explanation for why this should be true.<p>The amount of code written is predicated on the amount of features planned, which is in turn predicated on the customer&#x27;s needs and willingness to pay.  The amount of code a programmer is able to produce per day is not (and hasn&#x27;t been for a while, don&#x27;t know if ever) a problem when it comes to the speed of product development.<p>Having witnessed some projects from early start to transition into maintenance mode, I could attest to the amount of code generated by the same programmers during different project maturity stages being dramatically different: at the very beginning, it&#x27;s possible that a single programmer will be doing hundreds commits a day, each worth of hundreds of changes.  But, once the project is mostly fleshed out, the commits start coming maybe once a day, but could be even fewer.  The initial stage doesn&#x27;t last very long either.  It&#x27;s typically measured in months.<p>So, sorry... I don&#x27;t think that agents changed any of &quot;source control, filesystems, and persistent state&quot;.  There&#x27;s no reason and no evidence to believe that they did.<p>* * *<p>&gt; Further, Git’s data model is not only good for source control, but for anything where you need to track state, time travel, and persist large amounts of small data.<p>Persist large amounts of small data?  Have these people never seen a relational database?  Git doesn&#x27;t hold a candle to a proper database when it comes to storing large amounts of small data.  Its database model and implementation are extremely naive... which is OK for a program that isn&#x27;t trying to be a general-purpose database to store large amounts of small data.  Git is not the problem.  The authors of this article are.<p>* * *<p>&gt; Artifacts’ Git API might make you think it’s just for source control, but it turns out that the Git API and data model is a powerful way to persist state in a way that allows you to fork, time-travel and diff state for any data.<p>Seriously?  And yet Git struggles with anything that isn&#x27;t a flat file where line serves as an important unit of measuring and storing information...  Any departure from line-oriented diff produces really poor results in Git and either requires specialized tooling on top of Git to handle or is just outright so bad that even specialized tooling can&#x27;t be made to deal with it.<p>* * *<p>&gt; But what about a multi-GB repository and&#x2F;or repos with millions of objects? How can we clone that repo quickly, without blocking the agent’s ability to get to work for minutes and consuming compute?<p>This is misunderstanding the problem: nobody needs repos with millions of objects.  What Git needs is... better modules (not necessary git-module, just the modularity part).  S.t. for example it&#x27;s possible to check out only the relevant sub-tree from the remote, or to commit changes only to the said sub-tree w&#x2F;o having to affect and therefore contest the history of unrelated parts of the repo."
+        ]
+      },
+      {
+        "title": "The \"Passive Income\" trap ate a generation of entrepreneurs",
+        "url": "https://www.joanwestenberg.com/the-passive-income-trap-ate-a-generation-of-entrepreneurs/",
+        "points": 130,
+        "num_comments": 101,
+        "objectID": "47799120",
+        "top_comments": [
+          "Passive income are just get rich quick schemes that were common decaded ago.<p>I started a business like this, but it wasn&#x27;t passive. I shipped everything to my office before inspecting and shipping product out.<p>It lasted almost 10 years with 1 million annual revenue.<p>It was not passive.",
+          "This article has a narrow definition of passive income, limiting it to these low-barrier-to-entry schemes. Other parts of the FIRE world have emphasized being a landlord or flipping houses, for example.<p>I personally made it happen by working a FAANG SWE job for 13 years, not getting sidetracked  by the startup cult, saving and investing 70% of my after tax income, etc. And no I didn&#x27;t get into crypto, but I still managed to make it with conventional investments.<p>In fact, I chose to pursue a career in the tech industry in order to pursue financial independence in the first place. Because I knew back then (circa 2005) all the tech Kool aid was BS. That &quot;don&#x27;t be evil&quot; was just a facade. And time has proven me right and my haters wrong, those who thought it was unethical for me to place wealth building ahead of career building.<p>It&#x27;s been four years since I&#x27;ve been out of a job. Now I&#x27;m creating more passion oriented content. I&#x27;m never bored.",
+          "&quot;Passive Income trap&quot; wantrepreneurs haven&#x27;t really gone away, they have just shifted to crypto rug pull culture and now prediction markets and app-based gambling.<p>They&#x27;ll keep existing as long as the root cause that creates them (massive wealth inequality in general and the growing delta between productivity and wages) exists, so probably until our financial systems fully collapse in about 2032.",
+          "Met a guy that ran some dropshipping thing in a bar once, once he found out i was a programmer he kept on trying to get me to fix his website for free because it was easy, would not take no for an answer. I just kept upping how much money i would charge him till i got sick of it and left.<p>I knew a few guys like that in crypto too, before crypto came along and they got into that, this guy told me he’d written a twitter app, it was a bot that pumped gold at some influencers command. Spurred me to write an app though.",
+          "Everything I&#x27;d want to do on a &quot;side gig to iron out the kinks and then eventual business&quot; basis is regulated to the point where that path is economically impossible and the only way to be in the black is to take out a big f-ing loan, quit your job and go all in on your new business.  And it&#x27;s not just me, all my buddies have this gripe.  We&#x27;ve all got skills and experience and equipment outside our immediate careers and we&#x27;d like to use those to provide value to people but there&#x27;s just no way to do that inside the rules and none of us our interested in risking our retirements operating outside them.<p>I just upped my retirement contribution and decided that the big evil BigCos can do all the value creating and the finance middle men can have their take.<p>I guess that&#x27;s the reason everyone does the slumlord or VRBO thing."
+        ]
+      },
+      {
+        "title": "Show HN: MacMind – A transformer neural network in HyperCard on a 1989 Macintosh",
+        "url": "https://github.com/SeanFDZ/macmind",
+        "points": 118,
+        "num_comments": 32,
+        "objectID": "47792525"
+      },
+      {
+        "title": "Android CLI: Build Android apps 3x faster using any agent",
+        "url": "https://android-developers.googleblog.com/2026/04/build-android-apps-3x-faster-using-any-agent.html",
+        "points": 112,
+        "num_comments": 28,
+        "objectID": "47797665"
+      },
+      {
+        "title": "Hospital at centre of child HIV outbreak caught reusing syringes in Pakistan",
+        "url": "https://www.bbc.com/news/articles/clyrd818gd2o",
+        "points": 107,
+        "num_comments": 56,
+        "objectID": "47800839"
+      },
+      {
+        "title": "Official Clojure Documentary page with Video, Shownotes, and Links",
+        "url": "https://clojure.org/about/documentary",
+        "points": 99,
+        "num_comments": 20,
+        "objectID": "47798345"
+      },
+      {
+        "title": "New unsealed records reveal Amazon's price-fixing tactics, California AG claims",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/apr/16/amazon-price-fixing-california-lawsuit",
+        "points": 90,
+        "num_comments": 16,
+        "objectID": "47800166"
+      },
+      {
+        "title": "Guy builds AI driven hardware hacker arm from duct tape, old cam and CNC machine",
+        "url": "https://github.com/gainsec/autoprober",
+        "points": 80,
+        "num_comments": 14,
+        "objectID": "47800033"
+      },
+      {
+        "title": "A Better R Programming Experience Thanks to Tree-sitter",
+        "url": "https://ropensci.org/blog/2026/04/02/tree-sitter-overview/",
+        "points": 73,
+        "num_comments": 6,
+        "objectID": "47799573"
+      },
+      {
+        "title": "Launch HN: Kampala (YC W26) – Reverse-Engineer Apps into APIs",
+        "url": "https://www.zatanna.ai/kampala",
+        "points": 72,
+        "num_comments": 63,
+        "objectID": "47794514"
+      },
+      {
+        "title": "Show HN: CodeBurn – Analyze Claude Code token usage by task",
+        "url": "https://github.com/AgentSeal/codeburn",
+        "points": 71,
+        "num_comments": 15,
+        "objectID": "47759035"
+      },
+      {
+        "title": "Everything we like is a psyop",
+        "url": "https://techcrunch.com/2026/04/16/everything-we-like-is-a-psyop/",
+        "points": 70,
+        "num_comments": 34,
+        "objectID": "47800738"
+      },
+      {
+        "title": "Playdate’s handheld changed how Duke University teaches game design",
+        "url": "https://news.play.date/news/duke-playdate-education/",
+        "points": 59,
+        "num_comments": 25,
+        "objectID": "47798176"
+      },
+      {
+        "title": "GPT‑Rosalind for life sciences research",
+        "url": "https://openai.com/index/introducing-gpt-rosalind/",
+        "points": 54,
+        "num_comments": 13,
+        "objectID": "47798244"
+      },
+      {
+        "title": "Show HN: Marky – A lightweight Markdown viewer for agentic coding",
+        "url": "https://github.com/GRVYDEV/marky",
+        "points": 35,
+        "num_comments": 11,
+        "objectID": "47795468"
+      },
+      {
+        "title": "George Orwell Predicted the Rise of \"AI Slop\" in Nineteen Eighty-Four",
+        "url": "https://www.openculture.com/2026/04/how-george-orwell-predicted-the-rise-of-ai-slop.html",
+        "points": 32,
+        "num_comments": 24,
+        "objectID": "47800765"
+      },
+      {
+        "title": "Circuit Transformations, Loop Fusion, and Inductive Proof",
+        "url": "https://natetyoung.github.io/carry_save_fusion/",
+        "points": 22,
+        "num_comments": 1,
+        "objectID": "47754383"
+      },
+      {
+        "title": "IBM AP-101 general-purpose computer [pdf]",
+        "url": "https://gandalfddi.z19.web.core.windows.net/Shuttle/IBM%20AP-101S%20General%20Purpose%20Computer%20With%20Shuttle%20Instruction%20Set.pdf",
+        "points": 18,
+        "num_comments": 4,
+        "objectID": "47747407"
+      },
+      {
+        "title": "Conway's Game of Life, in real life",
+        "url": "https://lcamtuf.coredump.cx/blog/conway/",
+        "points": 12,
+        "num_comments": 1,
+        "objectID": "47439821"
+      },
+      {
+        "title": "Show HN: I rewrote my 2012 self-signed cert generator in Go – cert-depot.com",
+        "url": "",
+        "points": 9,
+        "num_comments": 1,
+        "objectID": "47613622"
+      },
+      {
+        "title": "Making your JITted Code known: Let me count the ways",
+        "url": "https://wakelift.de/2026/03/09/making-your-jitted-code-known-let-me-count-the-ways/",
+        "points": 9,
+        "num_comments": 1,
+        "objectID": "47320921"
+      },
+      {
+        "title": "When Coupled Volcanoes Talk, These Researchers Listen",
+        "url": "https://www.quantamagazine.org/when-coupled-volcanoes-talk-these-researchers-listen-20260327/",
+        "points": 9,
+        "num_comments": 0,
+        "objectID": "47544114"
+      }
+    ],
+    "show_hn": [
+      {
+        "title": "Show HN: This up votes itself",
+        "url": "http://news.ycombinator.com/vote?for=3742902&dir=up&whence=%6e%65%77%65%73%74",
+        "points": 3531,
+        "num_comments": 82,
+        "objectID": "3742902"
+      },
+      {
+        "title": "Show HN: Gemini Pro 3 imagines the HN front page 10 years from now",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "points": 3346,
+        "num_comments": 965,
+        "objectID": "46205632"
+      },
+      {
+        "title": "Show HN: I made an open-source laptop from scratch",
+        "url": "https://www.byran.ee/posts/creation/",
+        "points": 3237,
+        "num_comments": 323,
+        "objectID": "42797260"
+      },
+      {
+        "title": "Show HN: If YouTube had actual channels",
+        "url": "https://ytch.xyz",
+        "points": 2741,
+        "num_comments": 514,
+        "objectID": "41247023"
+      },
+      {
+        "title": "Show HN: A retro video game console I've been working on in my free time",
+        "url": "https://internalregister.github.io/2019/03/14/Homebrew-Console.html",
+        "points": 2690,
+        "num_comments": 210,
+        "objectID": "19393279"
+      },
+      {
+        "title": "Show HN: Redbean – Single-file distributable web server",
+        "url": "https://justine.lol/redbean/index.html",
+        "points": 1998,
+        "num_comments": 249,
+        "objectID": "26271117"
+      },
+      {
+        "title": "Show HN: Non.io, a Reddit-like platform Ive been working on for the last 4 years",
+        "url": "https://non.io",
+        "points": 1943,
+        "num_comments": 590,
+        "objectID": "36296695"
+      },
+      {
+        "title": "Show HN: I may have created a new type of puzzle",
+        "url": "http://www.dogbunnypuzzle.com/",
+        "points": 1859,
+        "num_comments": 464,
+        "objectID": "32884467"
+      },
+      {
+        "title": "Show HN: I 3D scanned the interior of the Great Pyramid at Giza",
+        "url": "https://giza.mused.org/en/guided/266/in
+... (truncated)

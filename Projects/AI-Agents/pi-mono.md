@@ -29,3 +29,7 @@ _TODO: key technical decisions_
 
 - Workspace: `~/workspace/pi-mono`
 - GitHub: https://github.com/badlogic/pi-mono
+
+## 相关资源
+
+- [pi-provider-kimi-code](https://github.com/Leechael/pi-provider-kimi-code) – Kimi 代码补全 Provider 插件

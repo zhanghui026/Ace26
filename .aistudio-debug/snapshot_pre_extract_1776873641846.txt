@@ -1,0 +1,99 @@
+- button "Skip to main content" [e1]
+- paragraph:
+  - text: We have updated our
+  - link "Terms of Service" [e2]:
+    - /url: https://ai.google.dev/gemini-api/terms
+- button "Dismiss" [e3]
+- link "Google AI Studio logo" [e4]:
+  - /url: /prompts/new_chat
+  - img "Google AI Studio logo"
+- navigation:
+  - link "Playground" [e5]:
+    - /url: /prompts/new_chat
+  - link "History" [e6]:
+    - /url: /library
+  - link "Build" [e7]:
+    - /url: /apps
+  - link "Apps" [e8]:
+    - /url: /apps?source=user
+  - link "Gallery" [e9]:
+    - /url: /apps?source=showcase
+  - link "Dashboard" [e10]:
+    - /url: /api-keys
+  - link "Documentation" [e11]:
+    - /url: https://ai.google.dev/gemini-api/docs
+  - text: This model is not stable and may not be suitable for production use.
+  - link "Learn more" [e12]:
+    - /url: https://ai.google.dev/gemini-api/docs/models#model-versions
+  - text: .
+  - button "Search ⌘ /" [e13]
+  - button "What's new" [e14]
+  - button "Get API key" [e15]
+  - button "Settings" [e16]
+  - button "zhanghui026@gmail.com Pro" [e17]
+  - 'button "Google Account: coeus zhang (zhanghui026@gmail.com)"':
+    - img "coeus zhang"
+- main:
+  - button "Toggle navigation menu" [e18]
+  - heading "Neon City Nights" [level=1]
+  - button "Edit prompt title and description" [e19]
+  - paragraph: 1,568 tokens
+  - button "Make this an app" [e20]
+  - button "Share prompt" [e21] [disabled]
+  - button [e22]
+  - button "New chat" [e23]
+  - button "View more actions" [e24]
+  - button "Edit" [e25]
+  - button "Rerun this turn" [e26]:
+    - img
+  - button "Open options" [e27]
+  - heading "User •9:00 AM" [level=3]
+  - paragraph: a futuristic city at night with neon lights
+  - button "Rerun this turn" [e28]:
+    - img
+  - button "Open options" [e29]
+  - heading "Model •9:00 AM" [level=3]
+  - img "Generated Image April 22, 2026 - 9:00AM.jpg"
+  - button "Good response" [e30]
+  - button "Bad response" [e31]
+  - text: Google AI models may make mistakes, so double-check outputs.
+  - textbox "Enter a prompt" [e32]:
+    - /placeholder: Start typing a prompt to see what our models can do
+  - button "No API key selected" [e33]
+  - button "Open tools menu" [e34]: Tools
+  - button "Grounding with Google Search" [e35]
+  - button "Remove Grounding with Google Search" [e36]
+  - button "Speech to text" [e37]
+  - button "Insert images or files" [e38]
+  - button "Run" [e39] [disabled]
+  - heading "Run settings" [level=2]
+  - button "Get code" [e40]
+  - button "Reset default settings" [e41]
+  - button "Close run settings panel" [e42]
+  - button "Nano Banana 2 gemini-3.1-flash-image-preview Pro-level visual intelligence with Flash-speed efficiency and reality-grounded generation capabilities." [e43]
+  - button "System instructions" [e44]: System instructions Optional tone and style instructions for the model
+  - heading "Output format" [level=3]
+  - radiogroup:
+    - radio "Images & text" [e45] [checked]
+    - radio "Images only" [e46]
+  - heading "Temperature" [level=3]
+  - slider [e47]: "1"
+  - spinbutton [e48]: "1"
+  - heading "Aspect ratio" [level=3]
+  - combobox "Aspect ratio": Auto
+  - heading "Resolution" [level=3]
+  - combobox "Resolution": 1K
+  - heading "Thinking level" [level=3]
+  - combobox "Thinking Level": Minimal
+  - button "Expand or collapse tools" [e49]
+  - paragraph: Tools
+  - heading "Grounding with Google Search" [level=3]
+  - text: "Source:"
+  - img "Google logo"
+  - text: Google Search
+  - switch "Grounding with Google Search" [e50] [checked]
+  - heading "Image search" [level=3]
+  - switch [e51]
+  - button "Expand or collapse advanced settings" [e52]
+  - paragraph: Advanced settings
+- text: Response ready.

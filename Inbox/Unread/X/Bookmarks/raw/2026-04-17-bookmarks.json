@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://x.com/KKaWSB/status/2044968714475561167",
+    "datetime": "2026-04-17T02:38:29.000Z",
+    "name": "KK.aWSB",
+    "handle": "@KKaWSB",
+    "text": "350亿参数的模型，每次推理只激活30亿——阿里通义千问刚发布的Qwen3.6-35B-A3B，用十分之一的算力打出了十倍体量的效果。\n\n开源模型的效率已经到了一个拐点：你不再需要花几万块租GPU才能跑一个正经模型，一台24GB内存的笔记本就够了。大模型的民主化不是口号，是正在发生的事。\n⚡ Meet Qwen3.6-35B-A3B：Now Open-Source！🚀🚀\n\nA sparse MoE model, 35B total params, 3B active. Apache 2.0 license.\n\n🔥 Agentic coding on par with models 10x its active size\n📷 Strong multimodal perception and reasoning ability\n🧠 Multimodal thinking + non-thinking modes"
+  },
+  {
+    "url": "https://x.com/karminski3/status/2044952808886272314",
+    "datetime": "2026-04-17T01:35:17.000Z",
+    "name": "karminski-牙医",
+    "handle": "@karminski3",
+    "text": "Qwen3.6-35B-A3B 2bit 量化都这么猛吗?\n\nUnsloth 团队(当然他们只有哥俩)刚光速放出了量化版本的 Qwen3.6-35B-A3B, 然后他们做这个测试把我惊呆了... 2bit 能完成 30 多次工具调用???\n\n我是真不信的.. 因为我之前测 Qwen3.5-35B-A3B 8bit (mlx 格式哈) 大概只能 4-5 次工具调用就不行了,"
+  },
+  {
+    "url": "https://x.com/austinit/status/2044948185895076255",
+    "datetime": "2026-04-17T01:16:55.000Z",
+    "name": "Austin",
+    "handle": "@austinit",
+    "text": "补充一下用 GPT 2 Image 画出来的效果，好家伙，商用级素材。\n哥们的头像画的是真好，这个风格。\n\n然后拿他这张图，让 Nana Banana 画了一些《红楼梦》和《金瓶梅》里的角色头像。  x.com/dariusdan/stat…"
+  },
+  {
+    "url": "https://x.com/Logs_importer/status/2044945699146731961",
+    "datetime": "2026-04-17T01:07:02.000Z",
+    "name": "Tony HS Tang 汤尼哥",
+    "handle": "@Logs_importer",
+    "text": "观点：\n\n这正是促使我搬回中国定居的确切原因。我真心认为，大多数身处西方的读者根本无法体会，在这里从事“硬科技”创造究竟是怎样一种体验。\nthis is exactly why I moved back to china and I genuinely think most people reading this from the west have no idea what it actually feels like to build here\n\nthe thing about shenzhen that changed everything for me is the access, makerspaces everywhere open to anyone, components"
+  },
+  {
+    "url": "https://x.com/Hesamation/status/2044923211746279760",
+    "datetime": "2026-04-16T23:37:41.000Z",
+    "name": "ℏεsam",
+    "handle": "@Hesamation",
+    "text": "WAIT WHAT?! \n\n2-bit Qwen3.6-35B-A3B is lightning fast and it only needs 13 GB RAM.\n\n“did a complete repo bug hunt with evidence, repro, fixes, tests and a PR writeup. 🔥”"
+  },
+  {
+    "url": "https://x.com/micLivs/status/2044845639092359262",
+    "datetime": "2026-04-16T18:29:26.000Z",
+    "name": "Michael Livs",
+    "handle": "@micLivs",
+    "text": "introducing poster and pi-poster\n\nposter is a CLI and SDK that renders a single .tsx file to PNG, SVG, WebP, PDF, or JPG. normal react, anything that chrome can render works.\n\npi-poster wires it into @badlogicgames's pi as a tool and a skill so agents can design directly. claude"
+  },
+  {
+    "url": "https://x.com/HeyGen/status/2044827454460871072",
+    "datetime": "2026-04-16T17:17:10.000Z",
+    "name": "HeyGen",
+    "handle": "@HeyGen",
+    "text": "We built our launch video in Claude Code using HyperFrames.\n\nNow it's yours.\n\nOpen source, agent-native framework. HTML to MP4.\n\n$ npx skills add heygen-com/hyperframes\n\nRT + Comment \"HyperFrames\" to get the full source code of this launch video (must follow)"
+  },
+  {
+    "url": "https://x.com/assistantui/status/2044669629671387146",
+    "datetime": "2026-04-16T06:50:02.000Z",
+    "name": "assistant-ui",
+    "handle": "@assistantui",
+    "text": "assistant-ui is a React toolkit for production AI chat experiences"
+  },
+  {
+    "url": "https://x.com/dotey/status/2044660793153655205",
+    "datetime": "2026-04-16T06:14:55.000Z",
+    "name": "宝玉",
+    "handle": "@dotey",
+    "text": "推荐阅读若石写的这篇博客：模型不是笨，是 Harness 没配好\n\nAI 智能体跑十步就崩，很多人第一反应是模型太蠢，但这篇文章却给出另一个视角：不是马不行，是缰绳没拴好。\n\n文章提出的 Harness Engineering，你可以理解成给 AI 模型戴上安全带、装上安全气囊的工程实践。\nAgents don't fail because models are weak. They fail because systems are undefined.\nhttps://blog.ltbase.dev/posts/agents/harness-engineering.html…"
+  },
+  {
+    "url": "https://x.com/GitTrend0x/status/2044604829000225048",
+    "datetime": "2026-04-16T02:32:32.000Z",
+    "name": "GitTrend",
+    "handle": "@GitTrend0x",
+    "text": "今天 GitHub 被个人到指挥 Agent 军团彻底屠榜了🚀\n\n5 个星标暴增最狠的项目，专业拆解下！\n\n1.  NousResearch/hermes-agent\n 今天还是榜一，自进化 AI agent、通过与用户交互自主创建技能、跨会话记忆建模，实现真正和你一起成长的智能体，彻底解决传统 agent一成不变的痛点\n 🔗 直达"
+  },
+  {
+    "url": "https://x.com/CoderDaMing/status/2044597905731043508",
+    "datetime": "2026-04-16T02:05:02.000Z",
+    "name": "半吊子程序猿大铭",
+    "handle": "@CoderDaMing",
+    "text": "用了3年ChatGPT后，我改用了Claude，可以说它让我的生产力提高了10倍。\n\n这是我每天使用的10个提示词，它们改变了我的日常生活，也可能改变你的人生：\n\n(保存这条推文，别丢了🧵)。"
+  },
+  {
+    "url": "https://x.com/uixamjad/status/2044512363492347910",
+    "datetime": "2026-04-15T20:25:07.000Z",
+    "name": "uixamjad",
+    "handle": "@uixamjad",
+    "text": "Wow this is amazing"
+  }
+]

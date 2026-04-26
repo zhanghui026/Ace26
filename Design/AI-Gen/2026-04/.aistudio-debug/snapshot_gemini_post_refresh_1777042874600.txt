@@ -1,0 +1,42 @@
+- link "Sign in" [e1]:
+  - /url: https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://gemini.google.com/app&followup=https://gemini.google.com/app&ec=GAZAkgU
+- main:
+  - button "Main menu" [e2]
+  - button "New chat" [e3] [disabled]: Gemini
+  - button "Temporary chat" [e4]:
+    - img
+  - link "About Gemini Opens in a new window" [e5]:
+    - /url: https://gemini.google/about/?utm_source=gemini&utm_medium=web&utm_campaign=gemini_zero_state_link_to_marketing_microsite
+  - link "Gemini App Opens in a new window" [e6]:
+    - /url: https://gemini.google.com/app/download
+  - link "Subscriptions Opens in a new window" [e7]:
+    - /url: https://one.google.com/ai
+  - link "For Business Opens in a new window" [e8]:
+    - /url: https://workspace.google.com/solutions/ai/?utm_source=geminiforbusiness&utm_medium=et&utm_campaign=gemini-page-crosslink&utm_term=-&utm_content=forbusiness-2025Q3
+  - navigation:
+    - group:
+      - link "New chat" [e9] [disabled]:
+        - /url: /app
+    - group:
+      - button "Settings & help" [e10]
+  - heading "Conversation with Gemini" [level=1]
+  - heading "Meet Gemini, your personal AI assistant" [level=1]
+  - button "Write, button, tap to use tool" [e11]: Write
+  - button "Plan, button, tap to use tool" [e12]: Plan
+  - button "Research, button, tap to use tool" [e13]: Research
+  - button "Learn, button, tap to use tool" [e14]: Learn
+  - group:
+    - textbox "Enter a prompt for Gemini" [e15]:
+      - text: Ask Gemini
+      - paragraph
+    - button "Open upload file menu" [e16]
+    - button "Tools" [e17]
+    - button "Open mode picker": Fast
+    - button "Microphone" [e18]
+  - paragraph:
+    - link "Google Terms Opens in a new window" [e19]:
+      - /url: https://policies.google.com/terms
+    - text: and the
+    - link "Google Privacy Policy Opens in a new window" [e20]:
+      - /url: https://policies.google.com/privacy
+    - text: apply. Gemini is AI and can make mistakes.

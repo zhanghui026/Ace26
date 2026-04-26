@@ -62,6 +62,36 @@ updated: 2026-01-11
 
 - [[Daily/GitHub-Trending/README\|GitHub Trending 日报]]
 
+### ToDo
+> 信号驱动候选项 + 长期目标日课
+
+- [[ToDo/README\|ToDo Overview]] · [[ToDo/Today\|Today]] · [[ToDo/Inbox\|Inbox]] · [[ToDo/Backlog\|Backlog]]
+
+### Cron
+> 自动化任务注册表 + 每日执行状态
+
+- [[Cron/README\|Cron Registry]]
+
+### Design
+> UI 稿 / AI 生成图 / 系统图
+
+- [[Design/README\|Design Overview]]
+
+### Memory
+> AI OS 长期记忆：lessons / decisions / facts
+
+- [[Memory/README\|Memory Overview]] · [[Memory/lessons\|Lessons]] · [[Memory/decisions\|ADR]] · [[Memory/facts\|Facts]]
+
+### Prompts
+> 可复用 prompt 库
+
+- [[Prompts/README\|Prompts Overview]]
+
+### Review
+> 周 / 月 / 季 回顾
+
+- [[Review/README\|Review Overview]]
+
 ---
 
 ## Resources
@@ -71,6 +101,12 @@ updated: 2026-01-11
 - [[Templates/Project-Template\|Project Template]]
 - [[Templates/Learning-Curriculum\|Learning Curriculum]]
 - [[Templates/Investment-Tracker\|Investment Tracker]]
+- [[Templates/ToDo-LongTerm\|ToDo — Long Term]]
+- [[Templates/Cron-Job\|Cron Job]] · [[Templates/Cron-Status-Daily\|Cron Daily Status]]
+- [[Templates/Design-AI-Image\|Design AI Image]]
+- [[Templates/Decision-ADR\|ADR (Decision)]]
+- [[Templates/Prompt\|Prompt]]
+- [[Templates/Weekly-Review\|Weekly Review]]
 
 ### Reference
 - [[CLAUDE\|CLAUDE.md - AI Context]]
@@ -132,4 +168,4 @@ LIMIT 10
 
 ---
 
-*Last updated: 2026-03-26*
+*Last updated: 2026-04-18 — added ToDo / Cron / Design / Memory / Prompts / Review*

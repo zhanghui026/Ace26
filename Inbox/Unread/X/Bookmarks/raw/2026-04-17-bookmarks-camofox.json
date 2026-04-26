@@ -1,0 +1,410 @@
+[
+  {
+    "statusId": "2044945699146731961",
+    "url": "https://x.com/Logs_importer/status/2044945699146731961",
+    "name": "Tony HS Tang 汤尼哥",
+    "handle": "@Logs_importer",
+    "datetime": "2026-04-17T01:07:02.000Z",
+    "text": "观点：\n\n这正是促使我搬回中国定居的确切原因。我真心认为，大多数身处西方的读者根本无法体会，在这里从事“硬科技”创造究竟是怎样一种体验。\nthis is exactly why I moved back to china and I genuinely think most people reading this from the west have no idea what it actually feels like to build here\n\nthe thing about shenzhen that changed everything for me is the access, makerspaces everywhere open to anyone, components"
+  },
+  {
+    "statusId": "2044952808886272314",
+    "url": "https://x.com/karminski3/status/2044952808886272314",
+    "name": "karminski-牙医",
+    "handle": "@karminski3",
+    "datetime": "2026-04-17T01:35:17.000Z",
+    "text": "Qwen3.6-35B-A3B 2bit 量化都这么猛吗?\n\nUnsloth 团队(当然他们只有哥俩)刚光速放出了量化版本的 Qwen3.6-35B-A3B, 然后他们做这个测试把我惊呆了... 2bit 能完成 30 多次工具调用???\n\n我是真不信的.. 因为我之前测 Qwen3.5-35B-A3B 8bit (mlx 格式哈) 大概只能 4-5 次工具调用就不行了,"
+  },
+  {
+    "statusId": "2044827454460871072",
+    "url": "https://x.com/HeyGen/status/2044827454460871072",
+    "name": "HeyGen",
+    "handle": "@HeyGen",
+    "datetime": "2026-04-16T17:17:10.000Z",
+    "text": "We built our launch video in Claude Code using HyperFrames.\n\nNow it's yours.\n\nOpen source, agent-native framework. HTML to MP4.\n\n$ npx skills add heygen-com/hyperframes\n\nRT + Comment \"HyperFrames\" to get the full source code of this launch video (must follow)"
+  },
+  {
+    "statusId": "2044948185895076255",
+    "url": "https://x.com/austinit/status/2044948185895076255",
+    "name": "Austin",
+    "handle": "@austinit",
+    "datetime": "2026-04-17T01:16:55.000Z",
+    "text": "补充一下用 GPT 2 Image 画出来的效果，好家伙，商用级素材。\n哥们的头像画的是真好，这个风格。\n\n然后拿他这张图，让 Nana Banana 画了一些《红楼梦》和《金瓶梅》里的角色头像。  x.com/dariusdan/stat…"
+  },
+  {
+    "statusId": "2044968714475561167",
+    "url": "https://x.com/KKaWSB/status/2044968714475561167",
+    "name": "KK.aWSB",
+    "handle": "@KKaWSB",
+    "datetime": "2026-04-17T02:38:29.000Z",
+    "text": "350亿参数的模型，每次推理只激活30亿——阿里通义千问刚发布的Qwen3.6-35B-A3B，用十分之一的算力打出了十倍体量的效果。\n\n开源模型的效率已经到了一个拐点：你不再需要花几万块租GPU才能跑一个正经模型，一台24GB内存的笔记本就够了。大模型的民主化不是口号，是正在发生的事。\n Meet Qwen3.6-35B-A3B：Now Open-Source！\n\nA sparse MoE model, 35B total params, 3B active. Apache 2.0 license.\n\n Agentic coding on par with models 10x its active size\n Strong multimodal perception and reasoning ability\n Multimodal thinking + non-thinking modes"
+  },
+  {
+    "statusId": "2044845639092359262",
+    "url": "https://x.com/micLivs/status/2044845639092359262",
+    "name": "Michael Livs",
+    "handle": "@micLivs",
+    "datetime": "2026-04-16T18:29:26.000Z",
+    "text": "introducing poster and pi-poster\n\nposter is a CLI and SDK that renders a single .tsx file to PNG, SVG, WebP, PDF, or JPG. normal react, anything that chrome can render works.\n\npi-poster wires it into \n@badlogicgames\n's pi as a tool and a skill so agents can design directly. claude"
+  },
+  {
+    "statusId": "2044923211746279760",
+    "url": "https://x.com/Hesamation/status/2044923211746279760",
+    "name": "ℏεsam",
+    "handle": "@Hesamation",
+    "datetime": "2026-04-16T23:37:41.000Z",
+    "text": "WAIT WHAT?! \n\n2-bit Qwen3.6-35B-A3B is lightning fast and it only needs 13 GB RAM.\n\n“did a complete repo bug hunt with evidence, repro, fixes, tests and a PR writeup. ”"
+  },
+  {
+    "statusId": "2044604829000225048",
+    "url": "https://x.com/GitTrend0x/status/2044604829000225048",
+    "name": "GitTrend",
+    "handle": "@GitTrend0x",
+    "datetime": "2026-04-16T02:32:32.000Z",
+    "text": "今天 GitHub 被个人到指挥 Agent 军团彻底屠榜了\n\n5 个星标暴增最狠的项目，专业拆解下！\n\n1.  NousResearch/hermes-agent\n 今天还是榜一，自进化 AI agent、通过与用户交互自主创建技能、跨会话记忆建模，实现真正和你一起成长的智能体，彻底解决传统 agent一成不变的痛点\n  直达"
+  },
+  {
+    "statusId": "2044669629671387146",
+    "url": "https://x.com/assistantui/status/2044669629671387146",
+    "name": "assistant-ui",
+    "handle": "@assistantui",
+    "datetime": "2026-04-16T06:50:02.000Z",
+    "text": "assistant-ui is a React toolkit for production AI chat experiences"
+  },
+  {
+    "statusId": "2044512363492347910",
+    "url": "https://x.com/uixamjad/status/2044512363492347910",
+    "name": "uixamjad",
+    "handle": "@uixamjad",
+    "datetime": "2026-04-15T20:25:07.000Z",
+    "text": "Wow this is amazing"
+  },
+  {
+    "statusId": "2044660793153655205",
+    "url": "https://x.com/dotey/status/2044660793153655205",
+    "name": "宝玉",
+    "handle": "@dotey",
+    "datetime": "2026-04-16T06:14:55.000Z",
+    "text": "推荐阅读若石写的这篇博客：模型不是笨，是 Harness 没配好\n\nAI 智能体跑十步就崩，很多人第一反应是模型太蠢，但这篇文章却给出另一个视角：不是马不行，是缰绳没拴好。\n\n文章提出的 Harness Engineering，你可以理解成给 AI 模型戴上安全带、装上安全气囊的工程实践。\nAgents don't fail because models are weak. They fail because systems are undefined.\n\nhttps://\nblog.ltbase.dev/posts/agents/h\narness-engineering.html\n…"
+  },
+  {
+    "statusId": "2044597905731043508",
+    "url": "https://x.com/CoderDaMing/status/2044597905731043508",
+    "name": "半吊子程序猿大铭",
+    "handle": "@CoderDaMing",
+    "datetime": "2026-04-16T02:05:02.000Z",
+    "text": "用了3年ChatGPT后，我改用了Claude，可以说它让我的生产力提高了10倍。\n\n这是我每天使用的10个提示词，它们改变了我的日常生活，也可能改变你的人生：\n\n(保存这条推文，别丢了)。"
+  },
+  {
+    "statusId": "2044623049044210150",
+    "url": "https://x.com/berryxia/status/2044623049044210150",
+    "name": "Berryxia.AI",
+    "handle": "@berryxia",
+    "datetime": "2026-04-16T03:44:56.000Z",
+    "text": "兄弟们,电商人最贵的不是流量--是出图。\n\n一张主图好几百，详情页一套几千，独立站从头做到脚，预算够请个全职美工。\n\n群里小伙伴说能不能整一套，他们搞电商的可以直接出来的工作流或者Agent啊！\n\n我研究了一圈，被最近火热的AI First 还是AI 工程先行的Creao吸引！\n\n于是用它搭了个"
+  },
+  {
+    "statusId": "2044690813846991178",
+    "url": "https://x.com/zsai010/status/2044690813846991178",
+    "name": "zsai010",
+    "handle": "@zsai010",
+    "datetime": "2026-04-16T08:14:13.000Z",
+    "text": "自己部署了一个31B去审查量化版，当一个翻译端点分享给家人们：\n地址：http://45.150.167.236:8881/v1/chat/completions\nkey: 24b15ecbda162af6b6817ca5d8718edafaf3be76ae2315098271f03f651e28be\nmodel: gemma4-31B-heretic-w4a16"
+  },
+  {
+    "statusId": "2044752987772576083",
+    "url": "https://x.com/viktoroddy/status/2044752987772576083",
+    "name": "Viktor Oddy",
+    "handle": "@viktoroddy",
+    "datetime": "2026-04-16T12:21:16.000Z",
+    "text": "Just Recorded a 16 min Tutorial on How to use Gemini 3.1 + Seedance 2.0 Build Cinematic $10k Websites (step-by-step)\n\nYou can now build stunning marketing sites fully with AI"
+  },
+  {
+    "statusId": "2044440654898397463",
+    "url": "https://x.com/TheAIColony/status/2044440654898397463",
+    "name": "The AI Colony",
+    "handle": "@TheAIColony",
+    "datetime": "2026-04-15T15:40:10.000Z",
+    "text": "BREAKING:  Claude has a feature called Learning Mode.\n\nYou can use it to learn literally anything, step by step, like a personal tutor.\n\nHere’s how to access it."
+  },
+  {
+    "statusId": "2044783527632232899",
+    "url": "https://x.com/joshesye/status/2044783527632232899",
+    "name": "行者AI视频",
+    "handle": "@joshesye",
+    "datetime": "2026-04-16T14:22:37.000Z",
+    "text": "太强了，今天是GPT-Image-2刷屏，\n\nNano Banana Pro王者地位有点不保了！\n\nPro 会员没白冲！"
+  },
+  {
+    "statusId": "2044497363738497461",
+    "url": "https://x.com/global_bests/status/2044497363738497461",
+    "name": "YouTube全球精选",
+    "handle": "@global_bests",
+    "datetime": "2026-04-15T19:25:31.000Z",
+    "text": "对话97年亿万富翁徐皓天, 2026年，如何成为一个会赚钱的人？"
+  },
+  {
+    "statusId": "2044620258506625334",
+    "url": "https://x.com/MinaraCN/status/2044620258506625334",
+    "name": "Minara中文",
+    "handle": "@MinaraCN",
+    "datetime": "2026-04-16T03:33:51.000Z",
+    "text": ""
+  },
+  {
+    "statusId": "2044512504349659502",
+    "url": "https://x.com/uixamjad/status/2044512504349659502",
+    "name": "uixamjad",
+    "handle": "@uixamjad",
+    "datetime": "2026-04-15T20:25:40.000Z",
+    "text": "What if we got this for MacBook"
+  },
+  {
+    "statusId": "2044849748579164328",
+    "url": "https://x.com/zarazhangrui/status/2044849748579164328",
+    "name": "Zara Zhang",
+    "handle": "@zarazhangrui",
+    "datetime": "2026-04-16T18:45:46.000Z",
+    "text": "HTML videos are here!\nHTML is eating everything\nWe built our launch video in Claude Code using HyperFrames.\n\nNow it's yours.\n\nOpen source, agent-native framework. HTML to MP4.\n\n$ npx skills add heygen-com/hyperframes\n\nRT + Comment \"HyperFrames\" to get the full source code of this launch video (must follow)"
+  },
+  {
+    "statusId": "2044190761609244986",
+    "url": "https://x.com/Teknium/status/2044190761609244986",
+    "name": "Teknium (e/λ)",
+    "handle": "@Teknium",
+    "datetime": "2026-04-14T23:07:11.000Z",
+    "text": "This skill is now built in to Hermes! \n\nUse \n\n/architecture-diagram <prompt> \n\nafter updating hermes, and you're good to go!\n\nThanks to the author of the skill making it MIT we were able to port it over directly into Hermes Agent as a built in skill!\n太喜欢了！这个架构图质量太高了！配色也很好\n\n把我的Hermes架构+第三方插件都分析出来了\n\n好东西要分享：\nhttps://\ngithub.com/Cocoon-AI/arch\nitecture-diagram-generator\n…"
+  },
+  {
+    "statusId": "2044219241587507539",
+    "url": "https://x.com/TulioSousapro/status/2044219241587507539",
+    "name": "Túlio Sousa",
+    "handle": "@TulioSousapro",
+    "datetime": "2026-04-15T01:00:21.000Z",
+    "text": "Maybe you guys can also mix it with PaperBanana..."
+  },
+  {
+    "statusId": "2044198314527113401",
+    "url": "https://x.com/brayaON20/status/2044198314527113401",
+    "name": "Brayan Ortiz",
+    "handle": "@brayaON20",
+    "datetime": "2026-04-14T23:37:12.000Z",
+    "text": "@Teknium\n this one is similar but more general because it can generate other styles \nhttps://\ngithub.com/yizhiyanhua-ai\n/fireworks-tech-graph\n…\n\nI've been using it on CC and it produces very good diagrams. At first, I saw your screenshot and thought it was the one you had added, but it isn't. Could you check it?"
+  },
+  {
+    "statusId": "2044191296282406975",
+    "url": "https://x.com/Teknium/status/2044191296282406975",
+    "name": "Teknium (e/λ)",
+    "handle": "@Teknium",
+    "datetime": "2026-04-14T23:09:18.000Z",
+    "text": "Support the original author of this skill on their GitHub repo here:"
+  },
+  {
+    "statusId": "2044729490778292626",
+    "url": "https://x.com/liu10102525/status/2044729490778292626",
+    "name": "nene",
+    "handle": "@liu10102525",
+    "datetime": "2026-04-16T10:47:54.000Z",
+    "text": "如何正确使用AI进行风格仿写，全干货教程！！\n\n潘乱老师和咸鱼老师的语言风格的详细的文档，我放在文章结尾，有需要可以免费取用。"
+  },
+  {
+    "statusId": "2044219208360440063",
+    "url": "https://x.com/wsl8297/status/2044219208360440063",
+    "name": "Joruno",
+    "handle": "@wsl8297",
+    "datetime": "2026-04-15T01:00:13.000Z",
+    "text": "学统计学和概率论，最劝退的往往不是“难”，而是满页公式、抽象概念和长推导把人绕到失去方向。\n\n如果你想把这些知识真正“看明白”，可以试试一个用高质量可视化动画讲统计概念的网站：看见统计（Seeing Theory）。它用 D3.js"
+  },
+  {
+    "statusId": "2044758216895271268",
+    "url": "https://x.com/manateelazycat/status/2044758216895271268",
+    "name": "Andy Stewart",
+    "handle": "@manateelazycat",
+    "datetime": "2026-04-16T12:42:03.000Z",
+    "text": ""
+  },
+  {
+    "statusId": "2044789531615056175",
+    "url": "https://x.com/akokoi1/status/2044789531615056175",
+    "name": "WY",
+    "handle": "@akokoi1",
+    "datetime": "2026-04-16T14:46:29.000Z",
+    "text": "GPT-image-2的中文生成能力太强了！又有一批设计师要失业了\n\n提示词\n图一：设计一张2026年4月16日的真实风景日历\n图二：设计一张2026年4月16日的老黄历"
+  },
+  {
+    "statusId": "2044715398042624133",
+    "url": "https://x.com/TGweb3333/status/2044715398042624133",
+    "name": "TGweb3",
+    "handle": "@TGweb3333",
+    "datetime": "2026-04-16T09:51:54.000Z",
+    "text": "我自己搞了个足球预测机器人，测下来比博彩公司还准。\n\n信息来源有三个：自己跑的模型、Bet365的赔率、还有Polymarket。关键是这三个一旦出现分歧，就意味着有搞头。\n\n我拿了英超、西甲、德甲五个赛季的数据，一共7600多场比赛，每场的进球、射门、控球、角球、黄牌、赔率全都录进去了。"
+  },
+  {
+    "statusId": "2044648918072565997",
+    "url": "https://x.com/NullableX/status/2044648918072565997",
+    "name": "Nullable",
+    "handle": "@NullableX",
+    "datetime": "2026-04-16T05:27:44.000Z",
+    "text": "还是mark 一下吧,  2026 年 4 月中国 PPI 终于转正, 生产端收缩3年多后终于重新开始走向扩张. 非常优美的软着陆曲线. 习近平其他什么一带一路全球战略不说, 光是刺破了地产泡沫后还能顶着贸易战和 FED 加息周期平安着陆经济, 这一条说一句当今第一政治家不过分.\n今天央行下调了RMB/USD的官方汇率 35点, RMB升值应该是今天这波港A涨势的主要推手.\n整理一下从24年8月开始关注各种港A标的的思路. 核心的思路其实就一点: 美联储放水降息, 中国央行也会获取放水空间, 会给中国政府处理通缩问题更多的操作空间, RMB 会出现升值, 中国资产标的就会跟着升值."
+  },
+  {
+    "statusId": "2044758552351576419",
+    "url": "https://x.com/wolfyxbt/status/2044758552351576419",
+    "name": "杀破狼 WolfyXBT",
+    "handle": "@wolfyxbt",
+    "datetime": "2026-04-16T12:43:23.000Z",
+    "text": "我靠，这有点太猛了\n\n我前几天就刷到 \n@lanaaielsa\n 这个博主用 Claude 搭建了一个交易机器人，监控币安广场的信息，监控币安的涨幅榜，然后自动交易、自动发文、自动晒收益。\n\n一周时间本金 100 美金滚成了 20w 美金。。。\n\n我对这种事情一直都是持怀疑态度，我知道 AI\n目前来看还可以，截至今日\n早上摸到200k了  达到2000x的里程碑\n\n广场增长速度比我预期更快，已经6000多粉丝，浏览量接近2M  x.com/lanaaielsa/sta…"
+  },
+  {
+    "statusId": "2044827030378934721",
+    "url": "https://x.com/LawrenceW_Zen/status/2044827030378934721",
+    "name": "劳伦斯",
+    "handle": "@LawrenceW_Zen",
+    "datetime": "2026-04-16T17:15:29.000Z",
+    "text": "经典洗车问题来了，Opus 4.7 阵亡"
+  },
+  {
+    "statusId": "2044346638483796082",
+    "url": "https://x.com/ai_muzi/status/2044346638483796082",
+    "name": "木子不写代码",
+    "handle": "@ai_muzi",
+    "datetime": "2026-04-15T09:26:35.000Z",
+    "text": "用10分钟，\n\n做出之前要1000美元的高级动效网站！\n\n这是做出3个网站，\n\n大家滚动鼠标就能看到效果：\n\n1.汽车改装厂\n\nhttps://\nauto-latitude.vercel.app\n\n2.旅行网站\n\nhttps://\nnoctis-meridian.vercel.app\n\n3.腕表工作室\n\nhttps://\natelier-retrograde.vercel.app\n\n完整的教程如下，真的很简单！\n\n视频大纲：\n00:00 成品预览 \n01:04"
+  },
+  {
+    "statusId": "2043016799709524330",
+    "url": "https://x.com/leftcurvedev_/status/2043016799709524330",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-11T17:22:17.000Z",
+    "text": ""
+  },
+  {
+    "statusId": "2043680263859741109",
+    "url": "https://x.com/leftcurvedev_/status/2043680263859741109",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-13T13:18:39.000Z",
+    "text": "if you disable telemetry, claude code drops your prompt cache from 1 hour to 5min\n\nit’s not a bug, it’s a feature\nwhat a nice company anthropic is"
+  },
+  {
+    "statusId": "2043771833464279315",
+    "url": "https://x.com/leftcurvedev_/status/2043771833464279315",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-13T19:22:31.000Z",
+    "text": "Bad day to have a crustacean\n\nHermes Agent"
+  },
+  {
+    "statusId": "2044192548235686367",
+    "url": "https://x.com/leftcurvedev_/status/2044192548235686367",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-14T23:14:17.000Z",
+    "text": "When you finally understand how to get your agent out of CAPTCHA CITY  x.com/leftcurvedev_/…"
+  },
+  {
+    "statusId": "2044130788594041087",
+    "url": "https://x.com/leftcurvedev_/status/2044130788594041087",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-14T19:08:52.000Z",
+    "text": "links for the lazy bros\n\n- \nhttps://\ngithub.com/ggml-org/llama\n.cpp\n…\n- \nhttps://\nhuggingface.co/unsloth/Qwen3.\n5-27B-GGUF\n…\n- \nhttps://\nhermes-agent.nousresearch.com\n- \nhttps://\ngithub.com/jo-inc/camofox\n-browser\n…\n- \nhttps://\ngithub.com/altimis/scweet\n- \nhttps://\ntailscale.com"
+  },
+  {
+    "statusId": "2044099043043770457",
+    "url": "https://x.com/leftcurvedev_/status/2044099043043770457",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-14T17:02:44.000Z",
+    "text": "llama.cpp built from source\n+ qwen3.5 27b running locally\n+ hermes agent on top\n+ camofox for scraping (tls spoofing)\n+ scweet to scrape x (no api keys)\n+ tailscale to access from other devices\n\nbro"
+  },
+  {
+    "statusId": "2044354193779982540",
+    "url": "https://x.com/leftcurvedev_/status/2044354193779982540",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-15T09:56:36.000Z",
+    "text": "gm lads, someone sent me this repo yesterday\n\nsomehow missed it, let’s compare it to base llama.cpp & turboquant integrations today\n\nsharing my benchmarks in a few hours, will report speeds and kv cache size"
+  },
+  {
+    "statusId": "2044710321630187908",
+    "url": "https://x.com/leftcurvedev_/status/2044710321630187908",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-16T09:31:44.000Z",
+    "text": "MLX version (17.9GB)"
+  },
+  {
+    "statusId": "2044733790702977121",
+    "url": "https://x.com/leftcurvedev_/status/2044733790702977121",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-16T11:04:59.000Z",
+    "text": ""
+  },
+  {
+    "statusId": "2044720298860093757",
+    "url": "https://x.com/leftcurvedev_/status/2044720298860093757",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-16T10:11:22.000Z",
+    "text": "bro the claude code skill caveman just added 文言文 (wenyan) mode\n\nwe joked about using chinese for token savings and this madlad actually built the compression layer\n\nlmao"
+  },
+  {
+    "statusId": "2041804695505924574",
+    "url": "https://x.com/JafarNajafov/status/2041804695505924574",
+    "name": "Jafar Najafov",
+    "handle": "@JafarNajafov",
+    "datetime": "2026-04-08T09:05:48.000Z",
+    "text": "BREAKING: Someone just open-sourced a headless browser that runs 11x faster than Chrome and uses 9x less memory.\n\nIt's called Lightpanda and it's built from scratch specifically for AI agents, scraping, and automation.\n\nNot a Chromium fork. Not a hack. A completely new browser"
+  },
+  {
+    "statusId": "2042285416624128456",
+    "url": "https://x.com/leftcurvedev_/status/2042285416624128456",
+    "name": "left curve dev",
+    "handle": "@leftcurvedev_",
+    "datetime": "2026-04-09T16:56:01.000Z",
+    "text": "As someone who scraped for a living for years, anyone recommending lightpanda to do it shows that they don’t have any experience regarding the subject.\n\nOnly one thing to understand:\nTLS Fingerprinting\n\nYou can have the fastest headless setup, puppeteer, lightpanda,… one wrong\nBREAKING: Someone just open-sourced a headless browser that runs 11x faster than Chrome and uses 9x less memory.\n\nIt's called Lightpanda and it's built from scratch specifically for AI agents, scraping, and automation.\n\nNot a Chromium fork. Not a hack. A completely new browser"
+  },
+  {
+    "statusId": "2044792772100853842",
+    "url": "https://x.com/berryxia/status/2044792772100853842",
+    "name": "Berryxia.AI",
+    "handle": "@berryxia",
+    "datetime": "2026-04-16T14:59:21.000Z",
+    "text": "又一枚核弹级开源模型来了！\n@leftcurvedev_\n 刚分享的 Qwen3.5-9B-GLM5.1-Distill-v1 直接把本地AI拉到新高度！\n\n 用 GLM-5.1 顶级推理蒸馏，思考深度完爆基础版  \n 仅需 8GB VRAM 就能跑，普通显卡直接起飞  \n 还有 MLX 苹果原生版已上线  \n 作者刚蒸馏完 Claude Opus\nNew insane model from Jackrong on @huggingface \n\nQwen3.5-9B-GLM5.1-Distill-v1\n\n Distilled on GLM-5.1 reasoning  Deeper thinking than base model  Benchmarks coming soon\n Fits on 8GB VRAM\n New model after Qwopus/Gemopus\n\nAfter distilling Claude Opus 4.6, he’s now back"
+  },
+  {
+    "statusId": "2044793633329787061",
+    "url": "https://x.com/LgyLight/status/2044793633329787061",
+    "name": "三秋十李 Sergio",
+    "handle": "@LgyLight",
+    "datetime": "2026-04-16T15:02:47.000Z",
+    "text": "我去，Cavalry 免费了,原来又是 canva 给收购了，canva 好猛啊，Adobe 四面楚歌了\nIt’s official everyone!!\n\nWe’re thrilled to share the news that Cavalry is now free!\n\nDownload it and start creating today at \nhttp://\ncavalry.studio"
+  },
+  {
+    "statusId": "2044800056973570417",
+    "url": "https://x.com/op7418/status/2044800056973570417",
+    "name": "歸藏(guizang.ai)",
+    "handle": "@op7418",
+    "datetime": "2026-04-16T15:28:18.000Z",
+    "text": "哥们的头像画的是真好，这个风格。\n\n然后拿他这张图，让 Nana Banana 画了一些《红楼梦》和《金瓶梅》里的角色头像。\nI'm very proud of my collection of tiny pfp characters. Custom requests, all sold, all hand-drawn.\n\nZero AI involved.\n\nDrop who should I draw next?"
+  },
+  {
+    "statusId": "2037413403095113770",
+    "url": "https://x.com/xiangxiang103/status/2037413403095113770",
+    "name": "雨哥向前冲",
+    "handle": "@xiangxiang103",
+    "datetime": "2026-03-27T06:16:23.000Z",
+    "text": ""
+  },
+  {
+    "statusId": "2044661186428612956",
+    "url": "https://x.com/xiangxiang103/status/2044661186428612956",
+    "name": "雨哥向前冲",
+    "handle": "@xiangxiang103",
+    "datetime": "2026-04-16T06:16:29.000Z",
+    "text": "后台总有人问我沉浸式油管学习方案，其实方法很简单：\n\nObsidian Web Clipper打开阅读模式\n安装好Youtube to NotebookLM插件\n打开chrome的拆分视图，就可以了\n\nYoutube to NotebookLM插件的安装使用可以参考我以前写过的这篇\nhttps://\nx.com/xiangxiang103/\nstatus/2037413403095113770?s=20\n…"
+  }
+]

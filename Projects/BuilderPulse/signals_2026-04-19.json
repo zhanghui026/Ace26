@@ -1,0 +1,1102 @@
+{
+  "huggingface": {
+    "models": [
+      {
+        "modelId": "Qwen/Qwen3.6-35B-A3B",
+        "likes": 855,
+        "downloads": 82000,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen3_5_moe",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "MiniMaxAI/MiniMax-M2.7",
+        "likes": 964,
+        "downloads": 258064,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "minimax_m2",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-Embodied-0.5",
+        "likes": 865,
+        "downloads": 1454,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "hunyuan_vl_mot",
+          "image-text-to-text",
+          "hunyuan"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image",
+        "likes": 455,
+        "downloads": 3116,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/Qwen3.6-35B-A3B-GGUF",
+        "likes": 462,
+        "downloads": 442900,
+        "tags": [
+          "transformers",
+          "gguf",
+          "unsloth",
+          "qwen",
+          "qwen3_5_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-World-2.0",
+        "likes": 417,
+        "downloads": 0,
+        "tags": [
+          "hy-world-2.0",
+          "safetensors",
+          "worldmodel",
+          "3d",
+          "hy-world"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "lastModified": ""
+      },
+      {
+        "modelId": "zai-org/GLM-5.1",
+        "likes": 1404,
+        "downloads": 103847,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_moe_dsa",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-gguf-v2",
+        "likes": 405,
+        "downloads": 66552,
+        "tags": [
+          "gguf",
+          "gemma4",
+          "uncensored",
+          "fast",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "google/gemma-4-31B-it",
+        "likes": 2161,
+        "downloads": 3778070,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "openbmb/VoxCPM2",
+        "likes": 1109,
+        "downloads": 35870,
+        "tags": [
+          "voxcpm",
+          "safetensors",
+          "text-to-speech",
+          "tts",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image-Turbo",
+        "likes": 311,
+        "downloads": 4119,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "OBLITERATUS/gemma-4-E4B-it-OBLITERATED",
+        "likes": 313,
+        "downloads": 24052,
+        "tags": [
+          "safetensors",
+          "gguf",
+          "gemma4",
+          "abliterated",
+          "uncensored"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "dealignai/Gemma-4-31B-JANG_4M-CRACK",
+        "likes": 1285,
+        "downloads": 156865,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "abliterated",
+          "uncensored"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+        "likes": 214,
+        "downloads": 92003,
+        "tags": [
+          "gguf",
+          "uncensored",
+          "qwen3.6",
+          "moe",
+          "vision"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "nvidia/Lyra-2.0",
+        "likes": 198,
+        "downloads": 81,
+        "tags": [
+          "arxiv:2604.13036",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": ""
+      },
+      {
+        "modelId": "NucleusAI/Nucleus-Image",
+        "likes": 173,
+        "downloads": 1045,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "moe",
+          "sparse-moe",
+          "diffusion"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/ERNIE-Image-Turbo-GGUF",
+        "likes": 166,
+        "downloads": 19176,
+        "tags": [
+          "ggml",
+          "gguf",
+          "text-to-image",
+          "unsloth",
+          "base_model:baidu/ERNIE-Image-Turbo"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Comfy-Org/ERNIE-Image",
+        "likes": 161,
+        "downloads": 0,
+        "tags": [
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": ""
+      },
+      {
+        "modelId": "OpenMOSS-Team/MOSS-TTS-Nano-100M",
+        "likes": 143,
+        "downloads": 33394,
+        "tags": [
+          "pytorch",
+          "moss_tts_nano",
+          "text-to-speech",
+          "custom_code",
+          "zh"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "k2-fsa/OmniVoice",
+        "likes": 643,
+        "downloads": 957869,
+        "tags": [
+          "omnivoice",
+          "safetensors",
+          "zero-shot",
+          "multilingual",
+          "voice-cloning"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      }
+    ],
+    "spaces": [
+      {
+        "id": "k2-fsa/OmniVoice",
+        "likes": 595,
+        "title": "k2-fsa/OmniVoice",
+        "sdk": "gradio"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview",
+        "likes": 2212,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/bonsai-webgpu",
+        "likes": 125,
+        "title": "webml-community/bonsai-webgpu",
+        "sdk": "static"
+      },
+      {
+        "id": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "likes": 916,
+        "title": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "sdk": "gradio"
+      },
+      {
+        "id": "openbmb/VoxCPM-Demo",
+        "likes": 361,
+        "title": "openbmb/VoxCPM-Demo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "HuggingFaceTB/trl-distillation-trainer",
+        "likes": 63,
+        "title": "HuggingFaceTB/trl-distillation-trainer",
+        "sdk": "docker"
+      },
+      {
+        "id": "prism-ml/Bonsai-demo",
+        "likes": 77,
+        "title": "prism-ml/Bonsai-demo",
+        "sdk": "docker"
+      },
+      {
+        "id": "selfit-camera/Omni-Image-Editor",
+        "likes": 1469,
+        "title": "selfit-camera/Omni-Image-Editor",
+        "sdk": "gradio"
+      },
+      {
+        "id": "mrfakename/Z-Image-Turbo",
+        "likes": 2942,
+        "title": "mrfakename/Z-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "victor/ace-step-jam",
+        "likes": 47,
+        "title": "victor/ace-step-jam",
+        "sdk": "gradio"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "likes": 723,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "sdk": "gradio"
+      },
+      {
+        "id": "baidu/ERNIE-Image-Turbo",
+        "likes": 45,
+        "title": "baidu/ERNIE-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "likes": 2326,
+        "title": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "sdk": "gradio"
+      },
+      {
+        "id": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "likes": 40,
+        "title": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "sdk": "gradio"
+      },
+      {
+        "id": "rahul7star/LTX-2.3-Lora",
+        "likes": 38,
+        "title": "rahul7star/LTX-2.3-Lora",
+        "sdk": "gradio"
+      },
+      {
+        "id": "limuloo1999/RefineAnything",
+        "likes": 33,
+        "title": "limuloo1999/RefineAnything",
+        "sdk": "gradio"
+      },
+      {
+        "id": "Onise/Qwen-Image-Edit-2509-LoRAs-Fast",
+        "likes": 38,
+        "title": "Onise/Qwen-Image-Edit-2509-LoRAs-Fast",
+        "sdk": "gradio"
+      },
+      {
+        "id": "FrameAI4687/Omni-Video-Factory",
+        "likes": 904,
+        "title": "FrameAI4687/Omni-Video-Factory",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/Gemma-4-WebGPU",
+        "likes": 190,
+        "title": "webml-community/Gemma-4-WebGPU",
+        "sdk": "static"
+      },
+      {
+        "id": "victor/sunset-racing-glm-5.1",
+        "likes": 32,
+        "title": "victor/sunset-racing-glm-5.1",
+        "sdk": "static"
+      }
+    ]
+  },
+  "producthunt": {
+    "products": []
+  },
+  "github_trending": {
+    "daily": [
+      {
+        "name": "thunderbird/thunderbolt",
+        "url": "https://github.com/thunderbird/thunderbolt",
+        "description": "AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.",
+        "language": "TypeScript",
+        "stars_period": "447 stars today",
+        "total_stars": 1714
+      },
+      {
+        "name": "BasedHardware/omi",
+        "url": "https://github.com/BasedHardware/omi",
+        "description": "AI that sees your screen, listens to your conversations and tells you what to do",
+        "language": "Dart",
+        "stars_period": "609 stars today",
+        "total_stars": 10604
+      },
+      {
+        "name": "openai/openai-agents-python",
+        "url": "https://github.com/openai/openai-agents-python",
+        "description": "A lightweight, powerful framework for multi-agent workflows",
+        "language": "Python",
+        "stars_period": "470 stars today",
+        "total_stars": 22517
+      },
+      {
+        "name": "EvoMap/evolver",
+        "url": "https://github.com/EvoMap/evolver",
+        "description": "The GEP-Powered Self-Evolution Engine for AI Agents. Genome Evolution Protocol. | evomap.ai",
+        "language": "JavaScript",
+        "stars_period": "1,131 stars today",
+        "total_stars": 5126
+      },
+      {
+        "name": "deepseek-ai/DeepGEMM",
+        "url": "https://github.com/deepseek-ai/DeepGEMM",
+        "description": "DeepGEMM: clean and efficient FP8 GEMM kernels with fine-grained scaling",
+        "language": "Cuda",
+        "stars_period": "31 stars today",
+        "total_stars": 6582
+      },
+      {
+        "name": "Lordog/dive-into-llms",
+        "url": "https://github.com/Lordog/dive-into-llms",
+        "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
+        "language": "Jupyter Notebook",
+        "stars_period": "547 stars today",
+        "total_stars": 32150
+      },
+      {
+        "name": "aaddrick/claude-desktop-debian",
+        "url": "https://github.com/aaddrick/claude-desktop-debian",
+        "description": "Claude Desktop for Debian-based Linux distributions",
+        "language": "Shell",
+        "stars_period": "44 stars today",
+        "total_stars": 3508
+      },
+      {
+        "name": "rustdesk/rustdesk",
+        "url": "https://github.com/rustdesk/rustdesk",
+        "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+        "language": "Rust",
+        "stars_period": "393 stars today",
+        "total_stars": 112182
+      },
+      {
+        "name": "SimoneAvogadro/android-reverse-engineering-skill",
+        "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+        "description": "Claude Code skill to support Android app's reverse engineering",
+        "language": "Shell",
+        "stars_period": "403 stars today",
+        "total_stars": 3247
+      },
+      {
+        "name": "tractorjuice/arc-kit",
+        "url": "https://github.com/tractorjuice/arc-kit",
+        "description": "Enterprise Architecture Governance & Vendor Procurement Toolkit",
+        "language": "HTML",
+        "stars_period": "135 stars today",
+        "total_stars": 791
+      }
+    ],
+    "weekly": [
+      {
+        "name": "multica-ai/andrej-karpathy-skills",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "language": "",
+        "stars_period": "44,465 stars this week",
+        "total_stars": 58807
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars_period": "42,612 stars this week",
+        "total_stars": 100072
+      },
+      {
+        "name": "shiyu-coder/Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "stars_period": "6,026 stars this week",
+        "total_stars": 19387
+      },
+      {
+        "name": "multica-ai/multica",
+        "url": "https://github.com/multica-ai/multica",
+        "description": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
+        "language": "TypeScript",
+        "stars_period": "8,756 stars this week",
+        "total_stars": 16314
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+        "language": "TypeScript",
+        "stars_period": "14,371 stars this week",
+        "total_stars": 62653
+      },
+      {
+        "name": "microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown",
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "language": "Python",
+        "stars_period": "10,759 stars this week",
+        "total_stars": 112173
+      },
+      {
+        "name": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars_period": "5,051 stars this week",
+        "total_stars": 14628
+      },
+      {
+        "name": "lsdefine/GenericAgent",
+        "url": "https://github.com/lsdefine/GenericAgent",
+        "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+        "language": "Python",
+        "stars_period": "3,218 stars this week",
+        "total_stars": 4306
+      },
+      {
+        "name": "virattt/ai-hedge-fund",
+        "url": "https://github.com/virattt/ai-hedge-fund",
+        "description": "An AI Hedge Fund Team",
+        "language": "Python",
+        "stars_period": "4,818 stars this week",
+        "total_stars": 56198
+      },
+      {
+        "name": "EvoMap/evolver",
+        "url": "https://github.com/EvoMap/evolver",
+        "description": "The GEP-Powered Self-Evolution Engine for AI Agents. Genome Evolution Protocol. | evomap.ai",
+        "language": "JavaScript",
+        "stars_period": "2,964 stars this week",
+        "total_stars": 5126
+      },
+      {
+        "name": "Lordog/dive-into-llms",
+        "url": "https://github.com/Lordog/dive-into-llms",
+        "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
+        "language": "Jupyter Notebook",
+        "stars_period": "5,265 stars this week",
+        "total_stars": 32150
+      },
+      {
+        "name": "coleam00/Archon",
+        "url": "https://github.com/coleam00/Archon",
+        "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
+        "language": "TypeScript",
+        "stars_period": "2,534 stars this week",
+        "total_stars": 18815
+      },
+      {
+        "name": "jamiepine/voicebox",
+        "url": "https://github.com/jamiepine/voicebox",
+        "description": "The open-source voice synthesis studio",
+        "language": "TypeScript",
+        "stars_period": "5,589 stars this week",
+        "total_stars": 20670
+      },
+      {
+        "name": "steipete/wacli",
+        "url": "https://github.com/steipete/wacli",
+        "description": "WhatsApp CLI",
+        "language": "Go",
+        "stars_period": "1,035 stars this week",
+        "total_stars": 1933
+      },
+      {
+        "name": "addyosmani/agent-skills",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "description": "Production-grade engineering skills for AI coding agents.",
+        "language": "Shell",
+        "stars_period": "4,910 stars this week",
+        "total_stars": 17616
+      }
+    ]
+  },
+  "hackernews": {
+    "front_page": [
+      {
+        "title": "Migrating from DigitalOcean to Hetzner",
+        "url": "https://isayeter.com/posts/digitalocean-to-hetzner-migration/",
+        "points": 729,
+        "num_comments": 373,
+        "objectID": "47815774",
+        "top_comments": [
+          "We need more competition across the board. These savings are insane and DO should be sweating, right?",
+          "It&#x27;s tough to work with these publicly traded companies. They need to boost prices to show revenue growth. At some point, they become a bad deal. I&#x27;ve already migrated from DO. Not because of service or quality, but solely because of price.",
+          "I always appreciate savings posts, but is $14k USD annual really make or break for a Turkish business? I would not know.",
+          "I&#x27;ve had excellent experiences with Percona xtrabackup for MySQL migration and backups in general. It runs live with almost no performance penalty on the source. It works so well that I always wait for them to release a new matching version before upgrade to a new MySQL version.",
+          "I moved my VPS from Rackspace to Hertzner. From $120&#x2F;mo to $35.<p>Moving away from the US also felt great."
+        ]
+      },
+      {
+        "title": "Anonymous request-token comparisons from Opus 4.6 and Opus 4.7",
+        "url": "https://tokens.billchambers.me/leaderboard",
+        "points": 482,
+        "num_comments": 484,
+        "objectID": "47816960",
+        "top_comments": [
+          "I wanted to better understand the potential impact for the tokenizer change from 4.6 and 4.7.<p>I&#x27;m surprised that it&#x27;s 45%. Might go down (?) with longer context answers but still surprising. It can be more than 2x for small prompts.",
+          "Should the title here be 4.6 to 4.7 instead of the other way around?",
+          "Wow this is pretty spectacular. And with the losses anthro and OAI are running, don’t expect this trend to change. You will get incremental output improvements for a dramatically more expensive subscription plan.",
+          "i think it is quite clear that staying with opus 4.6 is the way to go, on top of the inflation, 4.7 is quite... dumb. i think they have lobotomized this model while they were prioritizing cybersecurity and blocking people from performing potentially harmful security related tasks.",
+          "This, the push towards per-token API charging, and the rest are just a sign of things to come when they finally establish a moat and full monoply&#x2F;duopoly, which is also what all the specialized tools like Designer and integrations are about.<p>It&#x27;s going to be a very expensive game, and the masses will be left with subpar local versions. It would be like if we reversed the democratization of compilers and coding tooling, done in the 90s and 00s, and the polished more capable tools are again all proprietary."
+        ]
+      },
+      {
+        "title": "State of Kdenlive",
+        "url": "https://kdenlive.org/news/2026/state-2026/",
+        "points": 365,
+        "num_comments": 118,
+        "objectID": "47815118",
+        "top_comments": [
+          "Glad this project is still going, but have they ever fixed its stability and being able to change the framerate without breaking the whole project? Last I tried, trying to export the video with a different fps just broke all the keyframe timings...",
+          "Interesting that they went to visit the Blender offices, considering Blender still has it&#x27;s own video editor (that seems to be ramping up on receiving improvements as of late too) which is basically a &quot;competitor&quot; (as far as FOSS has competitors) to Kdenlive.<p>I&#x27;d love to know more what actually went down there, is there plans about sharing of code or something similar, considering the two applications serve similar use cases when it comes to video editing?",
+          "After trying all the alternatives I can say that Kdenlive has become my goto for video editing. It&#x27;s so great to see the team adding amazing new features and optimizing sub-systems. Well done.",
+          "I recently switched from Shotcut to Kdenlive. Kdenlive&#x27;s UX is much more intuitive. Lots of features, I still feel like a beginner, which is such a fun feeling!<p>I&#x27;m using it together with OBS to post short demo videos of my side project. I could use Loom I guess, but I prefer to keep my tech stack FOSS when I can.<p>Creating &quot;non standard&quot; video resolutions is a bit of a pain though. But I&#x27;ve solved that with an ffmpeg oneliner.",
+          "I&#x27;ve used Kdenlive for years. I&#x27;m someone who only needs video editing every once in a while, but even then I definitely recommend learning it."
+        ]
+      },
+      {
+        "title": "Why Japan has such good railways",
+        "url": "https://worksinprogress.co/issue/why-japan-has-such-good-railways/",
+        "points": 358,
+        "num_comments": 353,
+        "objectID": "47815395",
+        "top_comments": [
+          "The good thing that happened seems to be that China has essentially 10xed the Japan railways template. I wonder how bad a car centric China would&#x27;ve had been.",
+          "the railways are excellent, but it&#x27;s funny. I was <i>just</i> in Kyoto and saw flyers seemingly at every single temple opposing the Hokuriku Shinkansen extension. apparently this type of opposition has always existed (I looked at the history of trains in Japan and originally most Japanese did NOT want it at all because they thought it looked really ugly), like nimbys in USA, but such decisions are apparently federalized according to some Japanese nationals I spoke to, so the nimbys have no power.<p>USA should do the same (well, the current federal government is volatile to say, the least, but in general I think it&#x27;d be improvement).",
+          "Dupe of <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47677481\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47677481</a>",
+          "Countries like Japan seem to make policy that serves the people.<p>Other countries decisions serve politicians, corporates, the rich, and maybe possibly finally, the citizens.<p>Here in Melbourne a city of 5 million people we don’t have a train from the airport to the city despite decades of political talk about it. But why not? Because the Airport Coporation makes vast unfathomable profit on car parking. What’s most important? Just look around.",
+          "I love the Japanese rail system. I am retired, now, so don&#x27;t travel there, anymore, but I always used to cry, after coming back to the US, and getting on LIRR trains.<p>The most amazing thing, is how on-time they are, and how <i>precise</i> their stops are. They have marks on the platform, showing exactly where the doors will open (Protip: Don&#x27;t stand directly in front of the doors, when they open). I hear that this is the result of <i>human</i> drivers; not robots. Apparently, engineer training in Japan is pretty intense."
+        ]
+      },
+      {
+        "title": "The electromechanical angle computer inside the B-52 bomber's star tracker",
+        "url": "https://www.righto.com/2026/04/B-52-star-tracker-angle-computer.html",
+        "points": 308,
+        "num_comments": 87,
+        "objectID": "47817132",
+        "top_comments": [
+          "Author here if you have questions about this analog computer...",
+          "&gt; The Angle Computer is one piece of the Astro Compass, a system that locked onto a star and produced a highly accurate heading (i.e., compass direction), accurate to a tenth of a degree.<p>I think it provides ground track information not just heading? Which is far more valuable for aircraft navigation, because the main issue is unpredictable wind drift.",
+          "It&#x27;s amazing, the things that can be done without what we would consider modern technology.<p>The 8-bit Guy recently released a video asking &quot;What if everything still ran out vacuum tubes?&quot; &lt;<a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=mEpnRM97ACQ\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=mEpnRM97ACQ</a>&gt;. Conclusion: A surprising amount of things we take for granted today would still be possible.",
+          "Everytime I read articles like that, I envy the engineers that worked in development of such tools. First microprocessors in jet fighters, electromechanical celestial navigation...<p>And here I am fighting gitlab pipelines.",
+          "&gt; The Atro Tracker also has declination limits of +90° and -47° and a lower altitude limit of -6°. The latitude is limited to the range between -2° and +90°; the system automatically switches hemispheres so both the North and South latitudes are usable.<p>Why would the system need to have a much greater range of declination (celestial sphere) than latitude (Earth spheroid)? Because the Astro Tracker and Angle Computer could flip over to the Southern hemisphere (was this automatic or was there a switch?) having that much declination range seems unnecessary. Perhaps to allow for pitch of the aircraft in flight?<p>BTW, being able to operate in both the Northern &amp; Southern hemispheres was an important capability for the B-52. Previous bombers (B-36 mostly) had the range but not the reliability or in-flight refueling for global reach.<p>Sadly, I didn&#x27;t get the chance to look at the B-52 at the Museum of Flight when I was there. If you ever meet Charles Simonyi, please thank him for his support of the museum."
+        ]
+      },
+      {
+        "title": "Thoughts and feelings around Claude Design",
+        "url": "https://samhenri.gold/blog/20260418-claude-design/",
+        "points": 274,
+        "num_comments": 178,
+        "objectID": "47818700",
+        "top_comments": [
+          "Recent and related:<p><i>Claude Design</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47806725\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47806725</a> - April 2026 (732 comments)",
+          "Excellent post. I share the author&#x27;s sentiment which is essentially &quot;to hell with Figma, at least fix Sketch&quot;. Been feeling very lonely in may hatred towards Figma, which is for a whole bunch of reasons (among others, it&#x27;s an incredibly shitty, memory and CPU hungry Electron app that looks and feels worse than any more or less well designed web site), but now after reading this I realize the number of reasons has doubled.",
+          "When you can control the model layer like Anthropic, you get more leverage over the traits of the persona, enough so that the system feels closer to havin consistent expert design judgment built-in that complements the &#x27;truth-to-materials&#x27;.",
+          "This design tool space died a long time ago for me when InVision shut down and pivoted to a digital whiteboard. It’s a really difficult space.<p>But the fundamental problem is that it’s hard to get a design system right long-term, especially because it’s so intertwined with your code and whatever component library you use, which is a layer your designer will never touch. I don’t really see Claude Design fixing the fundamental Storybook hell of designing reusable and pretty components and layouts, but I don’t see Figma or any other tool solving it either.<p>What’s the solution? It feels like something that needs to be fixed more deeply at the component level.",
+          "Front-end, UX, design, and product have become one role.  The market is just realizing it slowly."
+        ]
+      },
+      {
+        "title": "NIST scientists create 'any wavelength' lasers",
+        "url": "https://www.nist.gov/news-events/news/2026/04/any-color-you-nist-scientists-create-any-wavelength-lasers-tiny-circuits",
+        "points": 252,
+        "num_comments": 108,
+        "objectID": "47819453",
+        "top_comments": [
+          "Is there a single person here interested in photonic computing that wants to explain to the class if there&#x27;s any &quot;there&quot; there?",
+          "Cool, can I get a &quot;proper&quot; yellow diode laser from this? What&#x27;s the efficiency look like?",
+          "But can it produce magenta?",
+          "What if I like magenta? Or brown?",
+          "can they do microwave?<p>if you do the exact right color you can make certain things melt very precisely."
+        ]
+      },
+      {
+        "title": "College instructor turns to typewriters to curb AI-written work",
+        "url": "https://sentinelcolorado.com/uncategorized/a-college-instructor-turns-to-typewriters-to-curb-ai-written-work-and-teach-life-lessons/",
+        "points": 227,
+        "num_comments": 202,
+        "objectID": "47818485",
+        "top_comments": [
+          "I used to make my classes 60-80% project work, 40-80% quizzes all online.<p>I now do 50% project work, 50% in person quizzes, pencil on paper on page of notes.<p>I&#x27;m increasingly going to paper-driven workflows as well, becoming an expert with the department printer, printing computer science papers for students to read and annotate in class, etc.<p>Ironically, the traditional bureaucratic lag in university might actually help: we still have a lot of infrastructure for this sort of thing, and university degrees may actually signal competence-beyond-ai-prompting in the future.<p>We&#x27;ll see.",
+          "Next up: allow slide rules on exams.",
+          "When I was in college, your grade fully depended on the oral exam&#x2F;debate with the professor. Everything else was but the entry ticket.<p>Not sure anyone even attempted to cheat in that scenario. And the conversations were usually great, although very stressful for us cramming types",
+          "One consequence of LLM fraud at scale making remote&#x2F;online tests &amp; document submission worthless is it might act as a giant revitalizing boost for the bricks-and-mortars school systems. Suddenly having real teachers and students in room together has value again, for credibility and authenticity alone.<p>LLMs are also making having a public repo code portfolio be much more worthless as a sign of legitimacy",
+          "If AI can do the work, maybe the test should be more focused on what AI can’t do? This is like anyone still doing a traditional coding interview with leetcode problems just because they haven’t yet done the work to figure out what to test for in a world where Claude Code exists."
+        ]
+      },
+      {
+        "title": "Sumida Aquarium Posts 2026 Penguin Relationship Chart, with Drama and Breakups",
+        "url": "https://www.sumida-aquarium.com/special/sokanzu/en/2026/",
+        "points": 197,
+        "num_comments": 7,
+        "objectID": "47784395",
+        "top_comments": [
+          "The one detail that always gets me with these charts: penguins who&#x27;ve just been broken up with will refuse to eat.<p>Also apparently one female ended six relationships in a single year, and the staff description of her, translated from Japanese, is something like &quot;basically demonic.&quot;<p>And yes, some penguins have developed crushes on their caretakers. Which the aquarium has also charted. Professionally.",
+          "Now I want this for London Zoo :-)",
+          "I took my mom there a few years ago, it is a really nice setup. If you’re in town, highly recommend.",
+          "I tried to decipher the naming themes:<p>Festivals:<p><pre><code>    - Tsuzumi = drum used in festivals\n    - Taiko = drum used in festivals\n    - Happi = clothes worn in festivals\n    - Wasshoi = shout used in festivals\n    - Hanabi = fireworks\n    - Matsuri = festival\n    - Chouchin = latern used in festivals\n    - Bonbori = type of light used in hina festival\n    </code></pre>\nFood:<p><pre><code>    - Monaka = bean paste filled snack\n    - Ichigo = strawberry\n    - Basil = culinary plant\n    - Momoha = maybe derived from momonoha, which is a culinary plant\n    - Peach = fruit\n    - Akebi = fruit\n    - Omochi = snack\n    - Chanko = hot pot\n    - Fuji = apple\n    - Melon = fruit\n    - Ohagi = snack\n    - Sour = flavor\n    - Yuzu = fruit\n    - Ponzu sauce\n    - Ramune = drink\n    - Warabi = type of mochi\n    - Yomogi = type of mochi\n    - Daifuku = snack\n    - Cookie = cookie\n    - Ringo = apple\n    - Potechi = potato chips\n    - Cherry = fruit\n    - Lime = fruit\n    - Marron = chestnut\n    - Kinako = soybean flour\n    - Banana = fruit\n    - Zunda = paste made from edamame\n    - Suika = watermelon\n    - Shiratama = snack\n    - Cocoa = cocoa\n    - Ame = candy\n    - Choco = chocolate\n    - Arare = snack\n    - Anmitsu = bean paste snack\n    - Anko = bean paste\n    - Anzu = fruit\n    - Macaron = snack\n    - Koume = plum\n    </code></pre>\nPlants:<p><pre><code>    - Pine = tree\n    - Momiji = maple\n    - Susuki = tree\n    - Rose = flower\n    - Tsumugi = flower\n    - Nadeshiko = flower\n    - Sakura = flower\n    - Komari = flower\n    - Aloe = plant\n    - Ajisai = flower\n    - Kiriko = flower\n    - Azuma = plant\n</code></pre>\nThe names were collected roughly left to right.  I was reading the Japanese version[1] so some of the romanizations might not match the English version.<p>[1] <a href=\"https:&#x2F;&#x2F;www.sumida-aquarium.com&#x2F;special&#x2F;sokanzu&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.sumida-aquarium.com&#x2F;special&#x2F;sokanzu&#x2F;</a>",
+          "There’s a pretty great penguin colony site seeing area in Cape Town called Boulders Beach for those of you that happen to visit and are keen to see them up close.<p>Also this article is just great."
+        ]
+      },
+      {
+        "title": "It's OK to compare floating-points for equality",
+        "url": "https://lisyarus.github.io/blog/posts/its-ok-to-compare-floating-points-for-equality.html",
+        "points": 193,
+        "num_comments": 123,
+        "objectID": "47767398",
+        "top_comments": [
+          "There is another way to compare floats for rough equality that I haven&#x27;t seen much explored anywhere: bit-cast to integer, strip few least significant bits and then compare for equality.\nThis is agnostic to magnitude, unlike epsilon which has to be tuned for range of values you expect to get a meaningful result.",
+          "I do this to see if text in a PDF is exactly where it is in some other PDF. For my use case it works pretty well.",
+          "I have this floating-point problem at scale and will donate $100 to the author, or to anyone here, who can improve my code the most.<p>The Rust code in the assert_f64_eq macro is:<p><pre><code>    if (a &gt;= b &amp;&amp; a - b &lt; f64::EPSILON) || (a &lt;= b &amp;&amp; b - a &lt; f64::EPSILON)\n</code></pre>\nI&#x27;m the author of the Rust assertables crate. It provides floating-point assert macros much as described in the article.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;SixArm&#x2F;assertables-rust-crate&#x2F;blob&#x2F;main&#x2F;src&#x2F;assert_f64&#x2F;assert_f64_eq.rs\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;SixArm&#x2F;assertables-rust-crate&#x2F;blob&#x2F;main&#x2F;s...</a><p>If there&#x27;s a way to make it more precise and&#x2F;or specific and&#x2F;or faster, or create similar macros with better functionality and&#x2F;or correctness, that&#x27;s great.<p>See the same directory for corresponding assert_* macros for less than, greater than, etc.",
+          "One of the goals of comparing floating points with an epsilon is precisely so that you can apply these types of accuracy increasing (or decreasing) changes to the operations, and still get similar results.<p>Anything else is basically a nightmare to however has to maintain the code in the future.<p>Also, good luck with e.g. checking if points are aligned to a grid or the like without introducing a concept of epsilon _somewhere_.",
+          "I guess I&#x27;m confused. I thought epsilon was the smallest possible value to account for accuracy drift across the range of a floating point representation, not just &quot;1e-4&quot;.<p>Done some reading. Thanks to the article to waking me up to this fact at least. I didn&#x27;t realize that the epsilon provided by languages tends to be the one that only works around 1.0, and if you want to use episilons globally (which the article would say is generally a bad idea) you need to be more dynamic as your ranges, and potential errors, increase."
+        ]
+      },
+      {
+        "title": "NASA Shuts Off Instrument on Voyager 1 to Keep Spacecraft Operating",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/",
+        "points": 134,
+        "num_comments": 58,
+        "objectID": "47820531"
+      },
+      {
+        "title": "Modern Common Lisp with FSet",
+        "url": "https://fset.common-lisp.dev/Modern-CL/Top_html/index.html",
+        "points": 129,
+        "num_comments": 16,
+        "objectID": "47779659"
+      },
+      {
+        "title": "Show HN: MDV – a Markdown superset for docs, dashboards, and slides with data",
+        "url": "https://github.com/drasimwagan/mdv",
+        "points": 106,
+        "num_comments": 39,
+        "objectID": "47816629"
+      },
+      {
+        "title": "80386 Memory Pipeline",
+        "url": "https://nand2mario.github.io/posts/2026/80386_memory_pipeline/",
+        "points": 100,
+        "num_comments": 14,
+        "objectID": "47767397"
+      },
+      {
+        "title": "Scientists discover “cleaner ants” that groom giant ants in Arizona desert",
+        "url": "https://www.sciencedaily.com/releases/2026/04/260414075641.htm",
+        "points": 93,
+        "num_comments": 36,
+        "objectID": "47784250"
+      },
+      {
+        "title": "Fuzix OS",
+        "url": "https://www.fuzix.org/",
+        "points": 92,
+        "num_comments": 23,
+        "objectID": "47816625"
+      },
+      {
+        "title": "Optimizing Ruby Path Methods",
+        "url": "https://byroot.github.io/ruby/performance/2026/04/18/faster-paths.html",
+        "points": 80,
+        "num_comments": 27,
+        "objectID": "47819369"
+      },
+      {
+        "title": "Understanding the FFT Algorithm (2013)",
+        "url": "https://jakevdp.github.io/blog/2013/08/28/understanding-the-fft/",
+        "points": 77,
+        "num_comments": 9,
+        "objectID": "47773969"
+      },
+      {
+        "title": "Show HN: SmallDocs – Markdown without the frustrations",
+        "url": "",
+        "points": 70,
+        "num_comments": 32,
+        "objectID": "47777633"
+      },
+      {
+        "title": "Zero-Copy GPU Inference from WebAssembly on Apple Silicon",
+        "url": "https://abacusnoir.com/2026/04/18/zero-copy-gpu-inference-from-webassembly-on-apple-silicon/",
+        "points": 60,
+        "num_comments": 21,
+        "objectID": "47820195"
+      },
+      {
+        "title": "Updating Gun Rocket through 10 years of Unity Engine",
+        "url": "https://jackpritz.com/blog/updating-gun-rocket-through-10-years-of-unity-engine",
+        "points": 58,
+        "num_comments": 19,
+        "objectID": "47791771"
+      },
+      {
+        "title": "Floating Point Fun on Cortex-M Processors",
+        "url": "https://danielmangum.com/posts/floating-point-cortex-m/",
+        "points": 47,
+        "num_comments": 5,
+        "objectID": "47804423"
+      },
+      {
+        "title": "I dug into the Postgres sources to write my own WAL receiver",
+        "url": "https://medium.com/@mailbox.sq7/a-long-story-about-how-i-dug-into-the-postgresql-source-code-to-write-my-own-wal-receiver-and-what-53fd251d8f25",
+        "points": 37,
+        "num_comments": 5,
+        "objectID": "47812973"
+      },
+      {
+        "title": "My first impressions on ROCm and Strix Halo",
+        "url": "https://blog.marcoinacio.com/posts/my-first-impressions-rocm-strix-halo/",
+        "points": 30,
+        "num_comments": 23,
+        "objectID": "47819823"
+      },
+      {
+        "title": "What Are Skiplists Good For?",
+        "url": "https://antithesis.com/blog/2026/skiptrees/",
+        "points": 26,
+        "num_comments": 4,
+        "objectID": "47806021"
+      },
+      {
+        "title": "Bypassing the kernel for 56ns cross-language IPC",
+        "url": "https://github.com/riyaneel/Tachyon/tree/main/docs/adr",
+        "points": 24,
+        "num_comments": 11,
+        "objectID": "47796496"
+      },
+      {
+        "title": "The becquerel as an SI unit for request rate",
+        "url": "https://entropicthoughts.com/si-units-for-request-rate",
+        "points": 20,
+        "num_comments": 4,
+        "objectID": "47790337"
+      },
+      {
+        "title": "Metatextual Literacy",
+        "url": "https://www.jenn.site/metatextual-literacy/",
+        "points": 18,
+        "num_comments": 2,
+        "objectID": "47783890"
+      },
+      {
+        "title": "Bipartisan Bill to Tighten Controls on Sensitive Chipmaking Equipment",
+        "url": "https://baumgartner.house.gov/2026/04/02/baumgartner-introduces-bipartisan-bill-to-tighten-controls-on-sensitive-chipmaking-equipment/",
+        "points": 15,
+        "num_comments": 6,
+        "objectID": "47821603"
+      },
+      {
+        "title": "Dizzying Spiral Staircase with Single Guardrail Once Led to Top of Eiffel Tower",
+        "url": "https://www.smithsonianmag.com/smart-news/a-dizzying-spiral-staircase-with-a-single-guardrail-once-led-to-the-top-of-the-eiffel-tower-now-you-can-buy-14-of-the-original-steps-180988535/",
+        "points": 12,
+        "num_comments": 3,
+        "objectID": "47794299"
+      }
+    ],
+    "show_hn": [
+      {
+        "title": "Show HN: This up votes itself",
+        "url": "http://news.ycombinator.com/vote?for=3742902&dir=up&whence=%6e%65%77%65%73%74",
+        "points": 3531,
+        "num_comments": 82,
+        "objectID": "3742902"
+      },
+      {
+        "title": "Show HN: Gemini Pro 3 imagines the HN front page 10 years from now",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "points": 3346,
+        "num_comments": 965,
+        "objectID": "46205632"
+      },
+      {
+        "title": "Show HN: I made an open-source laptop from scratch",
+        "url": "https://www.byran.ee/posts/creation/",
+        "points": 3237,
+        "num_comments": 323,
+        "objectID": "42797260"
+      },
+      {
+        "title": "Show HN: If YouTube had actual channels",
+        "url": "https://ytch.xyz",
+        "points": 2741,
+        "num_comments": 514,
+        "objectID": "41247023"
+      },
+      {
+        "title": "Show HN: A retro video game console I've been working on in my free time",
+        "url": "https://internalregister.github.io/2019/03/14/Homebrew-Console.html",
+        "points": 2690,
+        "num_comments": 210,
+        "objectID": "19393279"
+      },
+      {
+        "title": "Show HN: Redbean – Single-file distributable web server",
+        "url": "https://justine.lol/redbean/index.html",
+        "points": 1998,
+        "num_comments": 249,
+        "objectID": "26271117"
+      },
+      {
+        "title": "Show HN: Non.io, a Reddit-like platform Ive been working on for the last 4 years",
+        "url": "https://non.io",
+        "points": 1943,
+        "num_comments": 590,
+        "objectID": "36296695"
+      },
+      {
+        "title": "Show HN: I may have created a new type of puzzle",
+        "url": "http://www.dogbunnypuzzle.com/",
+        "points": 1859,
+        "num_comments": 464,
+        "objectID": "32884467"
+      },
+      {
+        "title": "Show HN: I 3D scanned the interior of the Great Pyramid at Giza",
+        "url": "https://giza.mused.org/en/guided/266/inside-the-great-pyramid",
+        "points": 1752,
+        "num_comments": 280,
+        "objectID": "33357197"
+      },
+      {
+        "title": "Show HN: Web Design in 4 minutes",
+        "url": "http://jgthms.com/web-design-in-4-minutes/",
+        "points": 1624,
+        "num_comments": 152,
+        "objectID": "12166687"
+      },
+      {
+        "title": "Show HN: I made a site where you practice typing by retyping entire novels",
+        "url": "http://typelit.io",
+        "points": 1589,
+        "num_comments": 378,
+        "objectID": "24696658"
+      },
+      {
+        "title": "Show HN: I got laid off from Meta and created a minor hit on Steam",
+        "url": "",
+        "points": 1581,
+        "num_comments": 356,
+        "objectID": "43186406"
+      },
+      {
+        "title": "Show HN: Jmail – Google Suite for Epstein files",
+        "url": "https://www.jmail.world",
+        "points": 1557,
+        "num_comments": 363,
+        "objectID": "46339600"
+      },
+      {
+        "title": "Show HN: I'm an airline pilot – I built interactive graphs/globes of my flights",
+        "url": "https://jameshard.ing/pilot",
+        "points": 1539,
+        "num_comments": 197,
+        "objectID": "44396518"
+      },
+      {
+        "title": "Show HN: Airmash – Multiplayer Missile Warfare HTML5 Game",
+        "url": "https://airma.sh/",
+        "points": 1535,
+        "num_comments": 304,
+        "objectID": "15892066"
+      },
+      {
+        "title": "Show HN: Beeper Mini – iMessage client for Android",
+        "url": "https://www.beeper.com/",
+        "points": 1521,
+        "num_comments": 874,
+        "objectID": "38531759"
+      },
+      {
+        "title": "Show HN: Can’t afford Bloomberg Terminal? No prob, I built the next best thing",
+        "url": "https://github.com/DidierRLopes/GamestonkTerminal",
+        "points": 1422,
+        "num_comments": 289,
+        "objectID": "26258773"
+      },
+      {
+        "title": "Show HN: GPT-4-powered web searches for developers",
+        "url": "https://www.phind.com",
+        "points": 1401,
+        "num_comments": 414,
+        "objectID": "35543668"
+      },
+      {
+        "title": "Show HN: I built a Rotten Tomatoes-style platform for durable products",
+        "url": "https://www.buyforlifeproducts.com/",
+        "points": 1392,
+        "num_comments": 398,
+        "objectID": "24707407"
+      },
+      {
+        "title": "Show HN: Meteor, a realtime JavaScript framework",
+        "url": "http://www.meteor.com",
+        "points": 1386,
+        "num_comments": 322,
+        "objectID": "3824908"
+      }
+    ],
+    "ask_hn": [
+      {
+        "title": "Ask HN: I’m an FCC Commissioner proposing regulation of IoT security updates",
+        "url": "",
+        "points": 3387,
+        "num_comments": 925,
+        "objectID": "37392676"
+      },
+      {
+        "title": "Ask HN: I'm a software engineer going blind, how should I prepare?",
+        "url": "",
+        "points": 3270,
+        "num_comments": 473,
+        "objectID": "22918980"
+      },
+      {
+        "title": "Ask HN: Am I the longest-serving programmer – 57 years and counting?",
+        "url": "",
+        "points": 2634,
+        "num_comments": 531,
+        "objectID": "23366546"
+      },
+      {
+        "title": "Ask HN: Is S3 down?",
+        "url": "",
+        "points": 2589,
+        "num_comments": 1055,
+        "objectID": "13755673"
+      },
+      {
+        "title": "Tell HN: Help restore the tax deduction for software dev in the US (Section 174)",
+        "url": "",
+        "points": 2439,
+        "num_comments": 907,
+        "objectID": "44226145"
+      },
+      {
+        "title": "Thank HN: You helped me get a new job",
+        "url": "",
+        "points": 2425,
+        "num_comments": 193,
+        "objectID": "22050802"
+      },
+      {
+        "title": "Tell HN: New features and a moderator",
+        "url": "",
+        "points": 2381,
+        "num_comments": 451,
+        "objectID": "12073675"
+      },
+      {
+        "title": "Tell HN: Thank You Dang",
+        "url": "",
+        "points": 2363,
+        "num_comments": 249,
+        "objectID": "25225775"
+      },
+      {
+        "title": "Google outage – resolved",
+        "url": "",
+        "points": 2316,
+        "num_comments": 827,
+        "objectID": "25415989"
+      },
+      {
+        "title": "Th
+... (truncated)

@@ -44,3 +44,7 @@ Skills/scripts/tts/task_plan.md
 .env
 **/.env
 *.key
+
+# Cron runtime logs (status files stay tracked)
+Cron/Logs/*.log
+Cron/Logs/*.err.log

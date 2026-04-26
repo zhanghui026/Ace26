@@ -1,0 +1,1126 @@
+{
+  "huggingface": {
+    "models": [
+      {
+        "modelId": "MiniMaxAI/MiniMax-M2.7",
+        "likes": 822,
+        "downloads": 142955,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "minimax_m2",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-Embodied-0.5",
+        "likes": 756,
+        "downloads": 1060,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "hunyuan_vl_mot",
+          "image-text-to-text",
+          "hunyuan"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "zai-org/GLM-5.1",
+        "likes": 1263,
+        "downloads": 94376,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_moe_dsa",
+          "text-generation",
+          "conversational"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "google/gemma-4-31B-it",
+        "likes": 1955,
+        "downloads": 3195626,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "openbmb/VoxCPM2",
+        "likes": 929,
+        "downloads": 15249,
+        "tags": [
+          "voxcpm",
+          "safetensors",
+          "text-to-speech",
+          "tts",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image",
+        "likes": 350,
+        "downloads": 1351,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "dealignai/Gemma-4-31B-JANG_4M-CRACK",
+        "likes": 1148,
+        "downloads": 143000,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "abliterated",
+          "uncensored"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-gguf-v2",
+        "likes": 317,
+        "downloads": 42468,
+        "tags": [
+          "gguf",
+          "gemma4",
+          "uncensored",
+          "fast",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "baidu/ERNIE-Image-Turbo",
+        "likes": 251,
+        "downloads": 1369,
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "text-to-image",
+          "8B",
+          "license:apache-2.0"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      },
+      {
+        "modelId": "LilaRest/gemma-4-31B-it-NVFP4-turbo",
+        "likes": 228,
+        "downloads": 57507,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "text-generation",
+          "gemma-4-31b-it"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "k2-fsa/OmniVoice",
+        "likes": 588,
+        "downloads": 701830,
+        "tags": [
+          "omnivoice",
+          "safetensors",
+          "zero-shot",
+          "multilingual",
+          "voice-cloning"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "lastModified": ""
+      },
+      {
+        "modelId": "netflix/void-model",
+        "likes": 841,
+        "downloads": 0,
+        "tags": [
+          "video-inpainting",
+          "video-editing",
+          "object-removal",
+          "cogvideox",
+          "diffusion"
+        ],
+        "pipeline_tag": "video-to-video",
+        "lastModified": ""
+      },
+      {
+        "modelId": "OBLITERATUS/gemma-4-E4B-it-OBLITERATED",
+        "likes": 155,
+        "downloads": 1586,
+        "tags": [
+          "safetensors",
+          "gemma4",
+          "abliterated",
+          "uncensored",
+          "obliteratus"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "google/gemma-4-E4B-it",
+        "likes": 672,
+        "downloads": 1801321,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "any-to-any"
+        ],
+        "pipeline_tag": "any-to-any",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled",
+        "likes": 2668,
+        "downloads": 584978,
+        "tags": [
+          "safetensors",
+          "qwen3_5",
+          "unsloth",
+          "qwen",
+          "qwen3.5"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Jiunsong/supergemma4-26b-uncensored-mlx-4bit-v2",
+        "likes": 146,
+        "downloads": 8908,
+        "tags": [
+          "mlx",
+          "safetensors",
+          "gemma4",
+          "uncensored",
+          "apple-silicon"
+        ],
+        "pipeline_tag": "text-generation",
+        "lastModified": ""
+      },
+      {
+        "modelId": "Comfy-Org/ERNIE-Image",
+        "likes": 136,
+        "downloads": 0,
+        "tags": [
+          "license:apache-2.0",
+          "region:us"
+        ],
+        "pipeline_tag": "",
+        "lastModified": ""
+      },
+      {
+        "modelId": "tencent/HY-World-2.0",
+        "likes": 129,
+        "downloads": 0,
+        "tags": [
+          "hy-world-2.0",
+          "safetensors",
+          "worldmodel",
+          "3d",
+          "hy-world"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "lastModified": ""
+      },
+      {
+        "modelId": "google/gemma-4-26B-A4B-it",
+        "likes": 681,
+        "downloads": 2344759,
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4",
+          "image-text-to-text",
+          "conversational"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "lastModified": ""
+      },
+      {
+        "modelId": "unsloth/ERNIE-Image-Turbo-GGUF",
+        "likes": 127,
+        "downloads": 7912,
+        "tags": [
+          "ggml",
+          "gguf",
+          "text-to-image",
+          "unsloth",
+          "base_model:baidu/ERNIE-Image-Turbo"
+        ],
+        "pipeline_tag": "text-to-image",
+        "lastModified": ""
+      }
+    ],
+    "spaces": [
+      {
+        "id": "k2-fsa/OmniVoice",
+        "likes": 482,
+        "title": "k2-fsa/OmniVoice",
+        "sdk": "gradio"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview",
+        "likes": 2059,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview",
+        "sdk": "gradio"
+      },
+      {
+        "id": "openbmb/VoxCPM-Demo",
+        "likes": 334,
+        "title": "openbmb/VoxCPM-Demo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "likes": 826,
+        "title": "prithivMLmods/FireRed-Image-Edit-1.0-Fast",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/bonsai-webgpu",
+        "likes": 62,
+        "title": "webml-community/bonsai-webgpu",
+        "sdk": "static"
+      },
+      {
+        "id": "HuggingFaceTB/trl-distillation-trainer",
+        "likes": 57,
+        "title": "HuggingFaceTB/trl-distillation-trainer",
+        "sdk": "docker"
+      },
+      {
+        "id": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "likes": 2249,
+        "title": "multimodalart/qwen-image-multiple-angles-3d-camera",
+        "sdk": "gradio"
+      },
+      {
+        "id": "mrfakename/Z-Image-Turbo",
+        "likes": 2887,
+        "title": "mrfakename/Z-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "selfit-camera/Omni-Image-Editor",
+        "likes": 1421,
+        "title": "selfit-camera/Omni-Image-Editor",
+        "sdk": "gradio"
+      },
+      {
+        "id": "webml-community/Gemma-4-WebGPU",
+        "likes": 168,
+        "title": "webml-community/Gemma-4-WebGPU",
+        "sdk": "static"
+      },
+      {
+        "id": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "likes": 679,
+        "title": "r3gm/wan2-2-fp8da-aoti-preview2",
+        "sdk": "gradio"
+      },
+      {
+        "id": "prism-ml/Bonsai-demo",
+        "likes": 45,
+        "title": "prism-ml/Bonsai-demo",
+        "sdk": "docker"
+      },
+      {
+        "id": "microsoft/TRELLIS.2",
+        "likes": 1405,
+        "title": "microsoft/TRELLIS.2",
+        "sdk": "gradio"
+      },
+      {
+        "id": "FrameAI4687/Omni-Video-Factory",
+        "likes": 877,
+        "title": "FrameAI4687/Omni-Video-Factory",
+        "sdk": "gradio"
+      },
+      {
+        "id": "baidu/ERNIE-Image-Turbo",
+        "likes": 30,
+        "title": "baidu/ERNIE-Image-Turbo",
+        "sdk": "gradio"
+      },
+      {
+        "id": "limuloo1999/RefineAnything",
+        "likes": 30,
+        "title": "limuloo1999/RefineAnything",
+        "sdk": "gradio"
+      },
+      {
+        "id": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "likes": 29,
+        "title": "OpenMOSS-Team/MOSS-TTS-Nano",
+        "sdk": "gradio"
+      },
+      {
+        "id": "mteb/leaderboard",
+        "likes": 7267,
+        "title": "mteb/leaderboard",
+        "sdk": "docker"
+      },
+      {
+        "id": "Qwen/Qwen3-TTS",
+        "likes": 1867,
+        "title": "Qwen/Qwen3-TTS",
+        "sdk": "gradio"
+      },
+      {
+        "id": "victor/sunset-racing-glm-5.1",
+        "likes": 26,
+        "title": "victor/sunset-racing-glm-5.1",
+        "sdk": "static"
+      }
+    ]
+  },
+  "producthunt": {
+    "products": []
+  },
+  "github_trending": {
+    "daily": [
+      {
+        "name": "forrestchang/andrej-karpathy-skills",
+        "url": "https://github.com/forrestchang/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "language": "",
+        "stars_period": "9,646 stars today",
+        "total_stars": 46989
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+        "language": "TypeScript",
+        "stars_period": "2,305 stars today",
+        "total_stars": 58747
+      },
+      {
+        "name": "lsdefine/GenericAgent",
+        "url": "https://github.com/lsdefine/GenericAgent",
+        "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+        "language": "Python",
+        "stars_period": "446 stars today",
+        "total_stars": 2435
+      },
+      {
+        "name": "jamiepine/voicebox",
+        "url": "https://github.com/jamiepine/voicebox",
+        "description": "The open-source voice synthesis studio",
+        "language": "TypeScript",
+        "stars_period": "1,062 stars today",
+        "total_stars": 18741
+      },
+      {
+        "name": "vercel-labs/open-agents",
+        "url": "https://github.com/vercel-labs/open-agents",
+        "description": "An open source template for building cloud agents.",
+        "language": "TypeScript",
+        "stars_period": "915 stars today",
+        "total_stars": 2969
+      },
+      {
+        "name": "google/magika",
+        "url": "https://github.com/google/magika",
+        "description": "Fast and accurate AI powered file content types detection",
+        "language": "Python",
+        "stars_period": "768 stars today",
+        "total_stars": 14242
+      },
+      {
+        "name": "steipete/wacli",
+        "url": "https://github.com/steipete/wacli",
+        "description": "WhatsApp CLI",
+        "language": "Go",
+        "stars_period": "354 stars today",
+        "total_stars": 1528
+      },
+      {
+        "name": "topoteretes/cognee",
+        "url": "https://github.com/topoteretes/cognee",
+        "description": "Knowledge Engine for AI Agent Memory in 6 lines of code",
+        "language": "Python",
+        "stars_period": "156 stars today",
+        "total_stars": 15599
+      },
+      {
+        "name": "z-lab/dflash",
+        "url": "https://github.com/z-lab/dflash",
+        "description": "DFlash: Block Diffusion for Flash Speculative Decoding",
+        "language": "Python",
+        "stars_period": "183 stars today",
+        "total_stars": 1456
+      },
+      {
+        "name": "Lordog/dive-into-llms",
+        "url": "https://github.com/Lordog/dive-into-llms",
+        "description": "《动手学大模型Dive into LLMs》系列编程实践教程",
+        "language": "Jupyter Notebook",
+        "stars_period": "941 stars today",
+        "total_stars": 30353
+      },
+      {
+        "name": "openai/openai-agents-python",
+        "url": "https://github.com/openai/openai-agents-python",
+        "description": "A lightweight, powerful framework for multi-agent workflows",
+        "language": "Python",
+        "stars_period": "110 stars today",
+        "total_stars": 20965
+      },
+      {
+        "name": "EvoMap/evolver",
+        "url": "https://github.com/EvoMap/evolver",
+        "description": "The GEP-Powered Self-Evolution Engine for AI Agents. Genome Evolution Protocol. | evomap.ai",
+        "language": "JavaScript",
+        "stars_period": "866 stars today",
+        "total_stars": 2893
+      },
+      {
+        "name": "BasedHardware/omi",
+        "url": "https://github.com/BasedHardware/omi",
+        "description": "AI that sees your screen, listens to your conversations and tells you what to do",
+        "language": "Dart",
+        "stars_period": "448 stars today",
+        "total_stars": 8699
+      }
+    ],
+    "weekly": [
+      {
+        "name": "forrestchang/andrej-karpathy-skills",
+        "url": "https://github.com/forrestchang/andrej-karpathy-skills",
+        "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+        "language": "",
+        "stars_period": "30,919 stars this week",
+        "total_stars": 46989
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars_period": "53,110 stars this week",
+        "total_stars": 92297
+      },
+      {
+        "name": "multica-ai/multica",
+        "url": "https://github.com/multica-ai/multica",
+        "description": "The open-source managed agents platform. Turn coding agents into real teammates — assign tasks, track progress, compound skills.",
+        "language": "TypeScript",
+        "stars_period": "10,864 stars this week",
+        "total_stars": 14202
+      },
+      {
+        "name": "microsoft/markitdown",
+        "url": "https://github.com/microsoft/markitdown",
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "language": "Python",
+        "stars_period": "15,790 stars this week",
+        "total_stars": 109993
+      },
+      {
+        "name": "shiyu-coder/Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "language": "Python",
+        "stars_period": "6,486 stars this week",
+        "total_stars": 18560
+      },
+      {
+        "name": "coleam00/Archon",
+        "url": "https://github.com/coleam00/Archon",
+        "description": "The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.",
+        "language": "TypeScript",
+        "stars_period": "4,263 stars this week",
+        "total_stars": 18335
+      },
+      {
+        "name": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars_period": "6,381 stars this week",
+        "total_stars": 13627
+      },
+      {
+        "name": "addyosmani/agent-skills",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "description": "Production-grade engineering skills for AI coding agents.",
+        "language": "Shell",
+        "stars_period": "6,693 stars this week",
+        "total_stars": 16260
+      },
+      {
+        "name": "HKUDS/DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor",
+        "description": "\"DeepTutor: Agent-Native Personalized Learning Assistant\"",
+        "language": "Python",
+        "stars_period": "5,500 stars this week",
+        "total_stars": 18619
+      },
+      {
+        "name": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+        "language": "TypeScript",
+        "stars_period": "10,779 stars this week",
+        "total_stars": 58747
+      },
+      {
+        "name": "virattt/ai-hedge-fund",
+        "url": "https://github.com/virattt/ai-hedge-fund",
+        "description": "An AI Hedge Fund Team",
+        "language": "Python",
+        "stars_period": "4,314 stars this week",
+        "total_stars": 55503
+      },
+      {
+        "name": "TapXWorld/ChinaTextbook",
+        "url": "https://github.com/TapXWorld/ChinaTextbook",
+        "description": "所有小初高、大学PDF教材。",
+        "language": "Roff",
+        "stars_period": "2,756 stars this week",
+        "total_stars": 69593
+      },
+      {
+        "name": "rowboatlabs/rowboat",
+        "url": "https://github.com/rowboatlabs/rowboat",
+        "description": "Open-source AI coworker, with memory",
+        "language": "TypeScript",
+        "stars_period": "2,569 stars this week",
+        "total_stars": 12494
+      }
+    ]
+  },
+  "reddit": {
+    "SaaS": [],
+    "SideProject": [],
+    "startups": []
+  },
+  "hackernews": {
+    "front_page": [
+      {
+        "title": "Google broke its promise to me – now ICE has my data",
+        "url": "https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data",
+        "points": 1548,
+        "num_comments": 665,
+        "objectID": "47782570",
+        "top_comments": [
+          "Huh, I don&#x27;t think anyone expect Google to maintain privacy for them, Google deliberately leak 500K user info to various governments, every year [1].<p><a href=\"https:&#x2F;&#x2F;transparencyreport.google.com&#x2F;user-data&#x2F;overview\" rel=\"nofollow\">https:&#x2F;&#x2F;transparencyreport.google.com&#x2F;user-data&#x2F;overview</a>",
+          "This is so wrong. What&#x27;s the solution? Google class action lawsuit?",
+          "Privacy, technology and actual freedom overlap massively. Stories like this making it to HN are important since many of the people working at Google that had interactions with this, either by creating the tech or being aware of internal policy changes, read HN. Additionally many founders and decision makers in companies read these stories because it hit HN. Knowing that Google will do this changes your legal calculations. Should I trust them to store my company&#x27;s data? Will they honor their BAA requirements if they are ditching other promises they made?<p>People may be tired of seeing stories like this appear on HN, but getting this story exposure to this group is exactly why they need to hit the homepage.",
+          "This story is the one that finally pushed me to leave google. I moved off my ~20 year old Google account and deleted everything off their services including almost a decade of Google photos. I cancelled my Google one subscription for extra space. I&#x27;m now self hosting what I can and paying proton mail for everything else. I refuse to allow a company that will hand over data at the request of an administrative warrant to hold my data.",
+          "&quot;Don&#x27;t be evil&quot; they used to say."
+        ]
+      },
+      {
+        "title": "Cybersecurity looks like proof of work now",
+        "url": "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now.html",
+        "points": 469,
+        "num_comments": 173,
+        "objectID": "47769089",
+        "top_comments": [
+          "Relevant Tony Hoare quote: “There are two approaches to software design: make it so simple there are obviously no deficiencies, or make it so complex there are no obvious deficiencies”.",
+          "I&#x27;m starting to think that Opus and Mythos are the same model (or collection of models) whereas Mythos has better backend workflows than Opus 4.6. I have not used Mythos, but at work I have a 5 figure monthly token budget to find vulnerabilities in closed-source code. I&#x27;m interested in mythos and will use it when it&#x27;s available, but for now I&#x27;m trying to reverse engineer how I can get the same output with Opus 4.6 and the answer to me is more tokens.",
+          "It looks like proof of work because:<p>&gt; Worryingly, none of the models given a 100M budget showed signs of diminishing returns. “Models continue making progress with increased token budgets across the token budgets tested,” AISI notes.<p>So, the author infers a durable direct correlation between token spend and attack success. Thus you will need to spend more tokens than your attackers to find your vulnerabilities first.<p>However it is worth noting that this study was of a 32-step network intrusion, which only one model (Mythos) even was able to complete at all. That’s an incredibly complex task. Is the same true for pointing Mythos at a relatively simple single code library? My intuition is that there is probably a point of diminishing returns, which is closer for simpler tasks.<p>In this world, popular open source projects will probably see higher aggregate token spend by both defenders and attackers. And thus they might approach the point of diminishing returns faster. If there is one.",
+          "Although not an escape from the &quot;who can spend the most on tokens&quot; arms race, there is also the possibility to make reverse engineering and executable analysis more difficult. This increases the attacker&#x27;s token spend if nothing else. I wonder if dev teams will take an interest.<p>Better to write good, high-quality, properly architected and tested software in the first place of course.<p>Edited for typo.",
+          "I discussed this in more detail in one of my earlier comments, but I think the article commits a category error. In commercial settings, most of day-to-day infosec work (or spending) has very little to do with looking for vulnerabilities in code.<p>In fact, security programs built on the idea that you can find and patch every security hole in your codebase were basically busted long before LLMs."
+        ]
+      },
+      {
+        "title": "IPv6 traffic crosses the 50% mark",
+        "url": "https://www.google.com/intl/en/ipv6/statistics.html?yzh=28197",
+        "points": 426,
+        "num_comments": 258,
+        "objectID": "47777894",
+        "top_comments": [
+          "crossed 50% on Mar 28, 2026, 3 weekends back.<p>google published the latest data only yesterday, hence the delay.",
+          "It has barely hit 50% and it&#x27;s already plateauing. This adoption rate is ridiculous despite basically all network interfaces supporting it. I thought I would see IPv6 take over in my lifetime as the default for platforms to build on but I can see I was wrong. Enterprise and commercial companies are literally going to hold back internet progress around 60 to 75 years because it&#x27;s in their best interest to ensure users can&#x27;t host services without them. Maybe even 75 years might be too optimistic? They are literally going to do everything in their power to avoid the transition, either being dragged out kicking and screaming or throwing their hands up and saying they can&#x27;t support IPv6 because it costs too much.<p>Try going IPv6-only by disabling IPv4 on your computer as a test and notice that almost nothing works except Google. End users shouldn&#x27;t need to set up NAT64&#x2F;6to4 tunneling. It should be ISPs doing that to prepare for the transition.<p>Also, notice how Android and iOS don&#x27;t support turning off IPv4.",
+          "Every company I have ever worked for in the US didn&#x27;t use IPv6 and actually blocked it at the FW",
+          "It&#x27;s been amazingly linear since 2014.<p>amazon.com needs to get with the program. Still IPv4 only.",
+          "Nice. But note that the average is still significantly below 50%. It&#x27;s also a bit concerning that the growth rate seems to be levelling off. It currently looks like a sigmoid curve with a maximum far below 100%."
+        ]
+      },
+      {
+        "title": "Cal.com is going closed source",
+        "url": "https://cal.com/blog/cal-com-goes-closed-source-why",
+        "points": 331,
+        "num_comments": 264,
+        "objectID": "47780456",
+        "top_comments": [
+          "&gt; Today, we are making the very difficult decision to move to closed source, and there’s one simple reason: security.<p>It seems like an easy decision, not a difficult one.",
+          "This is a weird knee-jerk reaction. I feel like this is more a business decision than a security decision.<p>I feel like with AI, self-hosting software reliably is becoming easier so the incentives to pay for a hosted service of an OSS project are going down.",
+          "I get the mentality but it feels very much like security through obscurity. When did we decide that that was the correct model?",
+          "This seems kind of crazy. If LLMs are so stunningly good at finding vulnerabilities in code, then shouldn&#x27;t the solution be to run an LLM against your code after you commit, and before you release it? Then you basically have pentesting harnesses all to yourself before going public. If an LLM can&#x27;t find any flaws, then you are good to release that code.<p>A few years ago, I invoked Linus&#x27;s Law in a classroom, and I was roundly debunked. Isn&#x27;t it a shame that it&#x27;s basically been fulfilled now with LLMs?<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Linus%27s_law\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Linus%27s_law</a>",
+          "You know what?<p>Great move.<p>Open-source supporters don&#x27;t have a sustainable answer to the fact that AI models can easily find N-day vulnerabilities extremely quickly and swamp maintainers with issues and bug-reports left hanging for days.<p>Unfortunately, this is where it is going and the open-source software supporters did not for-see the downsides of open source maintenance in the age of AI especially for businesses with &quot;open-core&quot; products.<p>Might as well close-source them to slow the attackers (with LLMs) down. Even SQLite has closed-sourced their tests which is another good idea."
+        ]
+      },
+      {
+        "title": "Darkbloom – Private inference on idle Macs",
+        "url": "https://darkbloom.dev",
+        "points": 301,
+        "num_comments": 158,
+        "objectID": "47788542",
+        "top_comments": [
+          "Why only Macs? If we think of all PCs and mobile phones running idle, the potential is much larger.",
+          "Should have called it “Inferanet” with this idea.<p>Away this looks like a great idea and might have a chance at solving the economic issue with running nodes for cheap inference and getting paid for it.",
+          "They use the TEE to check that the model and code is untampered with. That&#x27;s a good, valid approach and should work (I&#x27;ve done similar things on AWS with their TEE)<p>The key question here is how they avoid the outside computer being able to view the memory of the internal process:<p>&gt; An in-process inference design that embeds the in-\nference engine directly in a hardened process, elimi-\nnating all inter-process communication channels that\ncould be observed, with optional hypervisor mem-\nory isolation that extends protection from software-\nenforced to hardware-enforced via ARM Stage 2 page\ntables at zero performance cost.[1]<p>I was under the impression this wasn&#x27;t possible if you are using the GPU. I could be misled on this though.<p>[1] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Layr-Labs&#x2F;d-inference&#x2F;blob&#x2F;master&#x2F;papers&#x2F;dginf-private-inference.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Layr-Labs&#x2F;d-inference&#x2F;blob&#x2F;master&#x2F;papers&#x2F;...</a>",
+          "I have a hard time believing their numbers. If you can pay off a mac mini in 2-4 months, and make $1-2k profit every month after that, why wouldn’t their business model just be buying mac minis?",
+          "That solution actually makes great sense. So Apple won in some strange way again?<p>Guess there are limitations on size of the models, but if top-tier models will getting democratized I don’t see a reason not to use this API. The only thing that comes to me is data privacy concerns.<p>I think batch-evals for non-sensitive data has great PMF here."
+        ]
+      },
+      {
+        "title": "ChatGPT for Excel",
+        "url": "https://chatgpt.com/apps/spreadsheets/",
+        "points": 238,
+        "num_comments": 150,
+        "objectID": "47785397",
+        "top_comments": [
+          "Except for pro and plus users in the EU eh…",
+          "Several months ago, ChatGPT swore to me it had interoperability with both excel and Google Sheets. I spent 90 minutes thinking I was an idiot, trying to follow its guidance before asking the internet.",
+          "This looks bad for Microsoft. They added a Copilot button to all their products but it doesn&#x27;t do much more than open a chat side panel.<p>I recently tried Claude Cowork for PowerPoint and I was stunned by the content as well as design quality of the deck it produced. That&#x27;s a threat for Microsoft because now you don&#x27;t need the editing tools of PowerPoint, AI replaces it, so all you need is the presentation mode of PowerPoint.<p>Copilot for Excel is useless. Ask it what is in cell A1 and it can&#x27;t answer. I am looking forward to trying ChatGPT for Excel.",
+          "I&#x27;ve experimented with ChatGPT for spreadsheets the past 6 months, and while the results look nice now it has been <i>excruciatingly</i> slow for even the simplest spreadsheet. I&#x27;m talking 15-20 minutes to make some pretty basic calculator with graphs. IIRC, it used a lot of time purely on the styling.",
+          "Next do one for PowerPoint and Outlook"
+        ]
+      },
+      {
+        "title": "FSF trying to contact Google about spammer sending 10k+ mails from Gmail account",
+        "url": "https://daedal.io/@thomzane/116410863009847575",
+        "points": 213,
+        "num_comments": 117,
+        "objectID": "47788424",
+        "top_comments": [
+          "Good luck. These big tech companies have no incentive to care about support or really anything that isn’t tied directly to making money. And unless you have a friend there, Google staff have no incentive either. Solving this won’t help with their promotions.",
+          "It honestly is a bit dissapointing that most of the internet&#x27;s &quot;infrastructure&quot; is tied up in large corporations that just get money for free by being the only provider and face little to no backlash (because of their monopoly) when they neglect things like basic customer service.",
+          "Maybe they should try getting a paid Google Workspace subscription &#x2F;s",
+          "It seems weird that Google wouldn&#x27;t have some kind of observability alert on outgoing email. 10k emails per week is a lot.",
+          "Spammer must be a whale spending untold amounts on other Google services."
+        ]
+      },
+      {
+        "title": "CRISPR takes important step toward silencing Down syndrome’s extra chromosome",
+        "url": "https://medicalxpress.com/news/2026-04-crispr-bold-silencing-syndrome-extra.html",
+        "points": 191,
+        "num_comments": 112,
+        "objectID": "47781286",
+        "top_comments": [
+          "This is very clever - the X chromosome has a mechanism to shut itself down (which makes sense; otherwise cells in women would have twice as many gene products from the X chromosome as cells from men).<p>The linked research report[1] uses that mechanism, <i>Xist</i>, to shutdown chromosome 21, the extra chromosome whose presence causes Down syndrome. In its present form, it would need to be optimized for each potential patient and is unlikely to be used as a treatment paradigm, but the biological approach is clever.<p>[1] <a href=\"https:&#x2F;&#x2F;www.pnas.org&#x2F;doi&#x2F;10.1073&#x2F;pnas.2517953123\" rel=\"nofollow\">https:&#x2F;&#x2F;www.pnas.org&#x2F;doi&#x2F;10.1073&#x2F;pnas.2517953123</a>",
+          "I am slightly reminded of Gattaca, the story of which is that certain people are discriminated based on their DNA. Society is built, in general, excluding certain people due to their disabilities. Whether or not a blind person can find meaning or enjoy life has road blocks but is not impossible. Science can provide technologies to potentially improve people&#x27;s lives -- cochlear implants for those with hearing loss, for example. There are ongoing philosophical discussions of whether or not these technologies and scientific discoveries are actually harming or helping those with these disabilities and the broader discussion of &#x27;normalizing&#x27; society at large (I don&#x27;t want to use the term eugenics).",
+          "If they&#x27;re going to all that effort to make allele-specific guides why not just cut out the centromere and eliminate the chromosome entirely? This seems like an overly complicated solution.",
+          "After skimming through, one obvious question follows:<p>How can they ensure that (only) one out of three chromosomes only, have XIST integrated? (I assume they can target these three chromosomes due to the CRISPR RNA.)<p>So down syndrome is trisomy 21, aka three chromosomes 21. Say you have to modify a billion cells, just to give a number. Well, how can you ensure that all those have one XIST gene that is also active (otherwise it would be pointless; XIST produces a RNA which in turn silences the X chromosome by coating it)? Inserting new genes is nothing new, that is already ancient technology at this point in time.<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;XIST\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;XIST</a>",
+          "The grilled cheese sandwich industry are going to be fighting this tooth and nail."
+        ]
+      },
+      {
+        "title": "The paper computer",
+        "url": "https://jsomers.net/blog/the-paper-computer",
+        "points": 174,
+        "num_comments": 44,
+        "objectID": "47747770",
+        "top_comments": [
+          "If I understand this correctly, you&#x27;re talking about using paper as a computing interface? That&#x27;s such a neat idea!",
+          "Reminds me of Paper Website from the Tiny Projects series, discussed back in 2021.<p><a href=\"https:&#x2F;&#x2F;daily.tinyprojects.dev&#x2F;paper_website\" rel=\"nofollow\">https:&#x2F;&#x2F;daily.tinyprojects.dev&#x2F;paper_website</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=29550812\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=29550812</a>",
+          "How about hacking a remarkable e-ink tablet as an easy prototype? The remarkable is basically a &quot;better paper&quot; already.",
+          "Receive email, render page with the email and a reply section and a unique ID, print it out physically<p>Human picks up all the sheets out of the printer, writes out replies with pen<p>Human puts the stack of answered email sheets in a multi-page scanner<p>Scanner physically scans them, agent transcribes them and matches them back to the incoming emails via the unique ID on each sheet, sends replies<p>You could adjust this flow for anything where human input is just one part of a larger sequence: just add print -&gt; write -&gt; scan into your flow where you&#x27;d normally have a human type. It&#x27;s kind of a rebirth of faxing",
+          "I love the idea.<p>Just the other day, I noticed my thinking was so hijacked by distractions while building something (with AI help) that I started writing in a notebook to stay on track. The last time I&#x27;d written in the notebook was 3 years ago; in this case writing stuff down in it really helped to get me unstuck.<p>I&#x27;m excited to imagine workflows that could make computing a more physical activity. Thanks for writing and sharing this."
+        ]
+      },
+      {
+        "title": "I made a terminal pager",
+        "url": "https://theleo.zone/posts/pager/",
+        "points": 143,
+        "num_comments": 35,
+        "objectID": "47786164",
+        "top_comments": [
+          "The TL;DR doesn’t really say what this new pager offers compared to less; it seems to mostly be a learning project:<p>&gt; lore supports only a subset of what less does, but in a more intuitive and useful manner for my daily activity. I also find value in understanding it from the ground up, bytes to terminal views, and continuing to refine it as I learn more about what I actually want and need in a terminal pager.",
+          "I really like this post! I think it&#x27;s the clearest explanation I&#x27;ve seen of the different characteristics of utf-8 strings",
+          "For a bubbletea application I&#x27;d expect more bubbles and tea there. But still, nice project.",
+          "Interesting project.<p>What was the main limitation in existing pagers like less that pushed you to build a new one?",
+          "From the title I thought it’s about a dead man’s switch."
+        ]
+      },
+      {
+        "title": "RedSun: System user access on Win 11/10 and Server with the April 2026 Update",
+        "url": "https://github.com/Nightmare-Eclipse/RedSun",
+        "points": 115,
+        "num_comments": 24,
+        "objectID": "47788473"
+      },
+      {
+        "title": "Introduction to spherical harmonics for graphics programmers",
+        "url": "https://gpfault.net/posts/sph.html",
+        "points": 115,
+        "num_comments": 18,
+        "objectID": "47749548"
+      },
+      {
+        "title": "Show HN: Libretto – Making AI browser automations deterministic",
+        "url": "https://github.com/saffron-health/libretto",
+        "points": 111,
+        "num_comments": 43,
+        "objectID": "47780971"
+      },
+      {
+        "title": "Retrofitting JIT Compilers into C Interpreters",
+        "url": "https://tratt.net/laurie/blog/2026/retrofitting_jit_compilers_into_c_interpreters.html",
+        "points": 106,
+        "num_comments": 22,
+        "objectID": "47777897"
+      },
+      {
+        "title": "Too much discussion of the XOR swap trick",
+        "url": "https://heather.cafe/posts/too_much_xor_swap_trick/",
+        "points": 96,
+        "num_comments": 57,
+        "objectID": "47750486"
+      },
+      {
+        "title": "Fast and Easy Levenshtein distance using a Trie (2011)",
+        "url": "https://stevehanov.ca/blog/fast-and-easy-levenshtein-distance-using-a-trie",
+        "points": 76,
+        "num_comments": 13,
+        "objectID": "47738673"
+      },
+      {
+        "title": "A Look into NaviDial, Japan's Legacy Phone Service",
+        "url": "https://www.tokyodev.com/articles/a-look-into-navidial-japan-s-legacy-phone-service",
+        "points": 64,
+        "num_comments": 9,
+        "objectID": "47788633"
+      },
+      {
+        "title": "Codex Hacked a Samsung TV",
+        "url": "https://blog.calif.io/p/codex-hacked-a-samsung-tv",
+        "points": 61,
+        "num_comments": 44,
+        "objectID": "47791212"
+      },
+      {
+        "title": "€54k spike in 13h from unrestricted Firebase browser key accessing Gemini APIs",
+        "url": "https://discuss.ai.google.dev/t/unexpected-54k-billing-spike-in-13-hours-firebase-browser-key-without-api-restrictions-used-for-gemini-requests/140262",
+        "points": 54,
+        "num_comments": 18,
+        "objectID": "47791871"
+      },
+      {
+        "title": "North American English Dialects",
+        "url": "https://aschmann.net/AmEng/",
+        "points": 51,
+        "num_comments": 22,
+        "objectID": "47788398"
+      },
+      {
+        "title": "Modern Microprocessors – A 90-Minute Guide",
+        "url": "https://www.lighterra.com/articles/",
+        "points": 47,
+        "num_comments": 3,
+        "objectID": "47737499"
+      },
+      {
+        "title": "FIXAPL",
+        "url": "https://fixapl.netlify.app/",
+        "points": 46,
+        "num_comments": 3,
+        "objectID": "47736738"
+      },
+      {
+        "title": "Moving a large-scale metrics pipeline from StatsD to OpenTelemetry / Prometheus",
+        "url": "https://medium.com/airbnb-engineering/building-a-high-volume-metrics-pipeline-with-opentelemetry-and-vmagent-c714d6910b45",
+        "points": 45,
+        "num_comments": 9,
+        "objectID": "47788818"
+      },
+      {
+        "title": "The Accursèd Alphabetical Clock",
+        "url": "https://boat.horse/clock/index.html",
+        "points": 38,
+        "num_comments": 7,
+        "objectID": "47774039"
+      },
+      {
+        "title": "The noise we make is hurting animals. Can we learn to shut up?",
+        "url": "https://www.technologyreview.com/2026/04/16/1135179/anthropogenic-noise-hurting-animals/",
+        "points": 26,
+        "num_comments": 21,
+        "objectID": "47791507"
+      },
+      {
+        "title": "Ancient DNA reveals pervasive directional selection across West Eurasia [pdf]",
+        "url": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2026_Akbari_Nature_selection_0.pdf",
+        "points": 25,
+        "num_comments": 5,
+        "objectID": "47791282"
+      },
+      {
+        "title": "The Death of Character in Game Console Interfaces",
+        "url": "https://vale.rocks/posts/game-console-interfaces",
+        "points": 22,
+        "num_comments": 22,
+        "objectID": "47744824"
+      },
+      {
+        "title": "Conway's Game of Life, in real life",
+        "url": "https://lcamtuf.coredump.cx/blog/conway/",
+        "points": 12,
+        "num_comments": 1,
+        "objectID": "47439821"
+      },
+      {
+        "title": "Show HN: I rewrote my 2012 self-signed cert generator in Go – cert-depot.com",
+        "url": "",
+        "points": 9,
+        "num_comments": 1,
+        "objectID": "47613622"
+      },
+      {
+        "title": "Making your JITted Code known: Let me count the ways",
+        "url": "https://wakelift.de/2026/03/09/making-your-jitted-code-known-let-me-count-the-ways/",
+        "points": 9,
+        "num_comments": 1,
+        "objectID": "47320921"
+      }
+    ],
+    "show_hn": [
+      {
+        "title": "Show HN: This up votes itself",
+        "url": "http://news.ycombinator.com/vote?for=3742902&dir=up&whence=%6e%65%77%65%73%74",
+        "points": 3531,
+        "num_comments": 82,
+        "objectID": "3742902"
+      },
+      {
+        "title": "Show HN: Gemini Pro 3 imagines the HN front page 10 years from now",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "points": 3346,
+        "num_comments": 965,
+        "objectID": "46205632"
+      },
+      {
+        "title": "Show HN: I made an open-source laptop from scratch",
+        "url": "https://www.byran.ee/posts/creation/",
+        "points": 3237,
+        "num_comments": 323,
+        "objectID": "42797260"
+      },
+      {
+        "title": "Show HN: If YouTube had actual channels",
+        "url": "https://ytch.xyz",
+        "points": 2741,
+        "num_comments": 514,
+        "objectID": "41247023"
+      },
+      {
+        "title": "Show HN: A retro video game console I've been working on in my free time",
+        "url": "https://internalregister.github.io/2019/03/14/Homebrew-Console.html",
+        "points": 2690,
+        "num_comments": 210,
+        "objectID": "19393279"
+      },
+      {
+        "title": "Show HN: Redbean – Single-file distributable web server",
+        "url": "https://justine.lol/redbean/index.html",
+        "points": 1998,
+        "num_comments": 249,
+        "objectID": "26271117"
+      },
+      {
+        "title": "Show HN: Non.io, a Reddit-like platform Ive been working on for the last 4 years",
+        "url": "https://non.io",
+        "points": 1943,
+        "num_comments": 590,
+        "objectID": "36296695"
+      },
+      {
+        "title": "Show HN: I may have created a new type of puzzle",
+        "url": "http://www.dogbunnypuzzle.com/",
+        "points": 1859,
+        "num_comments": 464,
+        "objectID": "32884467"
+      },
+      {
+        "title": "Show HN: I 3D scanned the interior of the Great Pyramid at Giza",
+        "url": "https://giza.mused.org/en/guided/266/inside-the-great-pyramid",
+        "points": 1752,
+        "num_comments": 280,
+        "objectID": "33357197"
+      },
+      {
+        "title": "Show HN: Web Design in 4 minutes",
+        "url": "http://jgthms.com/web-design-in-4-minutes/",
+        "points": 1624,
+        "num_comments": 152,
+        "objectID": "12166687"
+      },
+      {
+        "title": "Show HN: I made a site where you practice typing by retyping entire novels",
+        "url": "http://typelit.io",
+        "points": 1589,
+        "num_comments": 378,
+        "objectID": "24696658"
+      },
+      {
+        "title": "Show HN: I got laid off from Meta and created a minor hit on Steam",
+        "url": "",
+        "points": 1581,
+        "num_comments": 356,
+        "objectID": "43186406"
+      },
+      {
+        "title": "Show HN: Jmail – Google Suite for Epstein files",
+        "url": "https://www.jmail.world",
+        "points": 1557,
+        "num_comments": 363,
+        "objectID": "46339600"
+      },
+      {
+        "title": "Show HN: I'm an airline pilot – I built interactive graphs/globes of my flights",
+        "url": "https://jameshard.ing/pilot",
+        "points": 1539,
+        "num_comments": 197,
+        "objectID": "44396518"
+      },
+      {
+        "title": "Show HN: Airmash – Multiplayer Missile Warfare HTML5 Game",
+        "url": "https://airma.sh/",
+        "points": 1535,
+        "num_comments": 304,
+        "objectID": "15892066"
+      },
+      {
+        "title": "Show HN: Beeper Mini – iMessage client for Android",
+        "url": "https://www.beeper.com/",
+        "points": 1521,
+        "num_comments": 874,
+        "objectID": "38531759"
+      },
+      {
+        "title": "Show HN: Can’t afford Bloomberg Terminal? No prob, I built the next best thing",
+        "url": "https://github.com/DidierRLopes/GamestonkTerminal",
+        "points": 1422,
+        "num_comments": 289,
+        "objectID": "26258773"
+      },
+      {
+        "title": "Show HN: GPT-4-powered web searches for developers",
+        "url": "https://www.phind.com",
+        "points": 1401,
+        "num_comments": 414,
+        "objectID": "35543668"
+      },
+      {
+        "title": "Show HN: I built a Rotten Tomatoes-style platform for durable products",
+        "url": "https://www.buyforlifeproducts.com/",
+        "points": 1392,
+        "num_comments": 398,
+        "objectID": "24707407"
+      },
+      {
+        "title": "Show HN: Meteor, a realtime JavaScript framework",
+        "url": "http://www.meteor.com",
+        "points": 1386,
+        "num_comments": 322,
+        "objectID": "3824908"
+      }
+    ],
+    "ask_hn": [
+      {
+        "title": "Ask HN: I’m an FCC Commissioner proposing regulation of IoT security updates",
+        "url": "",
+        "points": 3387,
+        "num_comments": 925,
+        "objectID": "37392676"
+      },
+      {
+        "title": "Ask HN: I'm a software engineer going blind, how should I prepare?",
+        "url": "",
+        "points": 3270,
+        "num_comments": 473,
+        "objectID": "22918980"
+      },
+      {
+        "title": "Ask HN: Am I the longest-serving programmer – 57 years and counting?",
+        "url": "",
+        "points": 2634,
+        "num_comments": 531,
+        "objectID": "23366546"
+      },
+      {
+        "title": "Ask HN: Is S3 down?",
+        "url": "",
+        "points": 2589,
+        "num_comments": 1055,
+        "objectID": "13755673"
+      },
+      {
+        "title": "Tell HN: Help restore the tax deduction for software dev in the US (Section 174)",
+        "url": "",
+        "points": 2439,
+        "num_comments": 907,
+        "objectID": "44226145"
+      },
+      {
+        "title": "Thank HN: You helped me get a new job",
+        "url": "",
+        "points": 2425,
+        "num_comments": 193,
+        "objectID": "22050802"
+      },
+      {
+        "title": "Tell HN: New features and a moderator",
+        "url": "",
+        "points": 2381,
+        "num_comments": 451,
+        "objectID": "12073675"
+      },
+      {
+        "title": "Tell HN: Thank You Dang",
+        "url": "",
+        "points": 2363,
+        "num_comments": 249,
+        "objectID": "25225775"
+      },
+      {
+        "title": "Google outage – resolved",
+        "url": "",
+        "points": 2316,
+        "num_comments": 827,
+        "objectID": "25415989"
+      },
+      {
+        "title": "Thank HN: My bootstrapped startup got acquired today",
+        "url": "",
+        "points": 2246,
+        "num_comments": 396,
+        "objectID": "42806247"
+      }
+    ]
+  },
+  "google_tr
+... (truncated)

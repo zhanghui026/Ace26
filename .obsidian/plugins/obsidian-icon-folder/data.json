@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": "#445b88",
     "recentlyUsedIcons": [
+      "LiHeartPulse",
       "LiAxe",
       "LiGithub",
       "LiFileCode",
-      "LiRouter",
-      "LiBookKey"
+      "LiRouter"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -90,5 +90,6 @@
   "Notes/Claude-Code-更新日志翻译与点评.md": "LiFileCode",
   "Notes/Claude-Code-实战技巧大全.md": "LiFileCode",
   "Daily/GitHub-Trending": "LiGithub",
-  "Projects/agent-mastery-plan.md": "LiAxe"
+  "Projects/agent-mastery-plan.md": "LiAxe",
+  "Daily/BuilderPulse": "LiHeartPulse"
 }

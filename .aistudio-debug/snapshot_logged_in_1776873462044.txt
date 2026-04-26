@@ -1,0 +1,32 @@
+- 'button "Google Account: coeus zhang (zhanghui026@gmail.com)"':
+  - img
+- main:
+  - button "Main menu" [e1]
+  - button "New chat" [e2] [disabled]: Gemini
+  - button "Temporary chat" [e3]:
+    - img
+  - button "PRO" [e4] [disabled]
+  - navigation:
+    - group:
+      - link "New chat" [e5]:
+        - /url: /app
+    - group:
+      - button "Settings & help" [e6]
+  - heading "Conversation with Gemini" [level=1]
+  - text: Hi coeus
+  - heading "What can I help with?" [level=1]
+  - button "For you, button, tap to use tool" [e7]: For you
+  - button "🖼️ Create image, button, tap to use tool" [e8]: 🖼️ Create image
+  - button "🎸 Create music, button, tap to use tool" [e9]: 🎸 Create music
+  - button "Create video, button, tap to use tool" [e10]: Create video
+  - button "Write anything, button, tap to use tool" [e11]: Write anything
+  - button "Boost my day, button, tap to use tool" [e12]: Boost my day
+  - group:
+    - textbox "Enter a prompt for Gemini" [e13]:
+      - text: Ask Gemini
+      - paragraph
+    - button "Open upload file menu" [e14]
+    - button "Tools" [e15]
+    - button "Open mode picker": Fast
+    - button "Microphone" [e16]
+  - paragraph

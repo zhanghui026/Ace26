@@ -1,0 +1,7 @@
+- dialog "Gemini Feature Information":
+  - text: In-depth information in minutes
+  - img "Image for Deep Research"
+  - paragraph: Deep Research browses the open web to deliver comprehensive, organized reports from a range of sources.
+  - paragraph: Try Deep Research today and discover a powerful new way to get the information you need.
+  - button "Acknowledge and close the discovery card." [e1]: No thanks
+  - button "Try it now" [e2]: Try now

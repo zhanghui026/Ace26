@@ -1,0 +1,105 @@
+- button "Skip to main content" [e1]
+- paragraph:
+  - text: We have updated our
+  - link "Terms of Service" [e2]:
+    - /url: https://ai.google.dev/gemini-api/terms
+- button "Dismiss" [e3]
+- link "Google AI Studio logo" [e4]:
+  - /url: /prompts/new_chat
+  - img "Google AI Studio logo"
+- navigation:
+  - link "Playground" [e5]:
+    - /url: /prompts/new_chat
+  - link "History" [e6]:
+    - /url: /library
+  - link "Build" [e7]:
+    - /url: /apps
+  - link "Apps" [e8]:
+    - /url: /apps?source=user
+  - link "Gallery" [e9]:
+    - /url: /apps?source=showcase
+  - link "Dashboard" [e10]:
+    - /url: /api-keys
+  - link "Documentation" [e11]:
+    - /url: https://ai.google.dev/gemini-api/docs
+  - button "Search ⌘ /" [e12]
+  - button "What's new" [e13]
+  - button "Get API key" [e14]
+  - button "Settings" [e15]
+  - button "zhanghui026@gmail.com Pro" [e16]
+  - 'button "Google Account: coeus zhang (zhanghui026@gmail.com)"':
+    - img "coeus zhang"
+- main:
+  - button "Toggle navigation menu" [e17]
+  - heading "Playground" [level=1]
+  - paragraph
+  - button "Share prompt" [e18] [disabled]
+  - button [e19]
+  - button "New chat" [e20] [disabled]
+  - button "View more actions" [e21]
+  - region "Model category grid":
+    - heading "Explore Google models" [level=1]
+    - radiogroup:
+      - radio "Models" [e22] [checked]
+      - radio "Agents" [e23]
+    - button "Featured Test out our most advanced and newest models." [e24]:
+      - heading "Featured" [level=3]
+      - paragraph: Test out our most advanced and newest models.
+    - button "Code and Chat Build chatbots, agents, and code with Gemini 3." [e25]:
+      - heading "Code and Chat" [level=3]
+      - paragraph: Build chatbots, agents, and code with Gemini 3.
+    - button "Image Generation Create and edit images with Nano Banana and Imagen." [e26]:
+      - heading "Image Generation" [level=3]
+      - paragraph: Create and edit images with Nano Banana and Imagen.
+    - button "Video Generation Generate videos with Veo models, our state of the art video generation models." [e27]:
+      - heading "Video Generation" [level=3]
+      - paragraph: Generate videos with Veo models, our state of the art video generation models.
+    - button "Speech and Music Explore our text to speech and music generation models." [e28]:
+      - heading "Speech and Music" [level=3]
+      - paragraph: Explore our text to speech and music generation models.
+    - button "Real-time Real-time voice and video with Live API." [e29]:
+      - heading "Real-time" [level=3]
+      - paragraph: Real-time voice and video with Live API.
+    - link "Start building →" [e30]:
+      - /url: /apps
+  - textbox "Enter a prompt" [e31]:
+    - /placeholder: Start typing a prompt to see what our models can do
+  - button "No API key selected" [e32]
+  - button "Open tools menu" [e33]: Tools
+  - button "Grounding with Google Search" [e34]
+  - button "Remove Grounding with Google Search" [e35]
+  - button "Speech to text" [e36]
+  - button "Insert images, videos, audio, or files" [e37]
+  - button "Run" [e38] [disabled]
+  - heading "Run settings" [level=2]
+  - button "Get code" [e39]
+  - button "Reset default settings" [e40]
+  - button "Close run settings panel" [e41]
+  - button "Gemini 3 Flash Preview gemini-3-flash-preview Our most intelligent model built for speed, combining frontier intelligence with superior search and grounding." [e42]
+  - button "System instructions" [e43]: System instructions Optional tone and style instructions for the model
+  - heading "Temperature" [level=3]
+  - slider [e44]: "1"
+  - spinbutton [e45]: "1"
+  - heading "Thinking level" [level=3]
+  - combobox "Thinking Level": High
+  - button "Expand or collapse tools" [e46]
+  - paragraph: Tools
+  - heading "Structured outputs" [level=3]
+  - switch "Structured outputs" [e47]
+  - button "Edit JSON schema" [e48] [disabled]: Edit
+  - heading "Code execution" [level=3]
+  - switch "Code execution" [e49]
+  - heading "Function calling" [level=3]
+  - switch "Function calling" [e50] [disabled]
+  - button "Edit function declarations" [e51] [disabled]: Edit
+  - heading "Grounding with Google Search" [level=3]
+  - text: "Source:"
+  - img "Google logo"
+  - text: Google Search
+  - switch "Grounding with Google Search" [e52] [checked]
+  - heading "Grounding with Google Maps" [level=3]
+  - switch "Grounding with Google Maps" [e53] [disabled]
+  - heading "URL context" [level=3]
+  - switch "Browse the url context" [e54]
+  - button "Expand or collapse advanced settings" [e55]
+  - paragraph: Advanced settings
